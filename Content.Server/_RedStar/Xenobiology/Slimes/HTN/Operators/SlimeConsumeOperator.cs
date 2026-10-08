@@ -16,18 +16,16 @@ namespace Content.Server._RedStar.Xenobiology.Slimes.HTN.Operators;
 public sealed partial class SlimeConsumeOperator : HTNOperator
 {
     [Dependency] private IEntityManager _entities = default!;
-    private SlimeDigestionSystem _digestion = default!;
-    private SharedDoAfterSystem _doAfter = default!;
+    [Dependency] private SlimeDigestionSystem _digestion = default!;
+    [Dependency] private SharedDoAfterSystem _doAfter = default!;
     private EntityQuery<SlimeDigestionComponent> _digestionQuery;
 
     // MeleeOperator clears Target; movement coordinates still reference that entity.
     private const string TargetCoordinatesKey = "TargetCoordinates";
 
-    public override void Initialize(IEntitySystemManager sysManager)
+    public override void Initialize(IDependencyCollection deps)
     {
-        base.Initialize(sysManager);
-        _digestion = sysManager.GetEntitySystem<SlimeDigestionSystem>();
-        _doAfter = sysManager.GetEntitySystem<SharedDoAfterSystem>();
+        base.Initialize(deps);
         _digestionQuery = _entities.GetEntityQuery<SlimeDigestionComponent>();
     }
 
