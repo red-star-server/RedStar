@@ -105,6 +105,7 @@ namespace Content.Client.Lobby.UI
 
             _maxNameLength = _cfgManager.GetCVar(CCVars.MaxNameLength);
             _allowFlavorText = _cfgManager.GetCVar(CCVars.FlavorText);
+            _allowErpStatus = _cfgManager.GetCVar(CCVars.ErpStatus); // RS14
 
             Markings.SetModel(_markingsModel);
             InitializeDossierEditor(); // RS14
@@ -304,6 +305,7 @@ namespace Content.Client.Lobby.UI
             RefreshFlavorText();
 
             RefreshVoiceTab(); // Corvax-TTS
+            RefreshErpStatus(); // RS14
 
             #region Dummy
 
@@ -386,6 +388,7 @@ namespace Content.Client.Lobby.UI
 
             UpdateNameEdit();
             UpdateFlavorTextEdit();
+            UpdateErpStatusEditor(); // RS14
             UpdateSexControls();
             UpdateVoiceControls();
             UpdateGenderControls();
@@ -404,6 +407,7 @@ namespace Content.Client.Lobby.UI
             RefreshSpecies();
             RefreshTraits();
             RefreshFlavorText();
+            RefreshErpStatus(); // RS14
             ReloadPreview();
 
             if (Profile != null)
