@@ -1,4 +1,5 @@
 using Content.Client._Sirena.ErpStatus;
+using HumanoidErpStatus = Content.Shared._Sirena.Humanoid.ErpStatus;
 
 namespace Content.Client.Lobby.UI;
 
@@ -22,7 +23,7 @@ public sealed partial class HumanoidProfileEditor
             TabContainer.SetTabTitle(TabContainer.ChildCount - 1, Loc.GetString("humanoid-profile-editor-erp-status-tab"));
 
             _erpStatusEditor.OnErpStatusChanged += OnErpStatusChange;
-            _erpStatusEditor.SetErpStatus(Profile?.ErpStatus ?? global::Content.Shared._Sirena.Humanoid.ErpStatus.No);
+            _erpStatusEditor.SetErpStatus(Profile?.ErpStatus ?? HumanoidErpStatus.No);
         }
         else
         {
@@ -31,12 +32,11 @@ public sealed partial class HumanoidProfileEditor
 
             TabContainer.RemoveChild(_erpStatusEditor);
             _erpStatusEditor.OnErpStatusChanged -= OnErpStatusChange;
-            _erpStatusEditor.Dispose();
             _erpStatusEditor = null;
         }
     }
 
-    private void OnErpStatusChange(global::Content.Shared._Sirena.Humanoid.ErpStatus status)
+    private void OnErpStatusChange(HumanoidErpStatus status)
     {
         if (Profile is null)
             return;
@@ -48,6 +48,6 @@ public sealed partial class HumanoidProfileEditor
     private void UpdateErpStatusEditor()
     {
         _erpStatusEditor?.SetErpStatus(
-            Profile?.ErpStatus ?? global::Content.Shared._Sirena.Humanoid.ErpStatus.No);
+            Profile?.ErpStatus ?? HumanoidErpStatus.No);
     }
 }

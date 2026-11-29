@@ -1,5 +1,4 @@
 using Content.Shared.CCVar;
-using Content.Shared.DetailExaminable;
 using Content.Shared.Examine;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Verbs;
@@ -17,10 +16,10 @@ public sealed partial class ErpExaminableSystem : EntitySystem
     {
         base.Initialize();
 
-        SubscribeLocalEvent<DetailExaminableComponent, GetVerbsEvent<ExamineVerb>>(OnGetExamineVerbs);
+        SubscribeLocalEvent<ErpStatusComponent, GetVerbsEvent<ExamineVerb>>(OnGetExamineVerbs);
     }
 
-    private void OnGetExamineVerbs(Entity<DetailExaminableComponent> ent, ref GetVerbsEvent<ExamineVerb> args)
+    private void OnGetExamineVerbs(Entity<ErpStatusComponent> ent, ref GetVerbsEvent<ExamineVerb> args)
     {
         if (!_cfg.GetCVar(CCVars.ErpStatus))
             return;
@@ -36,7 +35,7 @@ public sealed partial class ErpExaminableSystem : EntitySystem
             Act = () =>
             {
                 var markup = new FormattedMessage();
-                var (locId, color) = ent.Comp.ErpStatus switch
+                var (locId, color) = ent.Comp.Status switch
                 {
                     ErpStatus.Partial => ("humanoid-erp-status-partial", Color.Yellow),
                     ErpStatus.Full    => ("humanoid-erp-status-full",    Color.LimeGreen),
@@ -46,10 +45,10 @@ public sealed partial class ErpExaminableSystem : EntitySystem
                 markup.AddText(Loc.GetString(locId));
                 _examine.SendExamineTooltip(user, ent, markup, false, false);
             },
-            Text = Loc.GetString("detail-examinable-erp-verb-text"),
+            Text = Loc.GetString("humanoid-erp-status-verb-text"),
             Category = VerbCategory.Examine,
             Disabled = !detailsRange,
-            Message = detailsRange ? null : Loc.GetString("detail-examinable-verb-disabled"),
+            Message = detailsRange ? null : Loc.GetString("humanoid-erp-status-verb-disabled"),
             Icon = new SpriteSpecifier.Texture(new ResPath("/Textures/_RedStar/Interface/heart.png"))
         };
 

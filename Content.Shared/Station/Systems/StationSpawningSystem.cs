@@ -366,14 +366,17 @@ public sealed partial class StationSpawningSystem : EntitySystem
             _humanoidProfile.ApplyProfileTo(entity.Value, profile);
             _metadata.SetEntityName(entity.Value, profile.Name);
             // RS14-start
-            if (_configurationManager.GetCVar(CCVars.FlavorText) || _configurationManager.GetCVar(CCVars.ErpStatus))
+            if (_configurationManager.GetCVar(CCVars.FlavorText))
             {
                 var detail = EnsureComp<DetailExaminableComponent>(entity.Value);
-                if (_configurationManager.GetCVar(CCVars.FlavorText))
-                    detail.Content = profile.FlavorText;
-                if (_configurationManager.GetCVar(CCVars.ErpStatus))
-                    detail.ErpStatus = profile.ErpStatus;
+                detail.Content = profile.FlavorText;
                 Dirty(entity.Value, detail);
+            }
+            if (_configurationManager.GetCVar(CCVars.ErpStatus))
+            {
+                var erpStatus = EnsureComp<Content.Shared._Sirena.Humanoid.ErpStatusComponent>(entity.Value);
+                erpStatus.Status = profile.ErpStatus;
+                Dirty(entity.Value, erpStatus);
             }
             // RS14-end
         }

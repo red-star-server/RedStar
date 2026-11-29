@@ -21,11 +21,6 @@ public sealed partial class DetailExaminableSystem : EntitySystem
         if (Identity.Name(args.Target, EntityManager) != MetaData(args.Target).EntityName)
             return;
 
-        // RS14-start: hide verb when there is no content to show
-        if (string.IsNullOrWhiteSpace(ent.Comp.Content))
-            return;
-        // RS14-end
-
         var detailsRange = _examine.IsInDetailsRange(args.User, ent);
         var user = args.User;
 
