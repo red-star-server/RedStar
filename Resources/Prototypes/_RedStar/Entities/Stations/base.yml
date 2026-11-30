@@ -4,6 +4,7 @@
   components:
   - type: StationGoal
     goals:
+    - Maintenance
     - Singularity
     - SolarPanels
     - Artifacts
@@ -21,3 +22,4 @@
     - CellAI
     - Botany
     - Bunker
+    - VirusologyAmbusol
