@@ -1,11 +1,11 @@
 using Content.Client._Sirena.ErpStatus;
+using Content.Shared.CCVar;
 using HumanoidErpStatus = Content.Shared._Sirena.Humanoid.ErpStatus;
 
 namespace Content.Client.Lobby.UI;
 
 public sealed partial class HumanoidProfileEditor
 {
-    private bool _allowErpStatus;
     private ErpStatusEditor? _erpStatusEditor;
 
     /// <summary>
@@ -13,7 +13,7 @@ public sealed partial class HumanoidProfileEditor
     /// </summary>
     public void RefreshErpStatus()
     {
-        if (_allowErpStatus)
+        if (_cfgManager.GetCVar(CCVars.ErpStatus))
         {
             if (_erpStatusEditor != null)
                 return;

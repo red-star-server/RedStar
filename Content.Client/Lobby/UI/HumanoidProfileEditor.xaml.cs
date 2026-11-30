@@ -105,7 +105,6 @@ namespace Content.Client.Lobby.UI
 
             _maxNameLength = _cfgManager.GetCVar(CCVars.MaxNameLength);
             _allowFlavorText = _cfgManager.GetCVar(CCVars.FlavorText);
-            _allowErpStatus = _cfgManager.GetCVar(CCVars.ErpStatus); // RS14
 
             Markings.SetModel(_markingsModel);
             InitializeDossierEditor(); // RS14
