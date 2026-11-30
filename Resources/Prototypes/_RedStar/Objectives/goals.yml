@@ -1,5 +1,11 @@
 # General goals
 - type: stationGoal
+  id: Maintenance
+  text: station-goal-maintenance
+  paperwork: StationGoal
+  maxPlayers: 15
+
+- type: stationGoal
   id: Singularity
   text: station-goal-singularity
   paperwork: StationGoal
@@ -9,6 +15,7 @@
   id: SolarPanels
   text: station-goal-solar-panels
   paperwork: StationGoal
+  minPlayers: 10
 
 - type: stationGoal
   id: Artifacts
@@ -26,6 +33,7 @@
   id: Zoo
   text: station-goal-zoo
   paperwork: StationGoal
+  minPlayers: 5
 
 - type: stationGoal
   id: MiningOutpost
@@ -79,6 +87,7 @@
   id: Theatre
   text: station-goal-theatre
   paperwork: StationGoal
+  minPlayers: 10
 
 - type: stationGoal
   id: CellAI
@@ -90,36 +99,18 @@
   id: Botany
   text: station-goal-botany
   paperwork: StationGoal
+  minPlayers: 10
 
 - type: stationGoal
   id: Bunker
   text: station-goal-bunker
   paperwork: StationGoal
-
-# Special goals
-- type: stationGoal
-  id: FrameRepair
-  text: station-goal-frame-repair
-  paperwork: StationGoal
-
-- type: stationGoal
-  id: XenobiologyRepair
-  text: station-goal-delta-xeno-repair
-  paperwork: StationGoal
+  minPlayers: 15
 
 - type: stationGoal
   id: VirusologyAmbusol
-  text: station-goal-delta-ambusol
+  text: station-goal-ambusol
   paperwork: StationGoal
+  minPlayers: 15
   startingEquipment:
     StationGoalRomerol: 1
-
-- type: stationGoal
-  id: SectorSecurity
-  text: station-goal-split-secure
-  paperwork: StationGoal
-
-- type: stationGoal
-  id: AstraRepair
-  text: station-goal-astra-repair
-  paperwork: StationGoal
