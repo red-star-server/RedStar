@@ -52080,6 +52080,9 @@ entities:
       pos: 8.5,3.5
     - type: FaxMachine
       name: Library
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 2220
     components:
     - type: Transform
@@ -52087,6 +52090,9 @@ entities:
       pos: 38.5,22.5
     - type: FaxMachine
       name: Brig
+    - type: DepartmentGoalReceiver
+      departments:
+      - Security
   - uid: 2394
     components:
     - type: Transform
@@ -52094,6 +52100,9 @@ entities:
       pos: 12.5,-33.5
     - type: FaxMachine
       name: CE Office
+    - type: DepartmentGoalReceiver
+      departments:
+      - Engineering
   - uid: 3109
     components:
     - type: Transform
@@ -52106,6 +52115,9 @@ entities:
       pos: 36.5,24.5
     - type: FaxMachine
       name: Security
+    - type: DepartmentGoalReceiver
+      departments:
+      - Security
   - uid: 5361
     components:
     - type: Transform
@@ -52113,6 +52125,9 @@ entities:
       pos: 60.5,20.5
     - type: FaxMachine
       name: Science
+    - type: DepartmentGoalReceiver
+      departments:
+      - Science
   - uid: 6351
     components:
     - type: Transform
@@ -52125,6 +52140,9 @@ entities:
       pos: 15.5,25.5
     - type: FaxMachine
       name: Cargo
+    - type: DepartmentGoalReceiver
+      departments:
+      - Cargo
   - uid: 7728
     components:
     - type: Transform
@@ -52132,6 +52150,9 @@ entities:
       pos: -1.5,-11.5
     - type: FaxMachine
       name: Law Office
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 7946
     components:
     - type: Transform
@@ -52139,6 +52160,9 @@ entities:
       pos: 46.5,42.5
     - type: FaxMachine
       name: Head of Security
+    - type: DepartmentGoalReceiver
+      departments:
+      - Security
   - uid: 8080
     components:
     - type: Transform
@@ -52146,6 +52170,9 @@ entities:
       pos: 9.5,18.5
     - type: FaxMachine
       name: Quartermaster
+    - type: DepartmentGoalReceiver
+      departments:
+      - Cargo
   - uid: 9006
     components:
     - type: Transform
@@ -52160,6 +52187,9 @@ entities:
       pos: 58.5,-9.5
     - type: FaxMachine
       name: CMO Office
+    - type: DepartmentGoalReceiver
+      departments:
+      - Medical
   - uid: 10271
     components:
     - type: Transform
@@ -52167,6 +52197,9 @@ entities:
       pos: 18.5,-2.5
     - type: FaxMachine
       name: HoP Office
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 11002
     components:
     - type: Transform
@@ -52174,6 +52207,9 @@ entities:
       pos: 19.5,-26.5
     - type: FaxMachine
       name: Engineering
+    - type: DepartmentGoalReceiver
+      departments:
+      - Engineering
   - uid: 11947
     components:
     - type: Transform
@@ -52188,6 +52224,9 @@ entities:
       pos: 50.5,4.5
     - type: FaxMachine
       name: Medical
+    - type: DepartmentGoalReceiver
+      departments:
+      - Medical
 - proto: FaxMachineCaptain
   entities:
   - uid: 5329

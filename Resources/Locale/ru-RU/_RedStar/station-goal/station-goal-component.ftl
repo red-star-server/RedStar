@@ -1,11 +1,36 @@
-station-goal-title = ЦЕЛЬ СТАНЦИИ
+station-goal-title = ЦЕЛЬ ОТДЕЛА
 
-station-goal-news-title = Цель { $station }
+station-goal-news-title = Цели отделов: { $station }
 station-goal-news-author = Генеральный штаб
+station-goal-news-summary-header = Генеральный штаб объявляет задачи станции { $station }:
+station-goal-news-summary-entry = { $department } — { $goal }
+station-goal-news-update-title = Новые директивы станции { $station }
+station-goal-news-replaced = Цель отдела «{ $department }» заменена: { $goal }.
+station-goal-news-added = Отделу «{ $department }» добавлена цель: { $goal }.
 
 station-goal-cargo-sender = Генеральный штаб
-station-goal-cargo-description = Материальное обеспечение выполнения цели станции
-station-goal-cargo-destination = В распоряжение станции
+station-goal-cargo-description = Материальное обеспечение выполнения цели отдела
+station-goal-cargo-destination = В распоряжение отдела { $department }
+
+station-goal-name-maintenance = Поддержание станции
+station-goal-name-singularity = Сингулярный реактор
+station-goal-name-solar-panels = Сеть солнечных панелей
+station-goal-name-artifacts = Исследование артефактов
+station-goal-name-bank = Орбитальное хранилище
+station-goal-name-zoo = Зоопарк
+station-goal-name-mining-outpost = Орбитальный шахтёрский аванпост
+station-goal-name-tesla = Тесла-генератор
+station-goal-name-security = Тренировочный комплекс
+station-goal-name-shuttle-med = Медицинский шаттл
+station-goal-name-shuttle-sec = Милицейский шаттл
+station-goal-name-shuttle-rnd = Исследовательский шаттл
+station-goal-name-shuttle-srv = Служебный шаттл
+station-goal-name-shuttle-emergency = Аварийный шаттл
+station-goal-name-theatre = Театр
+station-goal-name-ai = Камера для ИИ
+station-goal-name-botany = Ботанические культуры
+station-goal-name-bunker = Укреплённое убежище
+station-goal-name-ambusol = Запас амбузола
 
 station-goal-maintenance =
     { "" }[bold]Цель - поддержание станции в рабочем состоянии.[/bold]

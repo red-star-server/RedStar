@@ -58756,6 +58756,9 @@ entities:
       pos: -10.5,-23.5
     - type: FaxMachine
       name: Старший инженер
+    - type: DepartmentGoalReceiver
+      departments:
+      - Engineering
   - uid: 7424
     components:
     - type: Transform
@@ -58763,6 +58766,9 @@ entities:
       pos: 36.5,-6.5
     - type: FaxMachine
       name: Квартирмейстер
+    - type: DepartmentGoalReceiver
+      departments:
+      - Cargo
   - uid: 7425
     components:
     - type: Transform
@@ -58770,6 +58776,9 @@ entities:
       pos: 8.5,-18.5
     - type: FaxMachine
       name: Глава персонала
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 7426
     components:
     - type: Transform
@@ -58791,6 +58800,9 @@ entities:
       pos: 36.5,-24.5
     - type: FaxMachine
       name: Глава службы безопасности
+    - type: DepartmentGoalReceiver
+      departments:
+      - Security
   - uid: 7429
     components:
     - type: Transform
@@ -58803,6 +58815,9 @@ entities:
       pos: 27.5,-36.5
     - type: FaxMachine
       name: Детектив
+    - type: DepartmentGoalReceiver
+      departments:
+      - Security
   - uid: 7431
     components:
     - type: Transform
@@ -58810,6 +58825,9 @@ entities:
       pos: 12.5,40.5
     - type: FaxMachine
       name: Библиотекарь
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 7432
     components:
     - type: Transform
@@ -58817,6 +58835,9 @@ entities:
       pos: 11.5,37.5
     - type: FaxMachine
       name: Общественный
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 7434
     components:
     - type: Transform
@@ -58829,6 +58850,9 @@ entities:
       pos: -23.5,-19.5
     - type: FaxMachine
       name: Инженерия
+    - type: DepartmentGoalReceiver
+      departments:
+      - Engineering
   - uid: 13712
     components:
     - type: Transform
@@ -58836,6 +58860,9 @@ entities:
       pos: -23.5,-0.5
     - type: FaxMachine
       name: Научный руководитель
+    - type: DepartmentGoalReceiver
+      departments:
+      - Science
   - uid: 17922
     components:
     - type: Transform

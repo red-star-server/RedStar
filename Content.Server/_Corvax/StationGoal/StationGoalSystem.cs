@@ -68,7 +68,8 @@ public sealed partial class StationGoalSystem : EntitySystem
     /// </summary>
     public bool TryPickGoal(Entity<StationGoalComponent> station,
         ProtoId<DepartmentPrototype> department,
-        [System.Diagnostics.CodeAnalysis.NotNullWhen(true)] out StationGoalPrototype? goal)
+        [System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
+        out StationGoalPrototype? goal)
     {
         var playerCount = _playerManager.PlayerCount;
 
@@ -84,10 +85,12 @@ public sealed partial class StationGoalSystem : EntitySystem
     }
 
     /// <summary>
-    /// Sends a department goal to the faxes of the department and the faxes receiving copies.
+    /// Sends a department goal to the department faxes, the captain's fax, and Central Command.
     /// </summary>
+    /// <param name="goal"></param>
     /// <param name="replace">Whether the goal replaces current goals of the department or is added to them.</param>
     /// <param name="announce">Whether to publish a news article about the goal.</param>
+    /// <param name="station"></param>
     /// <returns>True if at least one station fax received the goal.</returns>
     public bool SendDepartmentGoal(EntityUid station, StationGoalPrototype goal, bool replace, bool announce)
     {
@@ -113,18 +116,25 @@ public sealed partial class StationGoalSystem : EntitySystem
 
         var wasSent = false;
 
-        var query = EntityQueryEnumerator<DepartmentGoalReceiverComponent, FaxMachineComponent>();
-        while (query.MoveNext(out var faxUid, out var receiver, out var fax))
+        var query = EntityQueryEnumerator<FaxMachineComponent>();
+        while (query.MoveNext(out var faxUid, out var fax))
         {
             var ownStation = _station.GetOwningStation(faxUid) == station;
+            var receivesAll = fax.ReceiveStationGoal;
+            var receivesDepartment = false;
 
-            if (!receiver.ReceiveAllStations &&
-                !(ownStation && (receiver.ReceiveAll || receiver.Departments.Contains(goal.Department))))
+            if (TryComp<DepartmentGoalReceiverComponent>(faxUid, out var receiver))
+            {
+                receivesAll |= receiver.ReceiveAll;
+                receivesDepartment = receiver.Departments.Contains(goal.Department);
+            }
+
+            if (!fax.ReceiveAllStationGoals && (!ownStation || !(receivesAll || receivesDepartment)))
                 continue;
 
             _fax.Receive(faxUid, printout, null, fax);
 
-            wasSent |= ownStation;
+            wasSent = true;
         }
 
         if (!wasSent)

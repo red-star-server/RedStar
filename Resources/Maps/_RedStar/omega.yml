@@ -43039,6 +43039,9 @@ entities:
       pos: 20.5,21.5
     - type: FaxMachine
       name: Cargo
+    - type: DepartmentGoalReceiver
+      departments:
+      - Cargo
   - uid: 4856
     components:
     - type: Transform
@@ -43046,6 +43049,9 @@ entities:
       pos: 17.5,31.5
     - type: FaxMachine
       name: QM's Office
+    - type: DepartmentGoalReceiver
+      departments:
+      - Cargo
   - uid: 6625
     components:
     - type: Transform
@@ -43053,6 +43059,9 @@ entities:
       pos: -34.5,14.5
     - type: FaxMachine
       name: Head of Security
+    - type: DepartmentGoalReceiver
+      departments:
+      - Security
   - uid: 7216
     components:
     - type: Transform
@@ -43060,6 +43069,9 @@ entities:
       pos: -1.5,-24.5
     - type: FaxMachine
       name: Arrivals Secpost
+    - type: DepartmentGoalReceiver
+      departments:
+      - Security
   - uid: 7230
     components:
     - type: Transform
@@ -43067,6 +43079,9 @@ entities:
       pos: 6.5,24.5
     - type: FaxMachine
       name: HoP Office
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 7458
     components:
     - type: Transform
@@ -43074,6 +43089,9 @@ entities:
       pos: -24.5,-25.5
     - type: FaxMachine
       name: CMO's Office
+    - type: DepartmentGoalReceiver
+      departments:
+      - Medical
   - uid: 7827
     components:
     - type: Transform
@@ -43081,6 +43099,9 @@ entities:
       pos: -32.5,16.5
     - type: FaxMachine
       name: Security
+    - type: DepartmentGoalReceiver
+      departments:
+      - Security
   - uid: 12428
     components:
     - type: Transform
@@ -43088,6 +43109,9 @@ entities:
       pos: -32.5,-15.5
     - type: FaxMachine
       name: Library
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 13774
     components:
     - type: Transform
@@ -43095,6 +43119,9 @@ entities:
       pos: -41.5,-7.5
     - type: FaxMachine
       name: Engineering
+    - type: DepartmentGoalReceiver
+      departments:
+      - Engineering
   - uid: 13862
     components:
     - type: Transform

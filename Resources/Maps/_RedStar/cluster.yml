@@ -37126,6 +37126,9 @@ entities:
       pos: -22.5,11.5
     - type: FaxMachine
       name: Medical
+    - type: DepartmentGoalReceiver
+      departments:
+      - Medical
   - uid: 4111
     components:
     - type: Transform
@@ -37140,6 +37143,9 @@ entities:
       pos: -0.5,21.5
     - type: FaxMachine
       name: HoP Office
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 5582
     components:
     - type: Transform
@@ -37147,6 +37153,9 @@ entities:
       pos: -37.5,-4.5
     - type: FaxMachine
       name: Library
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 5974
     components:
     - type: Transform
@@ -37154,6 +37163,9 @@ entities:
       pos: 4.5,7.5
     - type: FaxMachine
       name: Bar
+    - type: DepartmentGoalReceiver
+      departments:
+      - Service
   - uid: 6027
     components:
     - type: Transform
@@ -37161,6 +37173,9 @@ entities:
       pos: -16.5,-3.5
     - type: FaxMachine
       name: Science
+    - type: DepartmentGoalReceiver
+      departments:
+      - Science
   - uid: 6785
     components:
     - type: Transform
@@ -37168,6 +37183,9 @@ entities:
       pos: 11.5,-12.5
     - type: FaxMachine
       name: Engineering
+    - type: DepartmentGoalReceiver
+      departments:
+      - Engineering
   - uid: 7242
     components:
     - type: Transform
@@ -37175,6 +37193,9 @@ entities:
       pos: 11.5,-17.5
     - type: FaxMachine
       name: Cargo
+    - type: DepartmentGoalReceiver
+      departments:
+      - Cargo
   - uid: 9129
     components:
     - type: Transform
@@ -37189,6 +37210,9 @@ entities:
       pos: 20.5,16.5
     - type: FaxMachine
       name: служба безопасности
+    - type: DepartmentGoalReceiver
+      departments:
+      - Security
   - uid: 10478
     components:
     - type: Transform
@@ -37196,6 +37220,9 @@ entities:
       pos: 29.5,20.5
     - type: FaxMachine
       name: офис ГСБ
+    - type: DepartmentGoalReceiver
+      departments:
+      - Security
 - proto: FaxMachineCaptain
   entities:
   - uid: 4102
