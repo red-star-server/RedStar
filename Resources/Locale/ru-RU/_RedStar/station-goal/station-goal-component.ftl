@@ -4,7 +4,7 @@ station-goal-news-title = Цели отделов: { $station }
 station-goal-news-author = Генеральный штаб
 station-goal-news-summary-header = Генеральный штаб объявляет задачи станции { $station }:
 station-goal-news-summary-entry = { $department } — { $goal }
-station-goal-news-update-title = Новые директивы станции { $station }
+station-goal-news-update-title = Цели смены { $station }
 station-goal-news-replaced = Цель отдела «{ $department }» заменена: { $goal }.
 station-goal-news-added = Отделу «{ $department }» добавлена цель: { $goal }.
 

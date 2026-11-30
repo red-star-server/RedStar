@@ -52073,160 +52073,137 @@ entities:
       pos: 21.5,-4.5
 - proto: FaxMachineBase
   entities:
-  - uid: 1649
-    components:
-    - type: Transform
-      parent: 2
-      pos: 8.5,3.5
-    - type: FaxMachine
-      name: Library
-    - type: DepartmentGoalReceiver
-      departments:
-      - Service
-  - uid: 2220
-    components:
-    - type: Transform
-      parent: 2
-      pos: 38.5,22.5
-    - type: FaxMachine
-      name: Brig
-    - type: DepartmentGoalReceiver
-      departments:
-      - Security
-  - uid: 2394
-    components:
-    - type: Transform
-      parent: 2
-      pos: 12.5,-33.5
-    - type: FaxMachine
-      name: CE Office
-    - type: DepartmentGoalReceiver
-      departments:
-      - Engineering
   - uid: 3109
     components:
     - type: Transform
       parent: 2
       pos: 59.5,36.5
-  - uid: 5343
-    components:
-    - type: Transform
-      parent: 2
-      pos: 36.5,24.5
     - type: FaxMachine
-      name: Security
-    - type: DepartmentGoalReceiver
-      departments:
-      - Security
-  - uid: 5361
-    components:
-    - type: Transform
-      parent: 2
-      pos: 60.5,20.5
-    - type: FaxMachine
-      name: Science
-    - type: DepartmentGoalReceiver
-      departments:
-      - Science
+      name: Факс
   - uid: 6351
     components:
     - type: Transform
       parent: 2
       pos: 65.5,11.5
-  - uid: 7668
-    components:
-    - type: Transform
-      parent: 2
-      pos: 15.5,25.5
     - type: FaxMachine
-      name: Cargo
-    - type: DepartmentGoalReceiver
-      departments:
-      - Cargo
-  - uid: 7728
-    components:
-    - type: Transform
-      parent: 2
-      pos: -1.5,-11.5
-    - type: FaxMachine
-      name: Law Office
-    - type: DepartmentGoalReceiver
-      departments:
-      - Service
-  - uid: 7946
-    components:
-    - type: Transform
-      parent: 2
-      pos: 46.5,42.5
-    - type: FaxMachine
-      name: Head of Security
-    - type: DepartmentGoalReceiver
-      departments:
-      - Security
-  - uid: 8080
-    components:
-    - type: Transform
-      parent: 2
-      pos: 9.5,18.5
-    - type: FaxMachine
-      name: Quartermaster
-    - type: DepartmentGoalReceiver
-      departments:
-      - Cargo
+      name: Факс
   - uid: 9006
     components:
     - type: Transform
       parent: 2
       pos: 18.5,29.5
     - type: FaxMachine
-      name: Court Room
-  - uid: 10070
-    components:
-    - type: Transform
-      parent: 2
-      pos: 58.5,-9.5
-    - type: FaxMachine
-      name: CMO Office
-    - type: DepartmentGoalReceiver
-      departments:
-      - Medical
-  - uid: 10271
-    components:
-    - type: Transform
-      parent: 2
-      pos: 18.5,-2.5
-    - type: FaxMachine
-      name: HoP Office
-    - type: DepartmentGoalReceiver
-      departments:
-      - Service
-  - uid: 11002
-    components:
-    - type: Transform
-      parent: 2
-      pos: 19.5,-26.5
-    - type: FaxMachine
-      name: Engineering
-    - type: DepartmentGoalReceiver
-      departments:
-      - Engineering
+      name: Зал суда
   - uid: 11947
     components:
     - type: Transform
       parent: 2
       pos: 23.5,40.5
     - type: FaxMachine
-      name: Conference Room
+      name: Конференц-зал
+- proto: FaxMachineDepartmentCargo
+  entities:
+  - uid: 7668
+    components:
+    - type: Transform
+      parent: 2
+      pos: 15.5,25.5
+    - type: FaxMachine
+      name: Снабжение
+  - uid: 8080
+    components:
+    - type: Transform
+      parent: 2
+      pos: 9.5,18.5
+    - type: FaxMachine
+      name: Кабинет квартирмейстера
+- proto: FaxMachineDepartmentEngineering
+  entities:
+  - uid: 2394
+    components:
+    - type: Transform
+      parent: 2
+      pos: 12.5,-33.5
+    - type: FaxMachine
+      name: Кабинет старшего инженера
+  - uid: 11002
+    components:
+    - type: Transform
+      parent: 2
+      pos: 19.5,-26.5
+    - type: FaxMachine
+      name: Инженерный отдел
+- proto: FaxMachineDepartmentMedical
+  entities:
+  - uid: 10070
+    components:
+    - type: Transform
+      parent: 2
+      pos: 58.5,-9.5
+    - type: FaxMachine
+      name: Кабинет главного врача
   - uid: 14996
     components:
     - type: Transform
       parent: 2
       pos: 50.5,4.5
     - type: FaxMachine
-      name: Medical
-    - type: DepartmentGoalReceiver
-      departments:
-      - Medical
+      name: Медицинский отдел
+- proto: FaxMachineDepartmentScience
+  entities:
+  - uid: 5361
+    components:
+    - type: Transform
+      parent: 2
+      pos: 60.5,20.5
+    - type: FaxMachine
+      name: Научный отдел
+- proto: FaxMachineDepartmentSecurity
+  entities:
+  - uid: 2220
+    components:
+    - type: Transform
+      parent: 2
+      pos: 38.5,22.5
+    - type: FaxMachine
+      name: Бриг
+  - uid: 5343
+    components:
+    - type: Transform
+      parent: 2
+      pos: 36.5,24.5
+    - type: FaxMachine
+      name: Служба безопасности
+  - uid: 7946
+    components:
+    - type: Transform
+      parent: 2
+      pos: 46.5,42.5
+    - type: FaxMachine
+      name: Кабинет главы службы безопасности
+- proto: FaxMachineDepartmentService
+  entities:
+  - uid: 1649
+    components:
+    - type: Transform
+      parent: 2
+      pos: 8.5,3.5
+    - type: FaxMachine
+      name: Библиотека
+  - uid: 7728
+    components:
+    - type: Transform
+      parent: 2
+      pos: -1.5,-11.5
+    - type: FaxMachine
+      name: Кабинет юриста
+  - uid: 10271
+    components:
+    - type: Transform
+      parent: 2
+      pos: 18.5,-2.5
+    - type: FaxMachine
+      name: Кабинет главы персонала
 - proto: FaxMachineCaptain
   entities:
   - uid: 5329
@@ -52234,6 +52211,8 @@ entities:
     - type: Transform
       parent: 2
       pos: 30.5,42.5
+    - type: FaxMachine
+      name: Кабинет капитана
 - proto: FilingCabinetDrawer
   entities:
   - uid: 14574

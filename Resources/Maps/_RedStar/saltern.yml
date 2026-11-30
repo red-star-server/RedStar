@@ -33441,73 +33441,65 @@ entities:
       pos: 5.5,29.5
 - proto: FaxMachineBase
   entities:
-  - uid: 683
-    components:
-    - type: Transform
-      parent: 31
-      pos: 14.5,-4.5
-    - type: FaxMachine
-      name: Medical
-    - type: DepartmentGoalReceiver
-      departments:
-      - Medical
-  - uid: 1264
-    components:
-    - type: Transform
-      parent: 31
-      pos: 40.5,4.5
-    - type: FaxMachine
-      name: Engineering
-    - type: DepartmentGoalReceiver
-      departments:
-      - Engineering
-  - uid: 2045
-    components:
-    - type: Transform
-      parent: 31
-      pos: -17.5,-25.5
-    - type: FaxMachine
-      name: Science
-    - type: DepartmentGoalReceiver
-      departments:
-      - Science
-  - uid: 8323
-    components:
-    - type: Transform
-      parent: 31
-      pos: 9.5,-28.5
-    - type: FaxMachine
-      name: Library
-    - type: DepartmentGoalReceiver
-      departments:
-      - Service
-  - uid: 8994
-    components:
-    - type: Transform
-      parent: 31
-      pos: 13.5,12.5
-    - type: FaxMachine
-      name: Cargo
-    - type: DepartmentGoalReceiver
-      departments:
-      - Cargo
-  - uid: 9687
-    components:
-    - type: Transform
-      parent: 31
-      pos: 8.5,18.5
-    - type: FaxMachine
-      name: HoP's office
-    - type: DepartmentGoalReceiver
-      departments:
-      - Service
   - uid: 10825
     components:
     - type: Transform
       parent: 31
       pos: 1.5,32.5
     - type: FaxMachine
-      name: Bridge
+      name: Капитанский мостик
+- proto: FaxMachineDepartmentCargo
+  entities:
+  - uid: 8994
+    components:
+    - type: Transform
+      parent: 31
+      pos: 13.5,12.5
+    - type: FaxMachine
+      name: Снабжение
+- proto: FaxMachineDepartmentEngineering
+  entities:
+  - uid: 1264
+    components:
+    - type: Transform
+      parent: 31
+      pos: 40.5,4.5
+    - type: FaxMachine
+      name: Инженерный отдел
+- proto: FaxMachineDepartmentMedical
+  entities:
+  - uid: 683
+    components:
+    - type: Transform
+      parent: 31
+      pos: 14.5,-4.5
+    - type: FaxMachine
+      name: Медицинский отдел
+- proto: FaxMachineDepartmentScience
+  entities:
+  - uid: 2045
+    components:
+    - type: Transform
+      parent: 31
+      pos: -17.5,-25.5
+    - type: FaxMachine
+      name: Научный отдел
+- proto: FaxMachineDepartmentService
+  entities:
+  - uid: 8323
+    components:
+    - type: Transform
+      parent: 31
+      pos: 9.5,-28.5
+    - type: FaxMachine
+      name: Библиотека
+  - uid: 9687
+    components:
+    - type: Transform
+      parent: 31
+      pos: 8.5,18.5
+    - type: FaxMachine
+      name: Кабинет главы персонала
 - proto: FaxMachineCaptain
   entities:
   - uid: 9686
@@ -33516,7 +33508,7 @@ entities:
       parent: 31
       pos: 7.5,24.5
     - type: FaxMachine
-      name: Captain's office
+      name: Кабинет капитана
 - proto: FilingCabinetDrawerRandom
   entities:
   - uid: 4637
