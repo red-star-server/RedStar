@@ -136,7 +136,7 @@ public sealed partial class StationGoalSystem : EntitySystem
 
             _fax.Receive(faxUid, printout, null, fax);
 
-            wasSent = true;
+            wasSent |= ownStation;
         }
 
         if (!wasSent)
