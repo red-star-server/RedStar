@@ -20,4 +20,10 @@ public sealed partial class DepartmentGoalReceiverComponent : Component
     /// </summary>
     [DataField]
     public bool ReceiveAll;
+
+    /// <summary>
+    /// Receive goals for all stations, not just the owning station.
+    /// </summary>
+    [DataField]
+    public bool ReceiveAllStations;
 }

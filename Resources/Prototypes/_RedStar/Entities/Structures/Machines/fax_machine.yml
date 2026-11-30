@@ -1,0 +1,55 @@
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineDepartmentCargo
+  components:
+  - type: DepartmentGoalReceiver
+    departments:
+    - Cargo
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineDepartmentEngineering
+  components:
+  - type: DepartmentGoalReceiver
+    departments:
+    - Engineering
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineDepartmentMedical
+  components:
+  - type: DepartmentGoalReceiver
+    departments:
+    - Medical
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineDepartmentScience
+  components:
+  - type: DepartmentGoalReceiver
+    departments:
+    - Science
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineDepartmentSecurity
+  components:
+  - type: DepartmentGoalReceiver
+    departments:
+    - Security
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineDepartmentService
+  components:
+  - type: DepartmentGoalReceiver
+    departments:
+    - Service
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineDepartmentCommand
+  components:
+  - type: DepartmentGoalReceiver
+    departments:
+    - Command

@@ -120,16 +120,18 @@ public sealed partial class StationGoalSystem : EntitySystem
         while (query.MoveNext(out var faxUid, out var fax))
         {
             var ownStation = _station.GetOwningStation(faxUid) == station;
-            var receivesAll = fax.ReceiveStationGoal;
+            var receivesAll = false;
             var receivesDepartment = false;
+            var receivesAllStations = false;
 
             if (TryComp<DepartmentGoalReceiverComponent>(faxUid, out var receiver))
             {
                 receivesAll |= receiver.ReceiveAll;
                 receivesDepartment = receiver.Departments.Contains(goal.Department);
+                receivesAllStations = receiver.ReceiveAllStations;
             }
 
-            if (!fax.ReceiveAllStationGoals && (!ownStation || !(receivesAll || receivesDepartment)))
+            if (!receivesAllStations && (!ownStation || !(receivesAll || receivesDepartment)))
                 continue;
 
             _fax.Receive(faxUid, printout, null, fax);

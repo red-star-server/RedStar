@@ -110,7 +110,10 @@
   - type: FaxMachine
     name: "Central Command"
     notifyAdmins: true
-    receiveAllStationGoals: true # Corvax-StationGoal
+  # RS14-start
+  - type: DepartmentGoalReceiver
+    receiveAllStations: true
+  # RS14-end
 
 - type: entity
   parent: FaxMachineBase
@@ -145,7 +148,10 @@
     - type: FaxMachine
       name: "Captain's Office"
       receiveNukeCodes: true
-      receiveStationGoal: true # Corvax-StationGoal
+    # RS14-start
+    - type: DepartmentGoalReceiver
+      receiveAll: true
+    # RS14-end
     - type: StealTarget
       stealGroup:
       - FaxMachineCaptain
