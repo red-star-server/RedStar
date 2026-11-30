@@ -60,6 +60,13 @@ public sealed partial class LobbyUIController : UIController, IOnStateEntered<Lo
             _profileEditor?.RefreshFlavorText();
         });
 
+        // RS14-start
+        _configurationManager.OnValueChanged(CCVars.ErpStatus, args =>
+        {
+            _profileEditor?.RefreshErpStatus();
+        });
+        // RS14-end
+
         _configurationManager.OnValueChanged(CCVars.GameRoleTimers, _ => RefreshProfileEditor());
         _configurationManager.OnValueChanged(CCVars.GameRoleLoadoutTimers, _ => RefreshProfileEditor());
 
