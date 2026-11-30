@@ -12,12 +12,6 @@ station-goal-cargo-sender = Генеральный штаб
 station-goal-cargo-description = Материальное обеспечение выполнения цели отдела
 station-goal-cargo-destination = В распоряжение отдела { $department }
 
-station-goal-name-maintenance = Поддержание станции
-station-goal-maintenance =
-    { "" }[bold]Цель - поддержание станции в рабочем состоянии.[/bold]
-
-    Ваша станция должна провести в рабочем состоянии как минимум 2 часа.
-
 station-goal-name-singularity = Сингулярный реактор
 station-goal-singularity =
     { "" }[bold]Цель - постройка генератора, основанного на сингулярности.[/bold]

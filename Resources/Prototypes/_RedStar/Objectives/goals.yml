@@ -1,12 +1,4 @@
-# General goals
-- type: stationGoal
-  id: Maintenance
-  department: Engineering
-  name: station-goal-name-maintenance
-  text: station-goal-maintenance
-  paperwork: StationGoal
-  maxPlayers: 15
-
+# Engineering goals
 - type: stationGoal
   id: Singularity
   department: Engineering
@@ -24,38 +16,6 @@
   minPlayers: 10
 
 - type: stationGoal
-  id: Artifacts
-  department: Science
-  name: station-goal-name-artifacts
-  text: station-goal-artifacts
-  paperwork: StationGoal
-  minPlayers: 15
-
-- type: stationGoal
-  id: Bank
-  department: Cargo
-  name: station-goal-name-bank
-  text: station-goal-bank
-  paperwork: StationGoal
-  minPlayers: 15
-
-- type: stationGoal
-  id: Zoo
-  department: Service
-  name: station-goal-name-zoo
-  text: station-goal-zoo
-  paperwork: StationGoal
-  minPlayers: 5
-
-- type: stationGoal
-  id: MiningOutpost
-  department: Cargo
-  name: station-goal-name-mining-outpost
-  text: station-goal-mining-outpost
-  paperwork: StationGoal
-  minPlayers: 15
-
-- type: stationGoal
   id: Tesla
   department: Engineering
   name: station-goal-name-tesla
@@ -64,24 +24,40 @@
   minPlayers: 15
 
 - type: stationGoal
-  id: SecurityTraining
-  department: Security
-  name: station-goal-name-security
-  text: station-goal-security
-  paperwork: StationGoal
-  minPlayers: 15
-
-- type: stationGoal
   id: ShuttleMed
-  department: Medical
+  department: Engineering
   name: station-goal-name-shuttle-med
   text: station-goal-shuttle-med
   paperwork: StationGoal
   minPlayers: 10
 
 - type: stationGoal
+  id: Bank
+  department: Engineering
+  name: station-goal-name-bank
+  text: station-goal-bank
+  paperwork: StationGoal
+  minPlayers: 15
+
+- type: stationGoal
+  id: Zoo
+  department: Engineering
+  name: station-goal-name-zoo
+  text: station-goal-zoo
+  paperwork: StationGoal
+  minPlayers: 5
+
+- type: stationGoal
+  id: MiningOutpost
+  department: Engineering
+  name: station-goal-name-mining-outpost
+  text: station-goal-mining-outpost
+  paperwork: StationGoal
+  minPlayers: 15
+
+- type: stationGoal
   id: ShuttleSec
-  department: Security
+  department: Engineering
   name: station-goal-name-shuttle-sec
   text: station-goal-shuttle-sec
   paperwork: StationGoal
@@ -89,7 +65,7 @@
 
 - type: stationGoal
   id: ShuttleRnd
-  department: Science
+  department: Engineering
   name: station-goal-name-shuttle-rnd
   text: station-goal-shuttle-rnd
   paperwork: StationGoal
@@ -97,7 +73,7 @@
 
 - type: stationGoal
   id: ShuttleSrv
-  department: Service
+  department: Engineering
   name: station-goal-name-shuttle-srv
   text: station-goal-shuttle-srv
   paperwork: StationGoal
@@ -105,7 +81,7 @@
 
 - type: stationGoal
   id: ShuttleEmergency
-  department: Command
+  department: Engineering
   name: station-goal-name-shuttle-emergency
   text: station-goal-shuttle-emergency
   paperwork: StationGoal
@@ -113,7 +89,7 @@
 
 - type: stationGoal
   id: Theatre
-  department: Service
+  department: Engineering
   name: station-goal-name-theatre
   text: station-goal-theatre
   paperwork: StationGoal
@@ -121,7 +97,7 @@
 
 - type: stationGoal
   id: CellAI
-  department: Science
+  department: Engineering
   name: station-goal-name-ai
   text: station-goal-ai
   paperwork: StationGoal
@@ -129,7 +105,7 @@
 
 - type: stationGoal
   id: Botany
-  department: Service
+  department: Engineering
   name: station-goal-name-botany
   text: station-goal-botany
   paperwork: StationGoal
@@ -137,12 +113,30 @@
 
 - type: stationGoal
   id: Bunker
-  department: Security
+  department: Engineering
   name: station-goal-name-bunker
   text: station-goal-bunker
   paperwork: StationGoal
   minPlayers: 15
 
+- type: stationGoal
+  id: SecurityTraining
+  department: Engineering
+  name: station-goal-name-security
+  text: station-goal-security
+  paperwork: StationGoal
+  minPlayers: 15
+
+# Science goals
+- type: stationGoal
+  id: Artifacts
+  department: Science
+  name: station-goal-name-artifacts
+  text: station-goal-artifacts
+  paperwork: StationGoal
+  minPlayers: 15
+
+# Medical goals
 - type: stationGoal
   id: VirusologyAmbusol
   department: Medical
