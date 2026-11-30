@@ -30550,38 +30550,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 3.5,18.5
-    - type: FaxMachine
-      name: Факс
-  - uid: 2699
-    components:
-    - type: Transform
-      parent: 2
-      pos: 2.5,-0.5
-    - type: FaxMachine
-      receiveNukeCodes: True
-      name: Мостик
-    - type: DepartmentGoalReceiver
-      receiveAll: True
-- proto: FaxMachineDepartmentCargo
-  entities:
-  - uid: 2697
-    components:
-    - type: Transform
-      parent: 2
-      pos: 14.5,8.5
-    - type: FaxMachine
-      name: Снабжение
-- proto: FaxMachineDepartmentEngineering
-  entities:
-  - uid: 2698
-    components:
-    - type: Transform
-      parent: 2
-      pos: 15.5,3.5
-    - type: FaxMachine
-      name: Инженерный отдел
-- proto: FaxMachineDepartmentService
-  entities:
   - uid: 2696
     components:
     - type: Transform
@@ -30589,6 +30557,29 @@ entities:
       pos: -18.5,24.5
     - type: FaxMachine
       name: Библиотека
+  - uid: 2697
+    components:
+    - type: Transform
+      parent: 2
+      pos: 14.5,8.5
+    - type: FaxMachine
+      name: Снабжение
+  - uid: 2698
+    components:
+    - type: Transform
+      parent: 2
+      pos: 15.5,3.5
+    - type: FaxMachine
+      name: Инженерный
+  - uid: 2699
+    components:
+    - type: Transform
+      parent: 2
+      pos: 2.5,-0.5
+    - type: FaxMachine
+      receiveStationGoal: True
+      receiveNukeCodes: True
+      name: Мостик
 - proto: FaxMachineSyndie
   entities:
   - uid: 2700
@@ -30596,8 +30587,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -21.5,10.5
-    - type: FaxMachine
-      name: Синдикат
 - proto: FenceMetalCorner
   entities:
   - uid: 2701

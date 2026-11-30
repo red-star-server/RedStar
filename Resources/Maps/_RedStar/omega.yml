@@ -43032,86 +43032,76 @@ entities:
       pos: 7.5,-39.5
 - proto: FaxMachineBase
   entities:
-  - uid: 13862
-    components:
-    - type: Transform
-      parent: 4812
-      pos: -3.5,34.5
-    - type: FaxMachine
-      name: Капитанский мостик
-- proto: FaxMachineDepartmentCargo
-  entities:
   - uid: 2493
     components:
     - type: Transform
       parent: 4812
       pos: 20.5,21.5
     - type: FaxMachine
-      name: Снабжение
+      name: Cargo
   - uid: 4856
     components:
     - type: Transform
       parent: 4812
       pos: 17.5,31.5
     - type: FaxMachine
-      name: Кабинет квартирмейстера
-- proto: FaxMachineDepartmentEngineering
-  entities:
-  - uid: 13774
-    components:
-    - type: Transform
-      parent: 4812
-      pos: -41.5,-7.5
-    - type: FaxMachine
-      name: Инженерный отдел
-- proto: FaxMachineDepartmentMedical
-  entities:
-  - uid: 7458
-    components:
-    - type: Transform
-      parent: 4812
-      pos: -24.5,-25.5
-    - type: FaxMachine
-      name: Кабинет главного врача
-- proto: FaxMachineDepartmentSecurity
-  entities:
+      name: QM's Office
   - uid: 6625
     components:
     - type: Transform
       parent: 4812
       pos: -34.5,14.5
     - type: FaxMachine
-      name: Кабинет главы службы безопасности
+      name: Head of Security
   - uid: 7216
     components:
     - type: Transform
       parent: 4812
       pos: -1.5,-24.5
     - type: FaxMachine
-      name: Пост охраны зоны прибытия
-  - uid: 7827
-    components:
-    - type: Transform
-      parent: 4812
-      pos: -32.5,16.5
-    - type: FaxMachine
-      name: Служба безопасности
-- proto: FaxMachineDepartmentService
-  entities:
+      name: Arrivals Secpost
   - uid: 7230
     components:
     - type: Transform
       parent: 4812
       pos: 6.5,24.5
     - type: FaxMachine
-      name: Кабинет главы персонала
+      name: HoP Office
+  - uid: 7458
+    components:
+    - type: Transform
+      parent: 4812
+      pos: -24.5,-25.5
+    - type: FaxMachine
+      name: CMO's Office
+  - uid: 7827
+    components:
+    - type: Transform
+      parent: 4812
+      pos: -32.5,16.5
+    - type: FaxMachine
+      name: Security
   - uid: 12428
     components:
     - type: Transform
       parent: 4812
       pos: -32.5,-15.5
     - type: FaxMachine
-      name: Библиотека
+      name: Library
+  - uid: 13774
+    components:
+    - type: Transform
+      parent: 4812
+      pos: -41.5,-7.5
+    - type: FaxMachine
+      name: Engineering
+  - uid: 13862
+    components:
+    - type: Transform
+      parent: 4812
+      pos: -3.5,34.5
+    - type: FaxMachine
+      name: Bridge
 - proto: FaxMachineCaptain
   entities:
   - uid: 7298
@@ -43119,8 +43109,6 @@ entities:
     - type: Transform
       parent: 4812
       pos: -12.5,22.5
-    - type: FaxMachine
-      name: Кабинет капитана
 - proto: FilingCabinet
   entities:
   - uid: 6441

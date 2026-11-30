@@ -58749,6 +58749,27 @@ entities:
       pos: -14.5,-8.5
 - proto: FaxMachineBase
   entities:
+  - uid: 3444
+    components:
+    - type: Transform
+      parent: 2
+      pos: -10.5,-23.5
+    - type: FaxMachine
+      name: Старший инженер
+  - uid: 7424
+    components:
+    - type: Transform
+      parent: 2
+      pos: 36.5,-6.5
+    - type: FaxMachine
+      name: Квартирмейстер
+  - uid: 7425
+    components:
+    - type: Transform
+      parent: 2
+      pos: 8.5,-18.5
+    - type: FaxMachine
+      name: Глава персонала
   - uid: 7426
     components:
     - type: Transform
@@ -58763,63 +58784,6 @@ entities:
       pos: -70.5,37.5
     - type: FaxMachine
       name: '[Не пишите сюда пожалуйста]'
-  - uid: 7429
-    components:
-    - type: Transform
-      parent: 2
-      pos: 28.5,-2.5
-    - type: FaxMachine
-      name: Факс
-  - uid: 7434
-    components:
-    - type: Transform
-      parent: 2
-      pos: -27.5,10.5
-    - type: FaxMachine
-      name: Факс
-  - uid: 17922
-    components:
-    - type: Transform
-      parent: 16911
-      pos: 37.5,-2.5
-    - type: FaxMachine
-      name: NT-LH Мусоровоз
-- proto: FaxMachineDepartmentCargo
-  entities:
-  - uid: 7424
-    components:
-    - type: Transform
-      parent: 2
-      pos: 36.5,-6.5
-    - type: FaxMachine
-      name: Квартирмейстер
-- proto: FaxMachineDepartmentEngineering
-  entities:
-  - uid: 3444
-    components:
-    - type: Transform
-      parent: 2
-      pos: -10.5,-23.5
-    - type: FaxMachine
-      name: Старший инженер
-  - uid: 9166
-    components:
-    - type: Transform
-      parent: 2
-      pos: -23.5,-19.5
-    - type: FaxMachine
-      name: Инженерия
-- proto: FaxMachineDepartmentScience
-  entities:
-  - uid: 13712
-    components:
-    - type: Transform
-      parent: 2
-      pos: -23.5,-0.5
-    - type: FaxMachine
-      name: Научный руководитель
-- proto: FaxMachineDepartmentSecurity
-  entities:
   - uid: 7428
     components:
     - type: Transform
@@ -58827,6 +58791,11 @@ entities:
       pos: 36.5,-24.5
     - type: FaxMachine
       name: Глава службы безопасности
+  - uid: 7429
+    components:
+    - type: Transform
+      parent: 2
+      pos: 28.5,-2.5
   - uid: 7430
     components:
     - type: Transform
@@ -58834,15 +58803,6 @@ entities:
       pos: 27.5,-36.5
     - type: FaxMachine
       name: Детектив
-- proto: FaxMachineDepartmentService
-  entities:
-  - uid: 7425
-    components:
-    - type: Transform
-      parent: 2
-      pos: 8.5,-18.5
-    - type: FaxMachine
-      name: Глава персонала
   - uid: 7431
     components:
     - type: Transform
@@ -58857,6 +58817,32 @@ entities:
       pos: 11.5,37.5
     - type: FaxMachine
       name: Общественный
+  - uid: 7434
+    components:
+    - type: Transform
+      parent: 2
+      pos: -27.5,10.5
+  - uid: 9166
+    components:
+    - type: Transform
+      parent: 2
+      pos: -23.5,-19.5
+    - type: FaxMachine
+      name: Инженерия
+  - uid: 13712
+    components:
+    - type: Transform
+      parent: 2
+      pos: -23.5,-0.5
+    - type: FaxMachine
+      name: Научный руководитель
+  - uid: 17922
+    components:
+    - type: Transform
+      parent: 16911
+      pos: 37.5,-2.5
+    - type: FaxMachine
+      name: NT-LH Мусоровоз
 - proto: FaxMachineCaptain
   entities:
   - uid: 7435

@@ -37119,58 +37119,69 @@ entities:
       pos: 3.5,-17.5
 - proto: FaxMachineBase
   entities:
-  - uid: 4111
-    components:
-    - type: Transform
-      parent: 1
-      pos: -8.5,31.5
-    - type: FaxMachine
-      name: Капитанский мостик
-  - uid: 9129
-    components:
-    - type: Transform
-      parent: 1
-      pos: 40.5,33.5
-    - type: FaxMachine
-      name: Зал суда
-- proto: FaxMachineDepartmentCargo
-  entities:
-  - uid: 7242
-    components:
-    - type: Transform
-      parent: 1
-      pos: 11.5,-17.5
-    - type: FaxMachine
-      name: Снабжение
-- proto: FaxMachineDepartmentEngineering
-  entities:
-  - uid: 6785
-    components:
-    - type: Transform
-      parent: 1
-      pos: 11.5,-12.5
-    - type: FaxMachine
-      name: Инженерный отдел
-- proto: FaxMachineDepartmentMedical
-  entities:
   - uid: 237
     components:
     - type: Transform
       parent: 1
       pos: -22.5,11.5
     - type: FaxMachine
-      name: Медицинский отдел
-- proto: FaxMachineDepartmentScience
-  entities:
+      name: Medical
+  - uid: 4111
+    components:
+    - type: Transform
+      parent: 1
+      pos: -8.5,31.5
+    - type: FaxMachine
+      name: Bridge
+  - uid: 4968
+    components:
+    - type: Transform
+      parent: 1
+      pos: -0.5,21.5
+    - type: FaxMachine
+      name: HoP Office
+  - uid: 5582
+    components:
+    - type: Transform
+      parent: 1
+      pos: -37.5,-4.5
+    - type: FaxMachine
+      name: Library
+  - uid: 5974
+    components:
+    - type: Transform
+      parent: 1
+      pos: 4.5,7.5
+    - type: FaxMachine
+      name: Bar
   - uid: 6027
     components:
     - type: Transform
       parent: 1
       pos: -16.5,-3.5
     - type: FaxMachine
-      name: Научный отдел
-- proto: FaxMachineDepartmentSecurity
-  entities:
+      name: Science
+  - uid: 6785
+    components:
+    - type: Transform
+      parent: 1
+      pos: 11.5,-12.5
+    - type: FaxMachine
+      name: Engineering
+  - uid: 7242
+    components:
+    - type: Transform
+      parent: 1
+      pos: 11.5,-17.5
+    - type: FaxMachine
+      name: Cargo
+  - uid: 9129
+    components:
+    - type: Transform
+      parent: 1
+      pos: 40.5,33.5
+    - type: FaxMachine
+      name: Courthouse
   - uid: 9360
     components:
     - type: Transform
@@ -37185,29 +37196,6 @@ entities:
       pos: 29.5,20.5
     - type: FaxMachine
       name: офис ГСБ
-- proto: FaxMachineDepartmentService
-  entities:
-  - uid: 4968
-    components:
-    - type: Transform
-      parent: 1
-      pos: -0.5,21.5
-    - type: FaxMachine
-      name: Кабинет главы персонала
-  - uid: 5582
-    components:
-    - type: Transform
-      parent: 1
-      pos: -37.5,-4.5
-    - type: FaxMachine
-      name: Библиотека
-  - uid: 5974
-    components:
-    - type: Transform
-      parent: 1
-      pos: 4.5,7.5
-    - type: FaxMachine
-      name: Бар
 - proto: FaxMachineCaptain
   entities:
   - uid: 4102
@@ -37215,8 +37203,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 5.5,27.5
-    - type: FaxMachine
-      name: Кабинет капитана
 - proto: FilingCabinetDrawerRandom
   entities:
   - uid: 5500
