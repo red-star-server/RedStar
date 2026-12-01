@@ -108,7 +108,7 @@
     - state:
       map: [ "enum.FaxMachineVisuals.VisualState" ]
   - type: FaxMachine
-    name: "Central Command"
+    name: "Генеральный Штаб" # RS14
     notifyAdmins: true
   # RS14-start
   - type: DepartmentGoalReceiver
@@ -133,7 +133,7 @@
     - state:
       map: [ "enum.FaxMachineVisuals.VisualState" ]
   - type: FaxMachine
-    name: "ERR*?*%!"
+    name: "ОШИ*?*%!" # RS14
     responsePings: false
     notifyAdmins: true
   - type: Emagged
@@ -146,7 +146,7 @@
   suffix: NukeCodes
   components:
     - type: FaxMachine
-      name: "Captain's Office"
+      name: "Офис капитана" # RS14
       receiveNukeCodes: true
     # RS14-start
     - type: DepartmentGoalReceiver
