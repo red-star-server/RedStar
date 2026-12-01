@@ -1,114 +1,146 @@
-# General goals
-- type: stationGoal
-  id: Maintenance
-  text: station-goal-maintenance
-  paperwork: StationGoal
-  maxPlayers: 15
-
+# Engineering goals
 - type: stationGoal
   id: Singularity
+  department: Engineering
+  name: station-goal-name-singularity
   text: station-goal-singularity
   paperwork: StationGoal
   minPlayers: 15
 
 - type: stationGoal
   id: SolarPanels
+  department: Engineering
+  name: station-goal-name-solar-panels
   text: station-goal-solar-panels
   paperwork: StationGoal
   minPlayers: 10
 
 - type: stationGoal
-  id: Artifacts
-  text: station-goal-artifacts
+  id: Tesla
+  department: Engineering
+  name: station-goal-name-tesla
+  text: station-goal-tesla
   paperwork: StationGoal
   minPlayers: 15
 
 - type: stationGoal
+  id: ShuttleMed
+  department: Engineering
+  name: station-goal-name-shuttle-med
+  text: station-goal-shuttle-med
+  paperwork: StationGoal
+  minPlayers: 10
+
+- type: stationGoal
   id: Bank
+  department: Engineering
+  name: station-goal-name-bank
   text: station-goal-bank
   paperwork: StationGoal
   minPlayers: 15
 
 - type: stationGoal
   id: Zoo
+  department: Engineering
+  name: station-goal-name-zoo
   text: station-goal-zoo
   paperwork: StationGoal
   minPlayers: 5
 
 - type: stationGoal
   id: MiningOutpost
+  department: Engineering
+  name: station-goal-name-mining-outpost
   text: station-goal-mining-outpost
   paperwork: StationGoal
   minPlayers: 15
 
 - type: stationGoal
-  id: Tesla
-  text: station-goal-tesla
-  paperwork: StationGoal
-  minPlayers: 15
-
-- type: stationGoal
-  id: SecurityTraining
-  text: station-goal-security
-  paperwork: StationGoal
-  minPlayers: 15
-
-- type: stationGoal
-  id: ShuttleMed
-  text: station-goal-shuttle-med
-  paperwork: StationGoal
-  minPlayers: 10
-
-- type: stationGoal
   id: ShuttleSec
+  department: Engineering
+  name: station-goal-name-shuttle-sec
   text: station-goal-shuttle-sec
   paperwork: StationGoal
   minPlayers: 10
 
 - type: stationGoal
   id: ShuttleRnd
+  department: Engineering
+  name: station-goal-name-shuttle-rnd
   text: station-goal-shuttle-rnd
   paperwork: StationGoal
   minPlayers: 10
 
 - type: stationGoal
   id: ShuttleSrv
+  department: Engineering
+  name: station-goal-name-shuttle-srv
   text: station-goal-shuttle-srv
   paperwork: StationGoal
   minPlayers: 10
 
 - type: stationGoal
   id: ShuttleEmergency
+  department: Engineering
+  name: station-goal-name-shuttle-emergency
   text: station-goal-shuttle-emergency
   paperwork: StationGoal
   minPlayers: 10
 
 - type: stationGoal
   id: Theatre
+  department: Engineering
+  name: station-goal-name-theatre
   text: station-goal-theatre
   paperwork: StationGoal
   minPlayers: 10
 
 - type: stationGoal
   id: CellAI
+  department: Engineering
+  name: station-goal-name-ai
   text: station-goal-ai
   paperwork: StationGoal
   minPlayers: 15
 
 - type: stationGoal
   id: Botany
+  department: Engineering
+  name: station-goal-name-botany
   text: station-goal-botany
   paperwork: StationGoal
   minPlayers: 10
 
 - type: stationGoal
   id: Bunker
+  department: Engineering
+  name: station-goal-name-bunker
   text: station-goal-bunker
   paperwork: StationGoal
   minPlayers: 15
 
 - type: stationGoal
+  id: SecurityTraining
+  department: Engineering
+  name: station-goal-name-security
+  text: station-goal-security
+  paperwork: StationGoal
+  minPlayers: 15
+
+# Science goals
+- type: stationGoal
+  id: Artifacts
+  department: Science
+  name: station-goal-name-artifacts
+  text: station-goal-artifacts
+  paperwork: StationGoal
+  minPlayers: 15
+
+# Medical goals
+- type: stationGoal
   id: VirusologyAmbusol
+  department: Medical
+  name: station-goal-name-ambusol
   text: station-goal-ambusol
   paperwork: StationGoal
   minPlayers: 15

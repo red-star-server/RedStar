@@ -1,0 +1,76 @@
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineCargo
+  suffix: Cargo
+  components:
+  - type: FaxMachine
+    name: "Отдел снабжения"
+  - type: DepartmentGoalReceiver
+    departments:
+    - Cargo
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineEngineering
+  suffix: Engineering
+  components:
+  - type: FaxMachine
+    name: "Инженерный отдел"
+  - type: DepartmentGoalReceiver
+    departments:
+    - Engineering
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineMedical
+  suffix: Medical
+  components:
+  - type: FaxMachine
+    name: "Медицинский отдел"
+  - type: DepartmentGoalReceiver
+    departments:
+    - Medical
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineScience
+  suffix: Science
+  components:
+  - type: FaxMachine
+    name: "Научный отдел"
+  - type: DepartmentGoalReceiver
+    departments:
+    - Science
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineSecurity
+  suffix: Security
+  components:
+  - type: FaxMachine
+    name: "Милиция"
+  - type: DepartmentGoalReceiver
+    departments:
+    - Security
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineService
+  suffix: Service
+  components:
+  - type: FaxMachine
+    name: "Сервисный отдел"
+  - type: DepartmentGoalReceiver
+    departments:
+    - Service
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineCommand
+  suffix: Command
+  components:
+  - type: FaxMachine
+    name: "Командование"
+  - type: DepartmentGoalReceiver
+    departments:
+    - Command

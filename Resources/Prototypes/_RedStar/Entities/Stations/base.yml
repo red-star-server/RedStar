@@ -4,7 +4,6 @@
   components:
   - type: StationGoal
     goals:
-    - Maintenance
     - Singularity
     - SolarPanels
     - Artifacts

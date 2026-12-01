@@ -8,4 +8,4 @@ ent-FaxMachineSyndie = факс дальнего действия Синдика
     .suffix = Синдикат
 ent-FaxMachineCaptain = факс дальнего действия капитана
     .desc = { ent-FaxMachineBase.desc }
-    .suffix = ЯдерныеКоды
+    .suffix = Ядерные Коды

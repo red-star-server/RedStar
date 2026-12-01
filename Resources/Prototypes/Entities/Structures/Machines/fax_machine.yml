@@ -108,9 +108,12 @@
     - state:
       map: [ "enum.FaxMachineVisuals.VisualState" ]
   - type: FaxMachine
-    name: "Central Command"
+    name: "Генеральный Штаб" # RS14
     notifyAdmins: true
-    receiveAllStationGoals: true # Corvax-StationGoal
+  # RS14-start
+  - type: DepartmentGoalReceiver
+    receiveAllStations: true
+  # RS14-end
 
 - type: entity
   parent: FaxMachineBase
@@ -130,7 +133,7 @@
     - state:
       map: [ "enum.FaxMachineVisuals.VisualState" ]
   - type: FaxMachine
-    name: "ERR*?*%!"
+    name: "ОШИ*?*%!" # RS14
     responsePings: false
     notifyAdmins: true
   - type: Emagged
@@ -143,9 +146,12 @@
   suffix: NukeCodes
   components:
     - type: FaxMachine
-      name: "Captain's Office"
+      name: "Офис капитана" # RS14
       receiveNukeCodes: true
-      receiveStationGoal: true # Corvax-StationGoal
+    # RS14-start
+    - type: DepartmentGoalReceiver
+      receiveAll: true
+    # RS14-end
     - type: StealTarget
       stealGroup:
       - FaxMachineCaptain
