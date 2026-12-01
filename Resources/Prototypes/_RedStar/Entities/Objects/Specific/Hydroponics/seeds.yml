@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: SeedBase
   id: SakuraSeeds
   name: packet of sakura seeds

@@ -1,4 +1,4 @@
-﻿namespace Content.Server._RedStar.Xenobiology.Components;
+namespace Content.Server._RedStar.Xenobiology.Components;
 
 /// <summary>
 /// Marks a mutagenic injector with a running injection so that only active machines are updated.

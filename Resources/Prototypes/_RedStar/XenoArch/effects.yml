@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   id: XenoArtifactEffectCowSpawn
   parent: BaseXenoArtifactEffect
   description: Spontaneous organic creation

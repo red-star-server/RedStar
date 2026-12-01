@@ -62,4 +62,3 @@ public sealed partial class GeneticChamberComponent : Component
     [DataField(customTypeSerializer: typeof(TimeOffsetSerializer)), AutoPausedField]
     public TimeSpan Ends;
 }
-

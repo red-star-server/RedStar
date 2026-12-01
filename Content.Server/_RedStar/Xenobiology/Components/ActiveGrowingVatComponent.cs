@@ -1,4 +1,4 @@
-﻿namespace Content.Server._RedStar.Xenobiology.Components;
+namespace Content.Server._RedStar.Xenobiology.Components;
 
 /// <summary>
 /// Marks a growing vat that awaits evaluation or is processing a recipe so that only such vats are updated.

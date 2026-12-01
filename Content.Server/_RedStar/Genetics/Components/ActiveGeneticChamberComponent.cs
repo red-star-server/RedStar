@@ -1,4 +1,4 @@
-﻿namespace Content.Server._RedStar.Genetics.Components;
+namespace Content.Server._RedStar.Genetics.Components;
 
 /// <summary>
 /// Marks a genetic chamber with a running procedure so that only active chambers are updated.

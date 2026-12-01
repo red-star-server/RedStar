@@ -54,4 +54,3 @@ reagent-desc-fourteen-loko = Сильно переработанная жидк�
 
 reagent-name-shamblers-juice = сок Shambler
 reagent-desc-shamblers-juice = ~Встряхните мне немного этого сока Shambler!~
-

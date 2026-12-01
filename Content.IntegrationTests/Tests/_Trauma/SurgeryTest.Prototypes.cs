@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Linq;
 using Content.Shared._Trauma.Surgery.Graph;
 using Robust.Shared.Prototypes;

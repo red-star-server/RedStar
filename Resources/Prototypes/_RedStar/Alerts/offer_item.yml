@@ -1,4 +1,4 @@
-﻿- type: alert
+- type: alert
   id: Offer
   name: alerts-offer-name
   description: alerts-offer-desc

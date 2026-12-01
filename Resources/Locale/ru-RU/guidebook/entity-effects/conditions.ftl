@@ -104,3 +104,5 @@ entity-condition-guidebook-bloodlevel =
                 *[other] у цели от { NATURALFIXED($min, 2) }% до { NATURALFIXED($max, 2) }% крови
             }
     }
+
+entity-condition-guidebook-is-sleeping-condition = цель спит
