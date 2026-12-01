@@ -1,4 +1,4 @@
-﻿using Content.Shared._RedStar.Genetics.Data;
+using Content.Shared._RedStar.Genetics.Data;
 
 namespace Content.Client._RedStar.Genetics.UI;
 

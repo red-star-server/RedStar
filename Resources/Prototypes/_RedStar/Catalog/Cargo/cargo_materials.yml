@@ -1,4 +1,4 @@
-﻿- type: cargoProduct
+- type: cargoProduct
   id: MaterialMarble
   icon:
     sprite: _RedStar/Objects/Materials/marble.rsi

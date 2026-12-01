@@ -1,4 +1,4 @@
-﻿using System.Numerics;
+using System.Numerics;
 using Robust.Shared.Animations;
 using Robust.Shared.Prototypes;
 

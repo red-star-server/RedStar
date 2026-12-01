@@ -15,4 +15,3 @@ default-mixing-success = Вы смешиваете { $mixed } при помощ�
 bible-mixing-success = Вы благословляете { $mixed } при помощи { $mixer }
 spoon-mixing-success = Вы размешиваете { $mixed } при помощи { $mixer }
 handheld-centrifuge-success = Вы разделяете вещества при помощи { $mixed }
-

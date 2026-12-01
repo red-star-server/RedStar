@@ -88,4 +88,3 @@ public sealed partial class ShuttleComponent : Component
     [DataField]
     public bool Invulnerable = false;
 }
-

@@ -23,4 +23,3 @@ xenoborg-max-number = Наибольшее количество ксенобор
 
 xenoborgs-list-start = Начальным составом команды ксеноборгов были:
 xenoborgs-list = - [color=White]{ $name }[/color] ([color=gray]{ $user }[/color])
-

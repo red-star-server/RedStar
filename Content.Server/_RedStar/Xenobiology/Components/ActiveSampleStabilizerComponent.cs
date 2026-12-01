@@ -1,4 +1,4 @@
-﻿namespace Content.Server._RedStar.Xenobiology.Components;
+namespace Content.Server._RedStar.Xenobiology.Components;
 
 /// <summary>
 /// Marks a sample stabilizer with a running cycle so that only active machines are updated.

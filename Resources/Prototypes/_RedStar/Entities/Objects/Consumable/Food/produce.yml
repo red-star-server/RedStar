@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: FoodProduceBase
   id: FoodSakuraFlower
   name: sakura blossom

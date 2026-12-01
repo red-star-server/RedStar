@@ -1,4 +1,4 @@
-﻿- type: pairedEmote
+- type: pairedEmote
   id: HighFive
   name: paired-emote-high-five-name
   approachOffset: 0.08

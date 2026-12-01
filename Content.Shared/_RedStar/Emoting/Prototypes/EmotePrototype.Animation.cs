@@ -1,4 +1,4 @@
-﻿using Content.Shared._RedStar.Emoting.Prototypes;
+using Content.Shared._RedStar.Emoting.Prototypes;
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Chat.Prototypes;

@@ -50,4 +50,3 @@ public sealed class GeneticsConsoleUiState(
 
 [Serializable, NetSerializable]
 public readonly record struct GeneticProcedureInfo(GeneticProcedure Procedure, bool CanStart);
-

@@ -1,1 +1,1 @@
-﻿seeds-sakura-name = сакура
+seeds-sakura-name = сакура

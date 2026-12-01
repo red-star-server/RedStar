@@ -1,4 +1,4 @@
-﻿- type: emoteAnimation
+- type: emoteAnimation
   id: Flip
   rotation:
   - time: 0

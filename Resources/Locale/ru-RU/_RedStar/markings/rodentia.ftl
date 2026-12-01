@@ -1,4 +1,4 @@
-﻿## уши
+## уши
 
 marking-RodentiaHeadTopEarDefault = Уши грызунов
 

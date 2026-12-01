@@ -1,4 +1,4 @@
-﻿namespace Content.Shared._RedStar.Emoting.Components;
+namespace Content.Shared._RedStar.Emoting.Components;
 
 /// <summary>
 /// Marks an entity as capable of playing visual emote animations.

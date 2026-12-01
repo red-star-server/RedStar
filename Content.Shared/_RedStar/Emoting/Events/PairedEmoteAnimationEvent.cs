@@ -1,4 +1,4 @@
-﻿using Content.Shared._RedStar.Emoting.Prototypes;
+using Content.Shared._RedStar.Emoting.Prototypes;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 

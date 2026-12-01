@@ -1,4 +1,4 @@
-﻿emote-menu-category-animations = Анимации
+emote-menu-category-animations = Анимации
 
 chat-emote-name-flip = Сделать сальто
 chat-emote-name-jump = Подпрыгнуть
