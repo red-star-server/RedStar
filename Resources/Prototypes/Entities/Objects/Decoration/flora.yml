@@ -346,10 +346,10 @@
     spawnEntries:
       - id: PresentRandom
         orGroup: present
-      - id: PresentRandomUnsafe
+      - id: PresentRandomCash # RS14: No fun allowed
         prob: 0.5
         orGroup: present
-      - id: PresentRandomInsane
+      - id: PresentRandomCoal # RS14: No fun allowed
         prob: 0.2
         orGroup: present
 
