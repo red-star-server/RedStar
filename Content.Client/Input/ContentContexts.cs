@@ -102,7 +102,6 @@ namespace Content.Client.Input
                 ContentKeyFunctions.RotateObjectClockwise,
                 ContentKeyFunctions.RotateObjectCounterclockwise,
                 ContentKeyFunctions.FlipObject,
-                ContentKeyFunctions.TogglePosing, // RS14
                 ContentKeyFunctions.ArcadeUp,
                 ContentKeyFunctions.ArcadeDown,
                 ContentKeyFunctions.ArcadeLeft,
