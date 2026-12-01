@@ -1,6 +1,7 @@
 - type: entity
   parent: FaxMachineBase
-  id: FaxMachineDepartmentCargo
+  id: FaxMachineCargo
+  suffix: Cargo
   components:
   - type: DepartmentGoalReceiver
     departments:
@@ -8,7 +9,8 @@
 
 - type: entity
   parent: FaxMachineBase
-  id: FaxMachineDepartmentEngineering
+  id: FaxMachineEngineering
+  suffix: Engineering
   components:
   - type: DepartmentGoalReceiver
     departments:
@@ -16,7 +18,8 @@
 
 - type: entity
   parent: FaxMachineBase
-  id: FaxMachineDepartmentMedical
+  id: FaxMachineMedical
+  suffix: Medical
   components:
   - type: DepartmentGoalReceiver
     departments:
@@ -24,7 +27,8 @@
 
 - type: entity
   parent: FaxMachineBase
-  id: FaxMachineDepartmentScience
+  id: FaxMachineScience
+  suffix: Science
   components:
   - type: DepartmentGoalReceiver
     departments:
@@ -32,7 +36,8 @@
 
 - type: entity
   parent: FaxMachineBase
-  id: FaxMachineDepartmentSecurity
+  id: FaxMachineSecurity
+  suffix: Security
   components:
   - type: DepartmentGoalReceiver
     departments:
@@ -40,7 +45,8 @@
 
 - type: entity
   parent: FaxMachineBase
-  id: FaxMachineDepartmentService
+  id: FaxMachineService
+  suffix: Service
   components:
   - type: DepartmentGoalReceiver
     departments:
@@ -48,7 +54,8 @@
 
 - type: entity
   parent: FaxMachineBase
-  id: FaxMachineDepartmentCommand
+  id: FaxMachineCommand
+  suffix: Command
   components:
   - type: DepartmentGoalReceiver
     departments:
