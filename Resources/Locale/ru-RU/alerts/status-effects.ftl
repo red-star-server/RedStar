@@ -18,3 +18,6 @@ alerts-blind-desc = Вы не способны разглядеть, что пр
 
 alerts-frail-name = [color=yellow]Хрупкость[/color]
 alerts-mild-frail-desc = Вы [color=yellow]хрупки[/color]! Вы получаете больше урона от [color=white]{ damage-group-brute }[/color] и [color=white]{ damage-group-burn }[/color]
+
+alerts-rushed-metabolism-name = Ускоренный метаболизм
+alerts-rushed-metabolism-desc = Ваш метаболизм ускорен. Реагенты быстрее действуют в организме.

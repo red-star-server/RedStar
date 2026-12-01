@@ -64,11 +64,19 @@ changeling-fake-mindshield-disabled = Мы прекращаем излучать
 # chemicals
 changeling-not-enough-chemicals = У нас недостаточно химикатов.
 
+# fleshtomb
+changeling-fleshtomb-not-dead = Мы можем поместить в плотяной кокон только труп.
+
+# rapid recovery
+changeling-rapid-recovery-dead = Мы недостаточно сильны.
+changeling-rapid-recovery-in-horror-form = В этой форме мы и так быстро восстанавливаемся.
+
 # other
 changeling-action-fail-generic = Мы не можем сделать это прямо сейчас.
 changeling-paused-map-name = Карта хранения личностей генокрада
 changeling-cocoon-success = Мы запечатываем { $target } в плотяную гробницу.
 changeling-cocoon-doafter = [color=red]{ CAPITALIZE(SUBJECT($user)) } покрывает { $target } плотяной массой![/color]
+changeling-rapid-recovery-doafter = [color=red]{ CAPITALIZE(POSS-ADJ($user)) } плоть извивается и содрогается! [/color]
 
 # horror transformation
 changeling-horror-alert-time-name = Оставшееся время
