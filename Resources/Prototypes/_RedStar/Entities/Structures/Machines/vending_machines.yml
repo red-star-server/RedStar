@@ -45,7 +45,7 @@
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
   - type: VendingMachine
     pack: NewYearMateInventory
-  - type: Advertise
+  - type: DatasetVocalizer
     pack: NewYearMateAds
   - type: SpeakOnUIClosed
     pack: NewYearMateGoodbyes

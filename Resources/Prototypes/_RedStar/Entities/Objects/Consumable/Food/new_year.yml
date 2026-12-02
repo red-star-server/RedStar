@@ -1,0 +1,295 @@
+﻿# Cookies
+- type: entity
+  name: atmos cake
+  parent: FoodSnackBase
+  id: FoodSnackAtmosCake
+  description: atmos cake
+  suffix: New Year
+  components:
+  - type: FlavorProfile
+    flavors:
+      - sweet
+  - type: Sprite
+    sprite: _RedStar/Objects/Consumable/Food/NewYear/newyearsnack.rsi
+    state: atmos
+  - type: Item
+    size: Tiny
+  - type: Solution
+    solution:
+      maxVol: 5
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 2
+
+- type: entity
+  name: botanic cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackBotanicCake
+  description: botanic cake
+  components:
+  - type: Sprite
+    state: botanic
+
+- type: entity
+  name: candy stick
+  parent: FoodSnackAtmosCake
+  id: FoodSnackCandyStick
+  description: candy stick
+  components:
+  - type: Sprite
+    state: stick
+
+- type: entity
+  name: cargo cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackCargoCake
+  description: cargo cake
+  components:
+  - type: Sprite
+    state: cargo
+
+- type: entity
+  name: cookie man
+  parent: FoodSnackAtmosCake
+  id: FoodSnackCookieMan
+  description: cookie man
+  components:
+  - type: Sprite
+    state: cookieman
+
+- type: entity
+  name: chef cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackChefCake
+  description: chef cake
+  components:
+  - type: Sprite
+    state: chef
+
+- type: entity
+  name: doctor cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackDoctorCake
+  description: doctor cake
+  components:
+  - type: Sprite
+    state: doctor
+
+- type: entity
+  name: gift cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackGiftCake
+  description: gift cake
+  components:
+  - type: Sprite
+    state: gift
+
+- type: entity
+  name: glove cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackGloveCake
+  description: glove cake
+  components:
+  - type: Sprite
+    state: glove
+
+- type: entity
+  name: janitory cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackJanitoryCake
+  description: janitory cake
+  components:
+  - type: Sprite
+    state: janitory
+
+- type: entity
+  name: mime cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackMimeCake
+  description: mime cake
+  components:
+  - type: Sprite
+    state: mime
+
+- type: entity
+  name: nukie cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackNukieCake
+  description: nukie cake
+  components:
+  - type: Sprite
+    state: nukie
+
+- type: entity
+  name: clown cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackClownCake
+  description: clown cake
+  components:
+  - type: Sprite
+    state: clown
+
+- type: entity
+  name: greytide cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackGreytideCake
+  description: greytide cake
+  components:
+  - type: Sprite
+    state: greytide
+
+- type: entity
+  name: scientist cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackScientistCake
+  description: scientist cake
+  components:
+  - type: Sprite
+    state: scientist
+
+- type: entity
+  name: security cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackSecurityCake
+  description: security cake
+  components:
+  - type: Sprite
+    state: security
+
+- type: entity
+  name: snowflake cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackSnowflakeCake
+  description: snowflake cake
+  components:
+  - type: Sprite
+    state: snowflake
+
+- type: entity
+  name: snowman cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackSnowmanCake
+  description: snowman cake
+  components:
+  - type: Sprite
+    state: snowman
+
+- type: entity
+  name: socks cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackSocksCake
+  description: socks cake
+  components:
+  - type: Sprite
+    state: socks
+
+- type: entity
+  name: tree cake
+  parent: FoodSnackAtmosCake
+  id: FoodSnackTreeCake
+  description: tree cake
+  components:
+  - type: Sprite
+    state: tree
+
+# Boxes
+- type: entity
+  id: BoxNewYearSnack1
+  parent: BaseStorageItem
+  name: new year snackbox 1
+  description: new year snackbox 1
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Consumable/Food/NewYear/newyearsnack.rsi
+    state: box1
+  - type: Item
+    size: Large
+  - type: Storage
+    maxItemSize: Small
+    grid:
+    - 0,0,2,3
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: PhysicalComposition
+    materialComposition:
+      Cardboard: 100
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: FoodSnackAtmosCake
+          amount: 1
+        - id: FoodSnackBotanicCake
+          amount: 1
+        - id: FoodSnackCargoCake
+          amount: 2
+        - id: FoodSnackChefCake
+          amount: 1
+        - id: FoodSnackDoctorCake
+          amount: 2
+        - id: FoodSnackJanitoryCake
+          amount: 1
+        - id: FoodSnackScientistCake
+          amount: 1
+        - id: FoodSnackSecurityCake
+          amount: 1
+        - id: FoodSnackYellowCandies
+          amount: 1
+
+- type: entity
+  name: new year snackbox 2
+  description: new year snackbox 2
+  parent: BoxNewYearSnack1
+  id: BoxNewYearSnack2
+  components:
+  - type: Sprite
+    state: box2
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: FoodSnackCandyStick
+          amount: 3
+        - id: FoodSnackCookieMan
+          amount: 2
+        - id: FoodSnackGiftCake
+          amount: 1
+        - id: FoodSnackGloveCake
+          amount: 1
+        - id: FoodSnackSnowflakeCake
+          amount: 1
+        - id: FoodSnackSnowmanCake
+          amount: 1
+        - id: FoodSnackSocksCake
+          amount: 1
+        - id: FoodSnackTreeCake
+          amount: 1
+        - id: FoodSnackCoinCandies
+          amount: 1
+
+- type: entity
+  name: new year snackbox 3
+  description: new year snackbox 3
+  parent: BoxNewYearSnack1
+  id: BoxNewYearSnack3
+  components:
+  - type: Sprite
+    state: box3
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: FoodSnackMimeCake
+          amount: 1
+        - id: FoodSnackNukieCake
+          amount: 3
+        - id: FoodSnackClownCake
+          amount: 2
+        - id: FoodSnackGreytideCake
+          amount: 3
+        - id: FoodSnackCoinCandies
+          amount: 2
+        - id: FoodSnackBlackCandies
+          amount: 1
