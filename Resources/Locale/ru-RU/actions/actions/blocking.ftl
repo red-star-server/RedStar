@@ -6,3 +6,4 @@ action-popup-blocking-disabling-other = { CAPITALIZE($blockerName) } опуск�
 
 action-popup-blocking-user-cant-block = Вы безуспешно пытаетесь поднять свой щит.
 action-popup-blocking-user-too-close = Не хватает места для блокирования. Попробуйте немного переместиться!
+

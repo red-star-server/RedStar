@@ -42,3 +42,5 @@ cryo-pod-window-eject-beaker = Извлечь
 cryo-pod-window-eject-patient = Извлечь пациента
 
 cryo-pod-window-health-no-damage = Повреждения не обнаружены
+
+

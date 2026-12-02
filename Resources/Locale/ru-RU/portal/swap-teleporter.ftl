@@ -16,3 +16,4 @@ swap-teleporter-examine-time-remaining = Время до перезарядки:
     [few] секунды.
     *[other] секунд.
 }[/color]
+
