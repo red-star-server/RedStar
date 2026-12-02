@@ -849,6 +849,7 @@
       flatReductions:
         Ballistic: 3.5
     coverage: *id003
+  - type: ArmorPointBlank
 
 - type: entity
   id: ClothingHeadHelmetSwat
@@ -871,6 +872,8 @@
     coverage: *id003
   - type: ExplosionResistance
     damageCoefficient: 0.25
+  - type: ArmorPointBlank
+    range: 1
 
 - type: entity
   id: ClothingHeadHelmetRiot
@@ -880,8 +883,9 @@
       coefficients:
         Blunt: 0.1
         Slash: 0.1
-        Piercing: 0.1
     coverage: *id003
+  - type: ArmorPointBlank
+    range: 1
 
 - type: entity
   id: ClothingHeadHelmetBombSuit
@@ -896,6 +900,8 @@
     coverage: *id003
   - type: ExplosionResistance
     damageCoefficient: 0.1
+  - type: ArmorPointBlank
+    range: 0
 
 - type: entity
   id: ClothingHeadHelmetCult

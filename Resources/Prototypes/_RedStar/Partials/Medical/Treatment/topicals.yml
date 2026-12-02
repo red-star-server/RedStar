@@ -102,6 +102,11 @@
   - type: Stack
     stackType: MedicatedSuture
     count: 15
+  - type: Tool
+    qualities:
+    - Suturing
+    speedModifier: 2
+    useSound: /Audio/Items/Medical/brutepack_begin.ogg
 
 - type: entity
   id: Bloodpack

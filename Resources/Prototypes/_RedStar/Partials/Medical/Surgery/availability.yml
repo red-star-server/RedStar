@@ -6,6 +6,7 @@
     - SurgeryStaticGoob
     dynamicPacks:
     - Surgery
+    - MedicalCybernetics
 
 - type: entity
   id: CrateMedicalSurgery

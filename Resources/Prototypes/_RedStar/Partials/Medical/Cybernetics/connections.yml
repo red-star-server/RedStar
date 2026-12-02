@@ -6,13 +6,7 @@
     - BasicCybernetics
     - MedicalCybernetics
     - AdvancedCybernetics
-
-- type: entity
-  id: MedicalTechFab
-  components:
-  - type: Lathe
-    dynamicPacks:
-    - MedicalCybernetics
+    - PowerAugments
 
 - type: entity
   id: SecurityTechFab

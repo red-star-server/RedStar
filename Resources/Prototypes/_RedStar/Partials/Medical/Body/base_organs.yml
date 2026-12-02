@@ -27,6 +27,23 @@
     - Liver
     - Kidneys
   - type: UnremoveableOrgan
+  - type: BodyPartCavity
+    whitelist:
+      sizes:
+      - Tiny
+      - Small
+  - type: Woundable
+    canRemove: false
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 180
+      Moderate: 120
+      Severe: 60
+      Critical: 30
+      Mangled: 0
+  - type: WoundableVisuals
+    bleedingOverlay: _RedStar/Medical/Mobs/Effects/bleeding_damage.rsi
 
 - type: entity
   id: OrganBaseHead
@@ -41,6 +58,27 @@
   - type: ChildOrgan
     parents:
     - Torso
+  - type: Bone
+    integrityCap: 100
+    boneIntegrity: 100
+  - type: Woundable
+    integrity: 200
+    integrityCap: 200
+    thresholds:
+      Minor: 180
+      Moderate: 120
+      Severe: 60
+      Critical: 30
+      Mangled: 0
+    damageOnAmputate:
+      types:
+        Bloodloss: 45
+        Asphyxiation: 45
+        Slash: 45
+    traumaDeductions:
+      Dismemberment: 0.8
+  - type: WoundableVisuals
+    bleedingOverlay: _RedStar/Medical/Mobs/Effects/bleeding_damage.rsi
 
 - type: entity
   parent: !Clear [ OrganBaseArm, OrganBase, OrganBaseParent, OrganBaseChildExternal ]
@@ -131,6 +169,15 @@
   - type: ChildOrgan
     parents:
     - Head
+
+- type: entity
+  id: OrganBaseChildInternal
+  components:
+  - type: InternalChildOrgan
+    integrityThresholds:
+      Normal: 15
+      Damaged: 10
+      Destroyed: 0
 
 - type: entity
   id: OrganBaseEyes

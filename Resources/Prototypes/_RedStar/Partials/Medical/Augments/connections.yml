@@ -55,13 +55,6 @@
     - AugmentRechargerBoard
 
 - type: entity
-  id: ExosuitFabricator
-  components:
-  - type: Lathe
-    dynamicPacks:
-    - PowerAugments
-
-- type: entity
   id: TurboItemRechargerCircuitboard
   components:
   - type: Tag

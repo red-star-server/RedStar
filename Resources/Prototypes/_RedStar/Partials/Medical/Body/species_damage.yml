@@ -3,6 +3,7 @@
   components:
   - type: Damageable
     damageModifierSet: Diona
+  - !Remove type: DamageVisuals
 
 - type: entity
   id: MobDwarf
@@ -67,6 +68,7 @@
   components:
   - type: Damageable
     damageModifierSet: Gingerbread
+  - !Remove type: DamageVisuals
 
 - type: entity
   id: OrganHumanInternal
@@ -78,6 +80,7 @@
   components:
   - type: Damageable
     damageModifierSet: Moth
+  - !Remove type: DamageVisuals
 
 - type: entity
   id: MobReptilian
@@ -92,12 +95,21 @@
     damageModifierSet: Skeleton
   - type: Injurable
     damageContainer: BiologicalMetaphysical
+  - type: SurgeryTarget
+    sepsisImmune: true
+  - type: MobThresholds
+    thresholds: !Clear
+      0: Alive
+      100: Dead
+  - !Remove type: Destructible
+  - !Remove type: DamageVisuals
 
 - type: entity
   id: MobSlimePerson
   components:
   - type: Damageable
     damageModifierSet: Slime
+  - !Remove type: DamageVisuals
 
 - type: entity
   id: OrganSlimePersonExternal
@@ -109,12 +121,19 @@
   components:
   - type: Damageable
     damageModifierSet: Vox
+  - !Remove type: DamageVisuals
 
 - type: entity
   id: MobVulpkanin
   components:
   - type: Damageable
     damageModifierSet: Vulpkanin
+  - !Remove type: DamageVisuals
+
+- type: entity
+  id: MobArachnid
+  components:
+  - !Remove type: DamageVisuals
 
 - type: entity
   id: OrganVulpkanin
@@ -126,8 +145,22 @@
 - type: entity
   id: BaseSpeciesMobNoCrawl
   components:
+  - type: CPRTraining
+  - type: MobState
+    allowedStates: !Clear
+    - Alive
+    - SoftCrit
+    - Critical
+    - Dead
+  - type: MobThresholds
+    thresholds: !Clear
+      0: Alive
+      100: SoftCrit
+      150: Critical
+      200: Dead
   - type: BodyStatus
   - type: Targeting
+  - !Remove type: DamageVisuals
 
 - type: entity
   id: BaseSpeciesMobOrganicNoCrawl
@@ -150,16 +183,6 @@
           collection: MeatLaserImpact
 
 - type: entity
-  id: BaseSpeciesMobNoCrawl
-  components:
-  - !Remove type: DamageVisuals
-
-- type: entity
-  id: MobSkeletonPerson
-  components:
-  - !Remove type: Destructible
-
-- type: entity
   id: OrganSkeletonPersonExternal
   components:
   - type: Destructible
@@ -170,42 +193,4 @@
       behaviors:
       - !type:GibBehavior ''
 
-- type: entity
-  id: MobArachnid
-  components:
-  - !Remove type: DamageVisuals
 
-- type: entity
-  id: MobDiona
-  components:
-  - !Remove type: DamageVisuals
-
-- type: entity
-  id: MobGingerbread
-  components:
-  - !Remove type: DamageVisuals
-
-- type: entity
-  id: MobMoth
-  components:
-  - !Remove type: DamageVisuals
-
-- type: entity
-  id: MobSkeletonPerson
-  components:
-  - !Remove type: DamageVisuals
-
-- type: entity
-  id: MobSlimePerson
-  components:
-  - !Remove type: DamageVisuals
-
-- type: entity
-  id: MobVox
-  components:
-  - !Remove type: DamageVisuals
-
-- type: entity
-  id: MobVulpkanin
-  components:
-  - !Remove type: DamageVisuals
