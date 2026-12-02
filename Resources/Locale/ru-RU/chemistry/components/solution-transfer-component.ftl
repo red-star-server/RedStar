@@ -17,3 +17,4 @@ comp-solution-transfer-verb-toggle = Переключить на { $amount } е�
 comp-solution-transfer-set-amount = Перемещаемое количество установлено на { $amount } ед.
 comp-solution-transfer-set-amount-max = Макс.: { $amount } ед.
 comp-solution-transfer-set-amount-min = Мин.: { $amount } ед.
+
