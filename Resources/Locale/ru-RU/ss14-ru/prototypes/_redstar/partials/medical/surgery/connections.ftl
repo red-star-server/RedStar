@@ -1,2 +1,0 @@
-ent-OrganBaseTorso = { "" }
-    .desc = { "" }
