@@ -1,0 +1,18 @@
+- type: entity
+  id: HydroponicsToolClippers
+  components:
+  - type: Tool
+    qualities:
+    - Retracting
+    - Clamping
+    speedModifier: 0.6
+    useSound: /Audio/_RedStar/Medical/Surgery/retractor1.ogg
+
+- type: entity
+  id: HydroponicsToolHatchet
+  components:
+  - type: Tool
+    qualities:
+    - Sawing
+    speedModifier: 0.35
+    useSound: /Audio/_RedStar/Medical/Surgery/saw.ogg

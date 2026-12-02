@@ -1,0 +1,47 @@
+- type: entity
+  id: AppearanceSlimePerson
+  components:
+  - type: InitialBody
+    organs:
+      Tongue: OrganSlimePersonTongue
+
+- type: entity
+  id: MobSlimePerson
+  components:
+  - type: Damageable
+    damageModifierSet: Slime
+  - !Remove type: DamageVisuals
+
+- type: entity
+  id: OrganSlimePersonExternal
+  components:
+  - type: Boneless
+
+- type: entity
+  id: OrganSlimePersonTorso
+  components:
+  - type: BodyPart
+    slots:
+    - Head
+    - ArmLeft
+    - ArmRight
+    - LegLeft
+    - LegRight
+    - Brain
+    - Lungs
+
+- type: entity
+  id: OrganSlimePersonHead
+  components:
+  - type: BodyPart
+    slots:
+    - Eyes
+    - Tongue
+    - Ears
+
+- type: entity
+  id: OrganSlimePersonCore
+  components:
+  - type: ChildOrgan
+    parents:
+    - Torso

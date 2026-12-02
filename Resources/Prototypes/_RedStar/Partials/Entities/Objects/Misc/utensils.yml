@@ -1,0 +1,24 @@
+- type: entity
+  id: UtensilBase
+  components:
+  - type: Tool
+    qualities:
+    - Manipulating
+    speedModifier: 0.2
+    useSound: /Audio/_RedStar/Medical/Surgery/retractor1.ogg
+
+- type: entity
+  id: Fork
+  components:
+  - type: Tool
+    qualities:
+    - Manipulating
+    speedModifier: 0.35
+
+- type: entity
+  id: ForkPlastic
+  components:
+  - type: Tool
+    qualities:
+    - Manipulating
+    speedModifier: 0.35

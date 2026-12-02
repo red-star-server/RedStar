@@ -1,0 +1,15 @@
+- type: entity
+  id: BaseWeaponBatteryNoAmmoCounter
+  components:
+  - type: Tool
+    qualities:
+    - Cauterizing
+    speedModifier: 0.9
+
+- type: entity
+  id: BaseWeaponPowerCell
+  components:
+  - type: Tool
+    qualities:
+    - Cauterizing
+    speedModifier: 0.9

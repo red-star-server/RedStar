@@ -1,0 +1,9 @@
+- type: entity
+  id: Armblade
+  components:
+  - type: Tool
+    qualities:
+    - Slicing
+    - Sawing
+    speedModifier: 0.75
+    useSound: /Audio/_RedStar/Medical/Surgery/saw.ogg

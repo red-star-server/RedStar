@@ -1,0 +1,9 @@
+- type: latheRecipePack
+  id: BorgModulesStatic
+  recipes:
+  - BorgModuleSurgery
+
+- type: latheRecipePack
+  id: BorgModules
+  recipes:
+  - BorgModuleAdvancedSurgery

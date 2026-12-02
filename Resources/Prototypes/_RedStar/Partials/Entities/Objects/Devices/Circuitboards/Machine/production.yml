@@ -1,0 +1,27 @@
+- type: entity
+  id: BorgChargerCircuitboard
+  components:
+  - type: Tag
+    tags:
+    - AugmentStationBoard
+
+- type: entity
+  id: CellRechargerCircuitboard
+  components:
+  - type: Tag
+    tags:
+    - AugmentRechargerBoard
+
+- type: entity
+  id: TurboItemRechargerCircuitboard
+  components:
+  - type: Tag
+    tags:
+    - AugmentStationBoard
+
+- type: entity
+  id: WeaponCapacitorRechargerCircuitboard
+  components:
+  - type: Tag
+    tags:
+    - AugmentStationBoard

@@ -1,0 +1,4 @@
+- type: !PartialOnly latheRecipe
+  id: ClothingBackpackHolding
+  materials:
+    BlueSpaceCrystal: 500

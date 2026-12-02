@@ -1,0 +1,9 @@
+- type: !PartialOnly latheRecipe
+  id: BluespaceBeaker
+  materials:
+    BlueSpaceCrystal: 200
+
+- type: !PartialOnly latheRecipe
+  id: SyringeBluespace
+  materials:
+    BlueSpaceCrystal: 100

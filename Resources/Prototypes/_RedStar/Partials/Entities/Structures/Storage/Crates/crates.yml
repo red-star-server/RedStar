@@ -1,0 +1,20 @@
+- type: entity
+  id: CrateMedicalSurgery
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children: !Clear
+        - id: Scalpel
+        - id: Retractor
+        - id: Cautery
+        - id: Drill
+        - id: SawElectric
+        - id: Hemostat
+        - id: ClothingMaskSterile
+        - id: BoneGel
+        - id: MedicalStitches
+        - id: BoxLatexGloves
+        - id: BoxSterileMask
+        - id: NitrousOxideTankFilled
+        - id: ClothingMaskBreath

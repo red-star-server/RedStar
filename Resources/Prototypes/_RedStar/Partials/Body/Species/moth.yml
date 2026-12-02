@@ -1,0 +1,6 @@
+- type: entity
+  id: MobMoth
+  components:
+  - type: Damageable
+    damageModifierSet: Moth
+  - !Remove type: DamageVisuals

@@ -1,0 +1,27 @@
+- type: entity
+  id: AppearanceDiona
+  components:
+  - type: InitialBody
+    organs:
+      Tongue: OrganDionaTongue
+
+- type: entity
+  id: MobDiona
+  components:
+  - type: Damageable
+    damageModifierSet: Diona
+  - !Remove type: DamageVisuals
+
+- type: entity
+  id: OrganDionaTorso
+  components:
+  - type: BodyPart
+    slots: !Clear
+    - Head
+    - ArmLeft
+    - ArmRight
+    - LegLeft
+    - LegRight
+    - Appendix
+    - Lungs
+    - Stomach

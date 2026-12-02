@@ -1,0 +1,54 @@
+- type: entity
+  id: OrganBaseExternal
+  components:
+  - type: Bone
+  - type: CoveredPart
+  - type: Woundable
+    integrity: 120
+    integrityCap: 120
+    thresholds:
+      Minor: 100
+      Moderate: 75
+      Severe: 38
+      Critical: 15
+      Mangled: 0
+  - type: WoundableVisuals
+    thresholds:
+    - 100
+    - 70
+    - 50
+    - 30
+    - 20
+    - 10
+    damageGroupSprites:
+      Brute: _RedStar/Medical/Mobs/Effects/brute_damage.rsi
+      Burn: _RedStar/Medical/Mobs/Effects/burn_damage.rsi
+  - type: Appearance
+  - type: ContainerContainer
+    containers:
+      Wounds: !type:Container ''
+
+- type: entity
+  id: OrganBaseLimb
+  components:
+  - type: WoundableVisuals
+    bleedingOverlay: _RedStar/Medical/Mobs/Effects/bleeding_damage.rsi
+
+- type: entity
+  id: OrganBase
+  components:
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Biological
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTypeTrigger
+        damageType: Piercing
+        damage: 600
+      behaviors:
+      - !type:GibBehavior ''
+    - trigger: !type:DamageTypeTrigger
+        damageType: Blunt
+        damage: 400
+      behaviors:
+      - !type:GibBehavior ''

@@ -1,0 +1,7 @@
+- type: job
+  id: ChiefMedicalOfficer
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: SurgerySpeedModifier
+      speedModifier: 2
