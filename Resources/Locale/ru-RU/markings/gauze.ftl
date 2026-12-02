@@ -147,3 +147,4 @@ marking-GauzeVulpUpperLegLeft = Вульпканин, Бинт, Перевязь
 
 marking-GauzeVulpUpperLegRight-gauze_vulp_upperleg_r = Вульпканин, Бинт, Перевязь бедра (Правый)
 marking-GauzeVulpUpperLegRight = Вульпканин, Бинт, Перевязь бедра (Правый)
+

@@ -11,6 +11,28 @@ bounty-console-manifest-entry =
     }
 bounty-console-manifest-reward = Награда: ${ $reward }
 bounty-console-description-label = [color=gray]{ $description }[/color]
+bounty-console-claim-button-text = Взять заказ
+bounty-console-claimed-by-none = никто
+bounty-console-claimed-by-unknown = Неизвестно
+bounty-console-claimed-by-label = Взяли заказ: { $claimers }
+bounty-console-status-label = Статус: {$status ->
+        [OnShuttle] [color=limegreen]На шаттле[/color]
+        [Waiting] Ожидает выполнения
+        [Undelivered] [color=orange]Не отправлен[/color]
+        *[other] { $status }
+    }
+bounty-console-status = {$status ->
+        [OnShuttle] На шаттле
+        [Waiting] Ожидает выполнения
+        [Undelivered] Не отправлен
+        *[other] { $status }
+    }
+bounty-console-status-tooltip = {$status ->
+    [OnShuttle] Заказ уже на шаттле и готов к доставке на торговую станцию.
+    [Waiting] Заказ ожидает выполнения.
+    [Undelivered] Заказ ещё не отправлен на выполнение.
+    *[other] { $status }
+    }
 bounty-console-id-label = ID#{ $id }
 
 bounty-console-flavor-left = Запросы, полученные от местных недобросовестных торговцев.
