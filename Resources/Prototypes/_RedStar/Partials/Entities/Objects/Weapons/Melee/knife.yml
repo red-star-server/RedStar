@@ -1,0 +1,16 @@
+- type: entity
+  id: BaseKnife
+  components:
+  - type: Tool
+    qualities:
+    - Slicing
+    speedModifier: 0.65
+
+- type: entity
+  id: ButchCleaver
+  components:
+  - type: Tool
+    qualities:
+    - Slicing
+    - Sawing
+    speedModifier: 0.5

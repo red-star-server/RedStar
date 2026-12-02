@@ -379,4 +379,4 @@
         maxAmount: 10
         maxRange: 6
       spawns:
-      - PresentRandomInsane
+      - PresentRandomCoal # RS14: No fun allowed

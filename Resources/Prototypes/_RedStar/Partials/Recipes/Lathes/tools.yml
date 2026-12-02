@@ -1,0 +1,17 @@
+- type: !PartialOnly latheRecipe
+  id: PowerDrill
+  materials:
+    Steel: !Remove
+    Titanium: 600
+
+- type: !PartialOnly latheRecipe
+  id: WelderExperimental
+  materials:
+    Steel: !Remove
+    Titanium: 800
+
+- type: !PartialOnly latheRecipe
+  id: JawsOfLife
+  materials:
+    Steel: !Remove
+    Titanium: 1000

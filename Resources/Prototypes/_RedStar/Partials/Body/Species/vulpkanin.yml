@@ -1,0 +1,13 @@
+- type: entity
+  id: MobVulpkanin
+  components:
+  - type: Damageable
+    damageModifierSet: Vulpkanin
+  - !Remove type: DamageVisuals
+
+- type: entity
+  id: OrganVulpkanin
+  abstract: true
+  components:
+  - type: Injurable
+    damageContainer: Vulpkanin

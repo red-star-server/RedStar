@@ -1,0 +1,5 @@
+- type: randomHumanoidSettings
+  id: VisitorCMO
+  components:
+  - type: SurgerySpeedModifier
+    speedModifier: 2

@@ -1,0 +1,12 @@
+- type: entity
+  id: FireAxe
+  components:
+  - type: Tag
+    tags:
+    - SurgeryTool
+  - type: Tool
+    qualities:
+    - Slicing
+    - Sawing
+    speedModifier: 0.5
+    useSound: /Audio/_RedStar/Medical/Surgery/saw.ogg

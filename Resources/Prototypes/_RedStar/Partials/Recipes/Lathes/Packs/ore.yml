@@ -1,0 +1,11 @@
+- type: !PartialOnly latheRecipePack
+  id: OreSmelting
+  recipes:
+  - SheetTitanium1
+  - SheetTitaniumGlass1
+
+- type: !PartialOnly latheRecipePack
+  id: AdvancedSmelting
+  recipes:
+  - SheetPlastitanium1
+  - SheetPlastitaniumGlass1

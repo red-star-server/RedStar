@@ -1,0 +1,5 @@
+- type: entity
+  id: MobReptilian
+  components:
+  - type: Damageable
+    damageModifierSet: Scale

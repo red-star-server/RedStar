@@ -1,0 +1,4 @@
+- type: entity
+  id: OrganHumanInternal
+  components:
+  - type: InternalChildOrgan

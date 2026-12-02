@@ -1,0 +1,7 @@
+- type: job
+  id: MedicalDoctor
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: SurgerySpeedModifier
+      speedModifier: 1.5

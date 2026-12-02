@@ -1,0 +1,73 @@
+- type: entity
+  id: BaseCigar
+  components:
+  - type: Tool
+    qualities:
+    - Cauterizing
+    speedModifier: 0.4
+    useSound: /Audio/Effects/cig_light.ogg
+
+- type: entity
+  id: Pen
+  components:
+  - type: Tool
+    qualities:
+    - Tending
+    speedModifier: 0.55
+    useSound: /Audio/_RedStar/Medical/Surgery/retractor1.ogg
+
+- type: entity
+  id: CableStack
+  components:
+  - type: Tool
+    qualities:
+    - Suturing
+    speedModifier: 0.7
+    useSound: /Audio/_RedStar/Medical/Surgery/retractor1.ogg
+
+- type: entity
+  id: BaseCrowbar
+  components:
+  - type: Tool
+    qualities:
+    - Manipulating
+    speedModifier: 0.55
+    useSound: /Audio/Items/crowbar.ogg
+  - type: Tag
+    tags:
+    - Crowbar
+    - SurgeryTool
+
+- type: entity
+  id: Matchstick
+  components:
+  - type: Tool
+    qualities:
+    - Cauterizing
+    speedModifier: 0.2
+    useSound: /Audio/Weapons/Guns/Hits/energy_meat1.ogg
+
+- type: entity
+  id: BaseWelder
+  components:
+  - type: Tool
+    qualities:
+    - Cauterizing
+    speedModifier: 0.7
+    useSound:
+      collection: Welder
+  - type: Tag
+    tags:
+    - SurgeryTool
+
+- type: entity
+  id: Chainsaw
+  components:
+  - type: Tool
+    qualities:
+    - Sawing
+    speedModifier: 0.5
+    useSound: /Audio/Weapons/chainsaw_pull.ogg
+  - type: Tag
+    tags:
+    - SurgeryTool

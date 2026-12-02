@@ -1,0 +1,26 @@
+- type: entity
+  id: ExosuitFabricator
+  components:
+  - type: Lathe
+    dynamicPacks:
+    - BasicCybernetics
+    - MedicalCybernetics
+    - AdvancedCybernetics
+    - PowerAugments
+
+- type: entity
+  id: SecurityTechFab
+  components:
+  - type: Lathe
+    dynamicPacks:
+    - SecurityCybernetics
+
+- type: entity
+  id: MedicalTechFab
+  components:
+  - type: Lathe
+    staticPacks:
+    - SurgeryStaticGoob
+    dynamicPacks:
+    - Surgery
+    - MedicalCybernetics

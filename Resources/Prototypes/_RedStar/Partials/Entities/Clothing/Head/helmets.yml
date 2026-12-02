@@ -1,0 +1,5 @@
+- type: entity
+  id: ClothingHeadHelmetERTLeader
+  components:
+  - type: ArmorPointBlank
+    range: 1

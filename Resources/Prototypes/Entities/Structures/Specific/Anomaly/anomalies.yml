@@ -1113,7 +1113,7 @@
         maxAmount: 20
         maxRange: 6
       spawns:
-      - PresentRandomInsane
+      - PresentRandomCoal # RS14: No fun allowed
   - type: ProjectileAnomaly
     projectilePrototype: DrinkLemonLimeCranberryCan
     minProjectiles: 1

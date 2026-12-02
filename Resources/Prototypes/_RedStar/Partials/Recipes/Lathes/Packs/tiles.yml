@@ -1,0 +1,18 @@
+- type: !PartialOnly latheRecipePack
+  id: FloorConcreteTilesStatic
+  recipes:
+  - FloorTileItemIronsandConcrete
+  - FloorTileItemIronsandConcreteMono
+  - FloorTileItemIronsandConcreteSmooth
+  - FloorTileItemOldConcrete
+  - FloorTileItemOldConcreteMono
+  - FloorTileItemOldConcreteSmooth
+  - FloorTileItemWhiteConcrete
+  - FloorTileItemWhiteConcreteMono
+  - FloorTileItemWhiteConcreteSmooth
+
+- type: !PartialOnly latheRecipePack
+  id: FloorMarbleTilesStatic
+  recipes:
+  - FloorTileItemWhiteMarbleMono
+  - FloorTileItemDarkMarbleMono

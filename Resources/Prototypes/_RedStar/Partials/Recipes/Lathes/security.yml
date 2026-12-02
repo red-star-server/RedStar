@@ -1,0 +1,11 @@
+- type: !PartialOnly latheRecipe
+  id: WeaponAdvancedLaser
+  materials:
+    Steel: !Remove
+    Titanium: 1500
+
+- type: !PartialOnly latheRecipe
+  id: WeaponTemperatureGun
+  materials:
+    Steel: !Remove
+    Titanium: 2000

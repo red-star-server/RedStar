@@ -1,0 +1,18 @@
+- type: !PartialOnly latheRecipePack
+  id: ScienceBoardsStatic
+  recipes:
+  - !Remove ProtolatheMachineCircuitboard
+  - !Remove AutolatheMachineCircuitboard
+  - !Remove CircuitImprinterMachineCircuitboard
+  - !Remove CutterMachineCircuitboard
+
+- type: !PartialOnly latheRecipePack
+  id: ScienceBoards
+  recipes:
+  - !Remove AutolatheHyperConvectionMachineCircuitboard
+  - !Remove ProtolatheHyperConvectionMachineCircuitboard
+  - !Remove CircuitImprinterHyperConvectionMachineCircuitboard
+  - !Remove FlatpackerMachineCircuitboard
+  - !Remove SheetifierMachineCircuitboard
+  - !Remove PowerCageRechargerCircuitboard
+  - ResearchPointDiskTerminalCircuitboard
