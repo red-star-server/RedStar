@@ -45,10 +45,12 @@
   - type: Item
     sprite: _RedStar/Objects/Storage/sparkler_pack.rsi
     size: Small
-  - type: StorageFill
-    contents:
-    - id: Sparkler
-      amount: 5
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: Sparkler
+          amount: 5
   - type: ItemCounter
     count:
       tags: [Sparkler]

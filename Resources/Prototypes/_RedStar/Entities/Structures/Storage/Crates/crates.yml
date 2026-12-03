@@ -1,11 +1,11 @@
 ﻿- type: entity
   parent: CrateGenericSteel
-  id: CrateXmas
+  id: CrateNewYear
   name: christmas box
   description: A steel box decorated with festive ribbons and bows.
   components:
   - type: Icon
-    sprite: _DeadSpace/Structures/Storage/Crates/xmas.rsi
+    sprite: _RedStar/Structures/Storage/Crates/newyear.rsi
   - type: Sprite
-    sprite: _DeadSpace/Structures/Storage/Crates/xmas.rsi
+    sprite: _RedStar/Structures/Storage/Crates/newyear.rsi
   

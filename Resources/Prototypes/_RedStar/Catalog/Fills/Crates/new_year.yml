@@ -1,46 +1,80 @@
 ﻿- type: entity
   id: CrateChristmasTree
-  parent: CrateXmas
+  parent: CrateNewYear
   name: crate of christmas tree
-  description: crate of christmas tree
+  description: Contains a plastic Christmas tree and a bag of festive decorations to bring holiday cheer to the station.
   suffix: New Year
   components:
-  - type: StorageFill
-    contents:
-    - id: ChristmasPlasticTree
-    - id: ClothingBackpackDuffelChristmasToys
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: ChristmasPlasticTree
+        - id: ClothingBackpackDuffelChristmasToys
 
 - type: entity
   parent: ClothingBackpackDuffel
   id: ClothingBackpackDuffelChristmasToys
   name: bag of christmas toys
-  description: bag of christmas toys
+  description: A festive duffel bag packed with garlands, shiny baubles, tinsel, and tree toppers.
   suffix: New Year
   components:
-  - type: StorageFill
-    contents:
-    - id: GoldenStarGarland
-    - id: SilverStarGarland
-    - id: BaseStarGarland
-    - id: ShinyGarland
-    - id: TreeRedBalls
-    - id: TreeSilverBalls
-    - id: TreeGoldenBalls
-    - id: TreeGoldenStar
-    - id: TreeRedStar
-    - id: TreeSilverStar
-    - id: TreeSilverMishura
-    - id: TreeGoldenMishura
-    - id: TreeRedMishura
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: GoldenStarGarland
+        - id: SilverStarGarland
+        - id: BaseStarGarland
+        - id: ShinyGarland
+        - id: TreeRedBalls
+        - id: TreeSilverBalls
+        - id: TreeGoldenBalls
+        - id: TreeGoldenStar
+        - id: TreeRedStar
+        - id: TreeSilverStar
+        - id: TreeSilverMishura
+        - id: TreeGoldenMishura
+        - id: TreeRedMishura
 
 - type: entity
   id: CrateSnowball
-  parent: CrateXmas
+  parent: CrateNewYear
   name: crate of snowballs
-  description: crate of snowballs
+  description: A chilled crate packed with thirty ready-to-throw snowballs for winter fun.
   suffix: New Year
   components:
-  - type: StorageFill
-    contents:
-    - id: Snowball
-      amount: 30
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: Snowball
+          amount: 30
+
+- type: entity
+  id: CrateFireworkBox
+  parent: CrateNewYear
+  name: crate of firework
+  description: Contains a firework launcher for lighting up the holidays with a colorful sky show.
+  suffix: New Year
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: FireworkBox
+
+- type: entity
+  id: CrateFoodGingerbreadCookies
+  parent: CrateNewYear
+  name: crate of gingerbread cookies
+  description: A festive crate stocked with assorted boxes of delicious holiday gingerbread cookies.
+  suffix: New Year
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: BoxNewYearSnack1
+        - id: BoxNewYearSnack2
+        - id: BoxNewYearSnack3

@@ -14,6 +14,26 @@
     sprite: _RedStar/Objects/Weapons/Throwable/snowball.rsi
     state: icon
   product: CrateSnowball
-  cost: 250
+  cost: 100
   category: cargoproduct-category-name-fun
+  group: market
+
+- type: cargoProduct
+  id: FunFireworkBox
+  icon:
+    sprite: _RedStar/Objects/Misc/firework.rsi
+    state: firework_box
+  product: CrateFireworkBox
+  cost: 500
+  category: cargoproduct-category-name-fun
+  group: market
+
+- type: cargoProduct
+  id: FoodGingerbreadCookies
+  icon:
+    sprite: _RedStar/Objects/Consumable/Food/NewYear/newyearsnack.rsi
+    state: box1
+  product: CrateFoodGingerbreadCookies
+  cost: 150
+  category: cargoproduct-category-name-food
   group: market
