@@ -1,0 +1,8 @@
+﻿- type: soundCollection
+  id: NewYearLobbyMusic
+  files:
+    - /Audio/_Corvax/Lobby/NewYear/carol-of-the-bells.ogg
+    - /Audio/_Corvax/Lobby/NewYear/dance-of-sugar-plum-fairy.ogg
+    - /Audio/_Corvax/Lobby/NewYear/deck-in-the-halls.ogg
+    - /Audio/_Corvax/Lobby/NewYear/jingle-bells.ogg
+    - /Audio/_Corvax/Lobby/NewYear/wish-you-a-merry-christmas.ogg
