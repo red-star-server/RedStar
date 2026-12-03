@@ -1,6 +1,6 @@
 ﻿- type: entity
   id: CrateChristmasTree
-  parent: CrateGenericSteel
+  parent: CrateXmas
   name: crate of christmas tree
   description: crate of christmas tree
   suffix: New Year
@@ -32,3 +32,15 @@
     - id: TreeSilverMishura
     - id: TreeGoldenMishura
     - id: TreeRedMishura
+
+- type: entity
+  id: CrateSnowball
+  parent: CrateXmas
+  name: crate of snowballs
+  description: crate of snowballs
+  suffix: New Year
+  components:
+  - type: StorageFill
+    contents:
+    - id: Snowball
+      amount: 30

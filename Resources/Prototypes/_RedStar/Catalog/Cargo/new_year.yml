@@ -7,3 +7,13 @@
   cost: 250
   category: cargoproduct-category-name-fun
   group: market
+
+- type: cargoProduct
+  id: FunSnowball
+  icon:
+    sprite: _RedStar/Objects/Weapons/Throwable/snowball.rsi
+    state: icon
+  product: CrateSnowball
+  cost: 250
+  category: cargoproduct-category-name-fun
+  group: market
