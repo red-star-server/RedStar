@@ -18,3 +18,17 @@
   name: stack-titanium
   icon: { sprite: _RedStar/Objects/Materials/metal.rsi, state: titanium }
   spawn: SheetTitanium1
+
+- type: stack
+  id: Marble
+  name: stack-marble
+  icon: { sprite: _RedStar/Objects/Materials/marble.rsi, state: icon }
+  spawn: MaterialMarble1
+  maxCount: 10
+
+- type: stack
+  id: Snow
+  name: stack-snow
+  icon: { sprite: _RedStar/Objects/Materials/snow.rsi, state: snow }
+  spawn: MaterialSnow1
+  maxCount: 30

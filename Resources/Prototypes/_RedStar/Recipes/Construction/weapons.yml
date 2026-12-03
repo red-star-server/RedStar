@@ -1,0 +1,5 @@
+﻿- type: construction
+  parent: BaseWeapon
+  id: Snowball
+  graph: Snowball
+  targetNode: Snowball
