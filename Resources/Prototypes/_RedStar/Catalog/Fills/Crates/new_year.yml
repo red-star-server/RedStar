@@ -1,0 +1,34 @@
+﻿- type: entity
+  id: CrateChristmasTree
+  parent: CrateGenericSteel
+  name: crate of christmas tree
+  description: crate of christmas tree
+  suffix: New Year
+  components:
+  - type: StorageFill
+    contents:
+    - id: ChristmasPlasticTree
+    - id: ClothingBackpackDuffelChristmasToys
+
+- type: entity
+  parent: ClothingBackpackDuffel
+  id: ClothingBackpackDuffelChristmasToys
+  name: bag of christmas toys
+  description: bag of christmas toys
+  suffix: New Year
+  components:
+  - type: StorageFill
+    contents:
+    - id: GoldenStarGarland
+    - id: SilverStarGarland
+    - id: BaseStarGarland
+    - id: ShinyGarland
+    - id: TreeRedBalls
+    - id: TreeSilverBalls
+    - id: TreeGoldenBalls
+    - id: TreeGoldenStar
+    - id: TreeRedStar
+    - id: TreeSilverStar
+    - id: TreeSilverMishura
+    - id: TreeGoldenMishura
+    - id: TreeRedMishura

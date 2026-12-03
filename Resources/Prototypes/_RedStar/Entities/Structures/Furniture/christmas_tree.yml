@@ -1,0 +1,182 @@
+﻿- type: entity
+  id: ChristmasPlasticTree
+  parent: BaseStructure
+  name: plastic christmas tree
+  description: A very festive tree for a very festive holiday.
+  suffix: New Year
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.45
+        density: 100
+        mask:
+        - Impassable
+  - type: Sprite
+    drawdepth: Overdoors
+    sprite: _RedStar/Structures/Furniture/Tree/christmas_tree.rsi
+    state: christmas_tree
+    noRot: true
+    offset: "0.0,0.3"
+  - type: Pullable
+  #- type: PointLight
+  #  radius: 1.6
+  #  energy: 1.2
+  #  enabled: false
+  #  mask: /Textures/Effects/LightMasks/cone.png
+  #  autoRot: true
+  #  offset: "0, 0.6"
+  - type: Damageable
+    damageModifierSet: Wood
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 400
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Log:
+            min: 2
+            max: 8
+  #- type: Storage
+  #  maxSlots: 7
+  #  maxItemSize: Normal
+  #  whitelist:
+  #    tags:
+  #      - GoldenStarGarland
+  - type: ItemSlots
+    slots:
+      garland:
+        ejectSound: /Audio/_RedStar/NewYear/Tree/garland_swipe.ogg # /GlobalEvents/NewYear/Tree/christmas_tree/Toys
+        insertSound: /Audio/_RedStar/NewYear/Tree/garland_insert.ogg
+        name: Garland
+        #startingItem: null
+        priority: 1
+        whitelist:
+          tags:
+          - GoldenStarGarland
+          - SilverStarGarland
+          - BaseStarGarland
+          - ShinyGarland
+      mishura:
+        ejectSound: /Audio/_RedStar/NewYear/Tree/mishura.ogg
+        insertSound: /Audio/_RedStar/NewYear/Tree/mishura.ogg
+        name: Mishura
+        #startingItem: null
+        priority: 1
+        whitelist:
+          tags:
+          - TreeRedMishura
+          - TreeGoldenMishura
+          - TreeSilverMishura
+      tree_top:
+        ejectSound: /Audio/_RedStar/NewYear/Tree/tree_top.ogg
+        insertSound: /Audio/_RedStar/NewYear/Tree/tree_top.ogg
+        name: TreeTop
+        #startingItem: null
+        priority: 1
+        whitelist:
+          tags:
+          - TreeGoldenStar
+          - TreeRedStar
+          - TreeSilverStar
+      tree_toys:
+        ejectSound: /Audio/_RedStar/NewYear/Tree/tree_toys.ogg
+        insertSound: /Audio/_RedStar/NewYear/Tree/tree_toys.ogg
+        name: TreeToys
+        #startingItem: null
+        priority: 1
+        whitelist:
+          tags:
+          - TreeRedBalls
+          - TreeSilverBalls
+          - TreeGoldenBalls
+  - type: ItemMapper
+    mapLayers:
+      goldenstar_garland:
+        whitelist:
+          tags:
+          - GoldenStarGarland
+      silverstar_garland:
+        whitelist:
+          tags:
+          - SilverStarGarland
+      basestar_garland:
+        whitelist:
+          tags:
+          - BaseStarGarland
+      shiny_garland:
+        whitelist:
+          tags:
+          - ShinyGarland
+      red_balls:
+        whitelist:
+          tags:
+          - TreeRedBalls
+      silver_balls:
+        whitelist:
+          tags:
+          - TreeSilverBalls
+      golden_balls:
+        whitelist:
+          tags:
+          - TreeGoldenBalls
+      red_star:
+        whitelist:
+          tags:
+          - TreeRedStar
+      golden_star:
+        whitelist:
+          tags:
+          - TreeGoldenStar
+      silver_star:
+        whitelist:
+          tags:
+          - TreeSilverStar
+      silver_mishura:
+        whitelist:
+          tags:
+          - TreeSilverMishura
+      red_mishura:
+        whitelist:
+          tags:
+          - TreeRedMishura
+      golden_mishura:
+        whitelist:
+          tags:
+          - TreeGoldenMishura
+    sprite: _RedStar/Structures/Furniture/Tree/christmas_tree.rsi
+  - type: ContainerContainer
+    containers:
+      garland: !type:ContainerSlot
+      mishura: !type:ContainerSlot
+      tree_top: !type:ContainerSlot
+      tree_toys: !type:ContainerSlot
+        #storagebase: !type:Container
+        #  ents: []
+        #- type: UserInterface
+        #  interfaces:
+        #  - key: enum.StorageUiKey.Key
+      #    type: StorageBoundUserInterface
+  - type: StaticPrice
+    price: 170
+  - type: Transform
+    anchored: true
+  - type: Physics
+    bodyType: Static
+  - type: Anchorable
+  - type: Appearance
