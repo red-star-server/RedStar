@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: BaseStructureDynamic
   id: FireworkBox
   description: A firework launcher that can be activated to launch colorful fireworks into the sky. Ideal for holidays and special events.

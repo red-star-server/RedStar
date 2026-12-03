@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   id: CrateChristmasTree
   parent: CrateNewYear
   name: crate of christmas tree

@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: CrateGenericSteel
   id: CrateNewYear
   name: christmas box
@@ -8,4 +8,3 @@
     sprite: _RedStar/Structures/Storage/Crates/newyear.rsi
   - type: Sprite
     sprite: _RedStar/Structures/Storage/Crates/newyear.rsi
-  

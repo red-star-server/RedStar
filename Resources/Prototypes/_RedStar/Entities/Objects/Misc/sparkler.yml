@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   name: sparkler
   suffix: New Year
   parent: BaseItem

@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   id: SparklerPack
   parent: [BaseStorageItem, BaseBagOpenClose]
   name: pack of sparklers

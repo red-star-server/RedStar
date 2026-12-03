@@ -1,1 +1,1 @@
-﻿cargo-gift-newyear = новогодние подарки
+cargo-gift-newyear = новогодние подарки

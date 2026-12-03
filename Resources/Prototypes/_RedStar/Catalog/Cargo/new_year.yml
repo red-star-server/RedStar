@@ -1,4 +1,4 @@
-﻿- type: cargoProduct
+- type: cargoProduct
   id: FunChristmasTree
   icon:
     sprite: _RedStar/Structures/Furniture/Tree/christmas_tree.rsi
