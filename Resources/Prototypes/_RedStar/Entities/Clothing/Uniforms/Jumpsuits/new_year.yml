@@ -69,3 +69,14 @@
     sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/shirt_snowman.rsi
   - type: Clothing
     sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/shirt_snowman.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformElf
+  name: elf jumpsuit
+  description: An elf costume complete with red-and-white striped stockings.
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/elf.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/elf.rsi
