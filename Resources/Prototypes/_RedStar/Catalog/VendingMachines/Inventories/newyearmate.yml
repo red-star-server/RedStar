@@ -1,20 +1,44 @@
 ﻿- type: vendingMachineInventory
   id: NewYearMateInventory
-  startingInventory:
-    BoxNewYearSnack1: 10
-    BoxNewYearSnack2: 10
-    BoxNewYearSnack3: 10
-    SparklerPack: 5
-    ClothingUniformRollNeckSnowman: 2
-    ClothingUniformShirtSpruce: 2
-    ClothingUniformShirtDeer: 2
-    ClothingUniformJumpsuitSweaterHoliday: 2
-    ClothingUniformShirtSnowflake: 2
-    ClothingUniformShirtSnowman: 2
-    ClothingHeadHatChristmas: 2
-    ClothingHeadChristmasFlower: 2
-    ClothingHandsGlovesRed: 2
-    ClothingUnderwearTopBraChristmas: 2
-    ClothingUnderwearBottomPantiesChristmas: 2
-    ClothingUnderwearSocksChristmasRedWhite: 2
-    ClothingUnderwearSocksChristmasStripped: 2
+  categories:
+  - name: vending-machine-category-snacks
+    icon: { entity: BoxNewYearSnack1 }
+    startingInventory:
+      BoxNewYearSnack1: 10
+      BoxNewYearSnack2: 10
+      BoxNewYearSnack3: 10
+  - name: vending-machine-category-equipment
+    icon: { entity: SparklerPack }
+    startingInventory:
+      SparklerPack: 5
+  - name: vending-machine-category-uniforms
+    icon: { entity: ClothingUniformRollNeckSnowman }
+    startingInventory:
+      ClothingUniformRollNeckSnowman: 2
+      ClothingUniformShirtSpruce: 2
+      ClothingUniformShirtDeer: 2
+      ClothingUniformJumpsuitSweaterHoliday: 2
+      ClothingUniformShirtSnowflake: 2
+      ClothingUniformShirtSnowman: 2
+  - name: vending-machine-category-headwear
+    icon: { entity: ClothingHeadHatChristmas }
+    startingInventory:
+      ClothingHeadHatChristmas: 2
+      ClothingHeadChristmasFlower: 2
+  - name: vending-machine-category-gloves
+    icon: { entity: ClothingHandsGlovesRed }
+    startingInventory:
+      ClothingHandsGlovesRed: 2
+  - name: vending-machine-category-top
+    icon: { entity: ClothingUnderwearTopBraChristmas }
+    startingInventory:
+      ClothingUnderwearTopBraChristmas: 2
+  - name: vending-machine-category-panties
+    icon: { entity: ClothingUnderwearBottomPantiesChristmas }
+    startingInventory:
+      ClothingUnderwearBottomPantiesChristmas: 2
+  - name: vending-machine-category-socks
+    icon: { entity: ClothingUnderwearSocksChristmasRedWhite }
+    startingInventory:
+      ClothingUnderwearSocksChristmasRedWhite: 2
+      ClothingUnderwearSocksChristmasStripped: 2
