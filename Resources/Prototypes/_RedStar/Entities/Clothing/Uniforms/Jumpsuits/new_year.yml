@@ -1,0 +1,71 @@
+﻿- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformRollNeckSnowman
+  name: snowman roll-neck
+  description: A roll-neck with a mister snowman!
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/roll-neck_snowman.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/roll-neck_snowman.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformShirtSpruce
+  name: shirt with a spruce
+  description: A grey shirt with a picture of a Christmas tree.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/shirt_spruce.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/shirt_spruce.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformShirtDeer
+  name: shirt with a deer
+  description: A green shirt with a picture of a deer.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/shirt_deer.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/shirt_deer.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSweaterHoliday
+  name: holiday sweater
+  description: A green sweater with gift-like print.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/sweater_holiday.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/sweater_holiday.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformShirtSnowflake
+  name: shirt with a snowflake
+  description: A green shirt with a picture of a snowflake.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/shirt_snowflake.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/shirt_snowflake.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformShirtSnowman
+  name: shirt with a snowman
+  description: A red shirt with a picture of a snowman.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/shirt_snowman.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Uniforms/Jumpsuits/NewYear/shirt_snowman.rsi

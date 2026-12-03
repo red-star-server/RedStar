@@ -1,0 +1,23 @@
+﻿- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatChristmas
+  name: christmas hat
+  description: A hat to celebrate christmas.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/hat_christmas.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/hat_christmas.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadChristmasFlower
+  name: christmas flower
+  description: A flower on your head
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/hat_flower.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/hat_flower.rsi
