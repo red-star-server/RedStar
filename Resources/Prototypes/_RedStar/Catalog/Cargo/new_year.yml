@@ -1,0 +1,39 @@
+- type: cargoProduct
+  id: FunChristmasTree
+  icon:
+    sprite: _RedStar/Structures/Furniture/christmas_tree.rsi
+    state: christmas_tree
+  product: CrateChristmasTree
+  cost: 250
+  category: cargoproduct-category-name-fun
+  group: market
+
+- type: cargoProduct
+  id: FunSnowball
+  icon:
+    sprite: _RedStar/Objects/Weapons/Throwable/snowball.rsi
+    state: icon
+  product: CrateSnowball
+  cost: 100
+  category: cargoproduct-category-name-fun
+  group: market
+
+- type: cargoProduct
+  id: FunFireworkBox
+  icon:
+    sprite: _RedStar/Objects/Misc/firework.rsi
+    state: firework_box
+  product: CrateFireworkBox
+  cost: 500
+  category: cargoproduct-category-name-fun
+  group: market
+
+- type: cargoProduct
+  id: FoodNewYearSnackBoxes
+  icon:
+    sprite: _RedStar/Objects/Consumable/Food/NewYear/newyearsnack.rsi
+    state: box1
+  product: CrateNewYearSnackBoxes
+  cost: 150
+  category: cargoproduct-category-name-food
+  group: market

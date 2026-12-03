@@ -1,0 +1,192 @@
+#Гирлянды
+
+- type: entity
+  abstract: true
+  parent: BaseItem
+  id: BaseNewYearTreeToy
+  suffix: New Year
+  components:
+  - type: Item
+    size: Normal
+
+- type: entity
+  abstract: true
+  parent: BaseNewYearTreeToy
+  id: BaseNewYearTreeSmallToy
+  components:
+  - type: Item
+    size: Small
+
+- type: entity
+  parent: BaseNewYearTreeToy
+  id: GoldenStarGarland
+  name: golden star garland
+  description: A decorative garland of golden stars for a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - GoldenStarGarland
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: goldenstar_garland
+
+- type: entity
+  parent: BaseNewYearTreeToy
+  id: SilverStarGarland
+  name: silver star garland
+  description: A decorative garland of silver stars for a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - SilverStarGarland
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: silverstar_garland
+
+- type: entity
+  parent: BaseNewYearTreeToy
+  id: BaseStarGarland
+  name: base star garland
+  description: A simple star garland for decorating a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - BaseStarGarland
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: basestar_garland
+
+- type: entity
+  parent: BaseNewYearTreeToy
+  id: ShinyGarland
+  name: shiny garland
+  description: A shiny garland for decorating a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - ShinyGarland
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: shiny_garland
+
+#Новогодние шарики
+- type: entity
+  parent: BaseNewYearTreeToy
+  id: TreeRedBalls
+  name: red Christmas tree ornaments
+  description: Red ornaments for decorating a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - TreeRedBalls
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: red_balls
+
+- type: entity
+  parent: BaseNewYearTreeToy
+  id: TreeSilverBalls
+  name: silver Christmas tree ornaments
+  description: Silver ornaments for decorating a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - TreeSilverBalls
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: silver_balls
+
+- type: entity
+  parent: BaseNewYearTreeToy
+  id: TreeGoldenBalls
+  name: golden Christmas tree ornaments
+  description: Golden ornaments for decorating a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - TreeGoldenBalls
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: golden_balls
+
+#звезды
+
+- type: entity
+  parent: BaseNewYearTreeSmallToy
+  id: TreeGoldenStar
+  name: golden Christmas tree topper
+  description: A golden star for the top of a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - TreeGoldenStar
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: golden_star
+
+- type: entity
+  parent: BaseNewYearTreeSmallToy
+  id: TreeRedStar
+  name: red Christmas tree topper
+  description: A red star for the top of a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - TreeRedStar
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: red_star
+
+- type: entity
+  parent: BaseNewYearTreeSmallToy
+  id: TreeSilverStar
+  name: silver Christmas tree topper
+  description: A silver star for the top of a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - TreeSilverStar
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: silver_star
+
+#мишура
+
+- type: entity
+  parent: BaseNewYearTreeSmallToy
+  id: TreeSilverMishura
+  name: silver tinsel
+  description: A strand of silver tinsel for decorating a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - TreeSilverMishura
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: silver_mishura
+
+- type: entity
+  parent: BaseNewYearTreeSmallToy
+  id: TreeGoldenMishura
+  name: golden tinsel
+  description: A strand of golden tinsel for decorating a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - TreeGoldenMishura
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: golden_mishura
+
+- type: entity
+  parent: BaseNewYearTreeSmallToy
+  id: TreeRedMishura
+  name: red tinsel
+  description: A strand of red tinsel for decorating a Christmas tree.
+  components:
+  - type: Tag
+    tags:
+    - TreeRedMishura
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/newyeartreetoys.rsi
+    state: red_mishura

@@ -1,0 +1,126 @@
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatChristmas
+  name: christmas hat
+  description: A hat to celebrate christmas.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/hat_christmas.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/hat_christmas.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadChristmasFlower
+  name: christmas flower
+  description: A flower on your head
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/hat_flower.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/hat_flower.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatReindeer
+  name: reindeer headband
+  description: Festive headwear to get you in the holiday spirit.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/reindeer.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/reindeer.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatRedRibbon
+  name: red ribbon
+  description: A little red ribbon.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/red_ribbon.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/red_ribbon.rsi
+    slots:
+    - HEAD
+    - neck
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFestiveHatRed
+  name: festive red hat
+  description: Festive headwear to get you in the holiday spirit.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/festive_red.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/festive_red.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFestiveHatGreen
+  name: festive green hat
+  description: Festive headwear to get you in the holiday spirit.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/festive_green.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/festive_green.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatCandyCane
+  name: candy cane headband
+  description: Festive headwear to get you in the holiday spirit.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/candycane.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/candycane.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatStar
+  name: star topper headband
+  description: Festive headwear to get you in the holiday spirit.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/star.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/star.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFestiveLights
+  name: festive lights
+  description: Seems like you got tangled in these.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/festive_lights.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/festive_lights.rsi
+    slots:
+    - HEAD
+    - NECK
+    - OUTERCLOTHING
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatElf
+  name: elf hat
+  description: Santa's little helper's hat.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/elf.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Head/Hats/NewYear/elf.rsi

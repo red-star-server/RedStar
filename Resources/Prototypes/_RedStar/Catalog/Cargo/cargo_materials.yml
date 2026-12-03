@@ -7,3 +7,13 @@
   cost: 3500
   category: cargoproduct-category-name-materials
   group: market
+
+- type: cargoProduct
+  id: MaterialSnow
+  icon:
+    sprite: _RedStar/Objects/Materials/snow.rsi
+    state: snow_3
+  product: CrateMaterialSnow
+  cost: 1000
+  category: cargoproduct-category-name-materials
+  group: market

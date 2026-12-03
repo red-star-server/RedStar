@@ -1,0 +1,96 @@
+# Wreath
+- type: entity
+  abstract: true
+  parent: BaseSign
+  id: NewYearDecorationBase
+  suffix: New Year
+  components:
+  - type: WallMount
+    arc: 360
+  - type: Sprite
+    drawdepth: WallTops
+    snapCardinals: true
+
+# Wreath
+- type: entity
+  parent: NewYearDecorationBase
+  id: ChristmasWreath
+  name: christmas wreath
+  description: A traditional wreath hung during Christmas.
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Decoration/cristmas_wreaths.rsi
+    state: christmaswreath_01
+
+- type: entity
+  parent: NewYearDecorationBase
+  id: ChristmasWreath2
+  name: christmas wreath
+  description: A traditional wreath hung during Christmas.
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Decoration/cristmas_wreaths.rsi
+    state: christmaswreath_02
+
+- type: entity
+  parent: NewYearDecorationBase
+  id: ChristmasWreath3
+  name: christmas wreath
+  description: A traditional wreath hung during Christmas.
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Decoration/cristmas_wreaths.rsi
+    state: christmaswreath_03
+
+- type: entity
+  parent: NewYearDecorationBase
+  id: ChristmasMistletoe
+  name: christmas mistletoe
+  description: A traditional Christmas decoration said to bring good luck and affection.
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Decoration/cristmas_wreaths.rsi
+    state: christmasmistletoe_01
+
+- type: entity
+  parent: NewYearDecorationBase
+  id: ChristmasMistletoe2
+  name: christmas mistletoe
+  description: A traditional Christmas decoration said to bring good luck and affection.
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Decoration/cristmas_wreaths.rsi
+    state: christmasmistletoe_02
+
+# Tinsel
+- type: entity
+  parent: NewYearDecorationBase
+  id: TinselRed
+  name: red tinsel
+  description: A simple but effective decoration for the holidays.
+  components:
+  - type: Sprite
+    drawdepth: WallTops
+    sprite: _RedStar/Objects/Decoration/tinsel.rsi
+    state: redtinsel
+    snapCardinals: true
+
+- type: entity
+  parent: TinselRed
+  id: TinselGold
+  name: golden tinsel
+  description: A simple but effective decoration for the holidays, finished in gold.
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Decoration/tinsel.rsi
+    state: goldtinsel
+
+- type: entity
+  parent: TinselRed
+  id: TinselSilver
+  name: silver tinsel
+  description: A simple but effective decoration for the holidays, finished in silver.
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Decoration/tinsel.rsi
+    state: silvertinsel

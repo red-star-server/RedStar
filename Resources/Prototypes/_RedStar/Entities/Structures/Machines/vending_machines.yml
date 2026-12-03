@@ -25,3 +25,32 @@
       shader: unshaded
     - state: panel
       map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
+
+- type: entity
+  parent: VendingMachine
+  id: VendingMachineNewYear
+  name: NewYearMate
+  description: A vending machine for New Year things.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Structures/Machines/VendingMachines/newyearmate.rsi
+    layers:
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.Base"]
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.BaseUnshaded"]
+      shader: unshaded
+    - state: panel
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+  - type: VendingMachine
+    pack: NewYearMateInventory
+  - type: DatasetVocalizer
+    dataset: NewYearMateAds
+  - type: SpeakOnUIClosed
+    pack: NewYearMateGoodbyes
+  - type: Speech
+  - type: PointLight
+    radius: 1.8
+    energy: 1.6
+    color: "#1ca9d4"

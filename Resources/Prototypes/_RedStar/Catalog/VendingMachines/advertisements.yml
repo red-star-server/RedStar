@@ -3,3 +3,9 @@
   values:
     prefix: advertisement-undies-
     count: 12
+
+- type: localizedDataset
+  id: NewYearMateAds
+  values:
+    prefix: advertisement-newyear-
+    count: 12

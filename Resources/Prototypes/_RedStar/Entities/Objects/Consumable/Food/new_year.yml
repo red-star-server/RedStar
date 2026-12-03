@@ -1,0 +1,287 @@
+# Cookies
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackAtmosCake
+  name: atmos cake
+  description: A festive cake decorated in an atmospherics theme.
+  suffix: New Year
+  components:
+  - type: FlavorProfile
+    flavors:
+    - sweet
+  - type: Sprite
+    sprite: _RedStar/Objects/Consumable/Food/NewYear/newyearsnack.rsi
+    state: atmos
+  - type: Item
+    size: Tiny
+  - type: Solution
+    solution:
+      maxVol: 5
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 2
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackBotanicCake
+  name: botanic cake
+  description: A festive cake decorated in a botany theme.
+  components:
+  - type: Sprite
+    state: botanic
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackCandyStick
+  name: candy stick
+  description: A striped candy stick.
+  components:
+  - type: Sprite
+    state: stick
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackCargoCake
+  name: cargo cake
+  description: A festive cake decorated in a cargo theme.
+  components:
+  - type: Sprite
+    state: cargo
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackCookieMan
+  name: gingerbread person
+  description: A gingerbread person decorated with sweet icing.
+  components:
+  - type: Sprite
+    state: cookieman
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackChefCake
+  name: chef cake
+  description: A festive cake decorated in a chef's theme.
+  components:
+  - type: Sprite
+    state: chef
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackDoctorCake
+  name: doctor cake
+  description: A festive cake decorated in a medical theme.
+  components:
+  - type: Sprite
+    state: doctor
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackGiftCake
+  name: gift cake
+  description: A small cake shaped like a wrapped gift.
+  components:
+  - type: Sprite
+    state: gift
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackGloveCake
+  name: glove cake
+  description: A cake shaped like a festive glove.
+  components:
+  - type: Sprite
+    state: glove
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackJanitoryCake
+  name: janitor cake
+  description: A festive cake decorated in a janitorial theme.
+  components:
+  - type: Sprite
+    state: janitory
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackMimeCake
+  name: mime cake
+  description: A festive cake decorated in a mime's theme.
+  components:
+  - type: Sprite
+    state: mime
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackNukieCake
+  name: nuclear operative cake
+  description: A festive cake decorated in a nuclear operative's theme.
+  components:
+  - type: Sprite
+    state: nukie
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackClownCake
+  name: clown cake
+  description: A festive cake decorated in a clown's theme.
+  components:
+  - type: Sprite
+    state: clown
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackGreytideCake
+  name: greytide cake
+  description: A festive cake decorated in a greytide theme.
+  components:
+  - type: Sprite
+    state: greytide
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackScientistCake
+  name: scientist cake
+  description: A festive cake decorated in a scientific theme.
+  components:
+  - type: Sprite
+    state: scientist
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackSecurityCake
+  name: security cake
+  description: A festive cake decorated in a security theme.
+  components:
+  - type: Sprite
+    state: security
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackSnowflakeCake
+  name: snowflake cake
+  description: A festive cake decorated with a snowflake.
+  components:
+  - type: Sprite
+    state: snowflake
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackSnowmanCake
+  name: snowman cake
+  description: A festive cake decorated with a snowman.
+  components:
+  - type: Sprite
+    state: snowman
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackSocksCake
+  name: socks cake
+  description: A festive cake decorated with a pair of socks.
+  components:
+  - type: Sprite
+    state: socks
+
+- type: entity
+  parent: FoodSnackAtmosCake
+  id: FoodSnackTreeCake
+  name: Christmas tree cake
+  description: A festive cake shaped like a Christmas tree.
+  components:
+  - type: Sprite
+    state: tree
+
+# Boxes
+- type: entity
+  parent: BaseStorageItem
+  id: BoxNewYearSnack1
+  name: New Year snack box 1
+  description: A box filled with assorted New Year snacks.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Consumable/Food/NewYear/newyearsnack.rsi
+    state: box1
+  - type: Item
+    size: Large
+  - type: Storage
+    maxItemSize: Small
+    grid:
+    - 0,0,2,3
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: PhysicalComposition
+    materialComposition:
+      Cardboard: 100
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: FoodSnackAtmosCake
+          amount: 1
+        - id: FoodSnackBotanicCake
+          amount: 1
+        - id: FoodSnackCargoCake
+          amount: 2
+        - id: FoodSnackChefCake
+          amount: 1
+        - id: FoodSnackDoctorCake
+          amount: 2
+        - id: FoodSnackJanitoryCake
+          amount: 1
+        - id: FoodSnackScientistCake
+          amount: 1
+        - id: FoodSnackSecurityCake
+          amount: 1
+
+- type: entity
+  parent: BoxNewYearSnack1
+  id: BoxNewYearSnack2
+  name: New Year snack box 2
+  description: A box filled with assorted New Year snacks.
+  components:
+  - type: Sprite
+    state: box2
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: FoodSnackCandyStick
+          amount: 3
+        - id: FoodSnackCookieMan
+          amount: 2
+        - id: FoodSnackGiftCake
+          amount: 1
+        - id: FoodSnackGloveCake
+          amount: 1
+        - id: FoodSnackSnowflakeCake
+          amount: 1
+        - id: FoodSnackSnowmanCake
+          amount: 1
+        - id: FoodSnackSocksCake
+          amount: 1
+        - id: FoodSnackTreeCake
+          amount: 1
+
+- type: entity
+  parent: BoxNewYearSnack1
+  id: BoxNewYearSnack3
+  name: New Year snack box 3
+  description: A box filled with assorted New Year snacks.
+  components:
+  - type: Sprite
+    state: box3
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: FoodSnackMimeCake
+          amount: 1
+        - id: FoodSnackNukieCake
+          amount: 3
+        - id: FoodSnackClownCake
+          amount: 2
+        - id: FoodSnackGreytideCake
+          amount: 3

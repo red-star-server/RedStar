@@ -1,0 +1,151 @@
+- type: entity
+  parent: BaseStructure
+  id: ChristmasPlasticTree
+  name: plastic christmas tree
+  description: A very festive tree for a very festive holiday.
+  suffix: New Year
+  components:
+  - type: InteractionOutline
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.45
+        density: 100
+        mask:
+        - Impassable
+  - type: Sprite
+    drawdepth: Overdoors
+    sprite: _RedStar/Structures/Furniture/christmas_tree.rsi
+    state: christmas_tree
+    noRot: true
+    offset: "0.0,0.3"
+  - type: Damageable
+    damageModifierSet: Wood
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 400
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Log:
+            min: 2
+            max: 8
+  - type: ItemSlots
+    slots:
+      garland:
+        ejectSound: /Audio/_RedStar/NewYear/Tree/garland_swipe.ogg # /GlobalEvents/NewYear/Tree/christmas_tree/Toys
+        insertSound: /Audio/_RedStar/NewYear/Tree/garland_insert.ogg
+        name: new-year-tree-slot-garland
+        priority: 1
+        whitelist:
+          tags:
+          - GoldenStarGarland
+          - SilverStarGarland
+          - BaseStarGarland
+          - ShinyGarland
+      mishura:
+        ejectSound: /Audio/_RedStar/NewYear/Tree/mishura.ogg
+        insertSound: /Audio/_RedStar/NewYear/Tree/mishura.ogg
+        name: new-year-tree-slot-tinsel
+        priority: 1
+        whitelist:
+          tags:
+          - TreeRedMishura
+          - TreeGoldenMishura
+          - TreeSilverMishura
+      tree_top:
+        ejectSound: /Audio/_RedStar/NewYear/Tree/tree_top.ogg
+        insertSound: /Audio/_RedStar/NewYear/Tree/tree_top.ogg
+        name: new-year-tree-slot-topper
+        priority: 1
+        whitelist:
+          tags:
+          - TreeGoldenStar
+          - TreeRedStar
+          - TreeSilverStar
+      tree_toys:
+        ejectSound: /Audio/_RedStar/NewYear/Tree/tree_toys.ogg
+        insertSound: /Audio/_RedStar/NewYear/Tree/tree_toys.ogg
+        name: new-year-tree-slot-ornaments
+        priority: 1
+        whitelist:
+          tags:
+          - TreeRedBalls
+          - TreeSilverBalls
+          - TreeGoldenBalls
+  - type: ItemMapper
+    mapLayers:
+      goldenstar_garland:
+        whitelist:
+          tags:
+          - GoldenStarGarland
+      silverstar_garland:
+        whitelist:
+          tags:
+          - SilverStarGarland
+      basestar_garland:
+        whitelist:
+          tags:
+          - BaseStarGarland
+      shiny_garland:
+        whitelist:
+          tags:
+          - ShinyGarland
+      red_balls:
+        whitelist:
+          tags:
+          - TreeRedBalls
+      silver_balls:
+        whitelist:
+          tags:
+          - TreeSilverBalls
+      golden_balls:
+        whitelist:
+          tags:
+          - TreeGoldenBalls
+      red_star:
+        whitelist:
+          tags:
+          - TreeRedStar
+      golden_star:
+        whitelist:
+          tags:
+          - TreeGoldenStar
+      silver_star:
+        whitelist:
+          tags:
+          - TreeSilverStar
+      silver_mishura:
+        whitelist:
+          tags:
+          - TreeSilverMishura
+      red_mishura:
+        whitelist:
+          tags:
+          - TreeRedMishura
+      golden_mishura:
+        whitelist:
+          tags:
+          - TreeGoldenMishura
+    sprite: _RedStar/Structures/Furniture/christmas_tree.rsi
+  - type: ContainerContainer
+    containers:
+      garland: !type:ContainerSlot
+      mishura: !type:ContainerSlot
+      tree_top: !type:ContainerSlot
+      tree_toys: !type:ContainerSlot
+  - type: StaticPrice
+    price: 170
+  - type: Anchorable
+  - type: Appearance
