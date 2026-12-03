@@ -2,7 +2,8 @@
   parent: BaseItem
   id: Snowball
   name: snowball
-  description: A small snowball, perfect for throwing at someone.
+  description: A compact snowball, perfect for a friendly snowball fight.
+  suffix: New Year
   components:
   - type: Sprite
     sprite: _RedStar/Objects/Weapons/Throwable/snowball.rsi

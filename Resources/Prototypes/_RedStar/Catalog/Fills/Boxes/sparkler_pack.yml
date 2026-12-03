@@ -1,9 +1,9 @@
 - type: entity
-  id: SparklerPack
   parent: [BaseStorageItem, BaseBagOpenClose]
+  id: SparklerPack
   name: pack of sparklers
+  description: A pack of sparklers for celebrating the holidays.
   suffix: New Year
-  description: A pack of sparklers to celebrate holidays
   components:
   - type: Sprite
     sprite: _RedStar/Objects/Storage/sparkler_pack.rsi

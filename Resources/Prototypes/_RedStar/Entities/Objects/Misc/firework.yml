@@ -1,8 +1,9 @@
 - type: entity
   parent: BaseStructureDynamic
   id: FireworkBox
-  description: A firework launcher that can be activated to launch colorful fireworks into the sky. Ideal for holidays and special events.
   name: firework launcher
+  description: A firework launcher that can be activated to launch colorful fireworks into the sky. Ideal for holidays and special events.
+  suffix: New Year
   components:
   - type: Sprite
     sprite: _RedStar/Objects/Misc/firework.rsi
@@ -40,9 +41,9 @@
     delay: 90
 
 - type: entity
-  name: firework spawner
-  id: FireworkSpawner
   parent: MarkerBase
+  id: FireworkSpawner
+  name: firework spawner
   categories: [HideSpawnMenu]
   components:
   - type: Sprite
@@ -62,6 +63,27 @@
     lifetime: 90
 
 - type: entity
+  abstract: true
+  id: BaseFireworkEffect
+  components:
+  - type: Tag
+    tags:
+    - HideContextMenu
+  - type: PointLight
+    enabled: true
+    radius: 5
+    energy: 14
+    netsync: false
+  - type: LightFade
+    duration: 2
+  - type: TimedDespawn
+    lifetime: 2
+  - type: EmitSoundOnSpawn
+    sound:
+      path: /Audio/Effects/explosionsmallfar.ogg
+
+- type: entity
+  parent: BaseFireworkEffect
   id: FireworkEffectRed
   categories: [HideSpawnMenu]
   components:
@@ -73,20 +95,10 @@
     - state: sparks
       color: "#FF4040"
   - type: PointLight
-    enabled: true
     color: "#FF4040"
-    radius: 5
-    energy: 14
-    netsync: false
-  - type: LightFade
-    duration: 2
-  - type: TimedDespawn
-    lifetime: 2
-  - type: EmitSoundOnSpawn
-    sound:
-      path: /Audio/Effects/explosionsmallfar.ogg
 
 - type: entity
+  parent: BaseFireworkEffect
   id: FireworkEffectOrange
   categories: [HideSpawnMenu]
   components:
@@ -98,20 +110,10 @@
     - state: sparks
       color: "#FF8C00"
   - type: PointLight
-    enabled: true
     color: "#FF8C00"
-    radius: 5
-    energy: 14
-    netsync: false
-  - type: LightFade
-    duration: 2
-  - type: TimedDespawn
-    lifetime: 2
-  - type: EmitSoundOnSpawn
-    sound:
-      path: /Audio/Effects/explosionsmallfar.ogg
 
 - type: entity
+  parent: BaseFireworkEffect
   id: FireworkEffectPink
   categories: [HideSpawnMenu]
   components:
@@ -123,20 +125,10 @@
     - state: sparks
       color: "#FF69B4"
   - type: PointLight
-    enabled: true
     color: "#FF69B4"
-    radius: 5
-    energy: 14
-    netsync: false
-  - type: LightFade
-    duration: 2
-  - type: TimedDespawn
-    lifetime: 2
-  - type: EmitSoundOnSpawn
-    sound:
-      path: /Audio/Effects/explosionsmallfar.ogg
 
 - type: entity
+  parent: BaseFireworkEffect
   id: FireworkEffectGreen
   categories: [HideSpawnMenu]
   components:
@@ -148,20 +140,11 @@
     - state: sparks
       color: "#32CD32"
   - type: PointLight
-    enabled: true
     color: "#32CD32"
-    radius: 5
     energy: 17
-    netsync: false
-  - type: LightFade
-    duration: 2
-  - type: TimedDespawn
-    lifetime: 2
-  - type: EmitSoundOnSpawn
-    sound:
-      path: /Audio/Effects/explosionsmallfar.ogg
 
 - type: entity
+  parent: BaseFireworkEffect
   id: FireworkEffectLightBlue
   categories: [HideSpawnMenu]
   components:
@@ -173,20 +156,11 @@
     - state: sparks
       color: "#00CED1"
   - type: PointLight
-    enabled: true
     color: "#00CED1"
-    radius: 5
     energy: 16
-    netsync: false
-  - type: LightFade
-    duration: 2
-  - type: TimedDespawn
-    lifetime: 2
-  - type: EmitSoundOnSpawn
-    sound:
-      path: /Audio/Effects/explosionsmallfar.ogg
 
 - type: entity
+  parent: BaseFireworkEffect
   id: FireworkEffectBlue
   categories: [HideSpawnMenu]
   components:
@@ -198,20 +172,10 @@
     - state: sparks
       color: "#4682B4"
   - type: PointLight
-    enabled: true
     color: "#4682B4"
-    radius: 5
-    energy: 14
-    netsync: false
-  - type: LightFade
-    duration: 2
-  - type: TimedDespawn
-    lifetime: 2
-  - type: EmitSoundOnSpawn
-    sound:
-      path: /Audio/Effects/explosionsmallfar.ogg
 
 - type: entity
+  parent: BaseFireworkEffect
   id: FireworkEffectPurple
   categories: [HideSpawnMenu]
   components:
@@ -223,52 +187,38 @@
     - state: sparks
       color: "#9370DB"
   - type: PointLight
-    enabled: true
     color: "#9370DB"
-    radius: 5
-    energy: 14
-    netsync: false
-  - type: LightFade
-    duration: 2
-  - type: TimedDespawn
-    lifetime: 2
-  - type: EmitSoundOnSpawn
-    sound:
-      path: /Audio/Effects/explosionsmallfar.ogg
 
 - type: entity
-  parent: MarkerBase
+  abstract: true
+  id: BaseFireworkEffectRandom
+  components:
+  - type: RandomSpawner
+    deleteSpawnerAfterSpawn: true
+    prototypes:
+    - FireworkEffectRed
+    - FireworkEffectOrange
+    - FireworkEffectGreen
+    - FireworkEffectBlue
+    - FireworkEffectPink
+    - FireworkEffectLightBlue
+    - FireworkEffectPurple
+
+- type: entity
+  parent: [MarkerBase, BaseFireworkEffectRandom]
   id: FireworkEffectRandomBig
   categories: [HideSpawnMenu]
   components:
   - type: RandomSpawner
-    deleteSpawnerAfterSpawn: true
     offset: 7
-    prototypes:
-    - FireworkEffectRed
-    - FireworkEffectOrange
-    - FireworkEffectGreen
-    - FireworkEffectBlue
-    - FireworkEffectPink
-    - FireworkEffectLightBlue
-    - FireworkEffectPurple
 
 - type: entity
-  parent: MarkerBase
+  parent: [MarkerBase, BaseFireworkEffectRandom]
   id: FireworkEffectRandomSmall
   categories: [HideSpawnMenu]
   components:
   - type: RandomSpawner
-    deleteSpawnerAfterSpawn: true
     offset: 3
-    prototypes:
-    - FireworkEffectRed
-    - FireworkEffectOrange
-    - FireworkEffectGreen
-    - FireworkEffectBlue
-    - FireworkEffectPink
-    - FireworkEffectLightBlue
-    - FireworkEffectPurple
 
 - type: entity
   parent: MarkerBase

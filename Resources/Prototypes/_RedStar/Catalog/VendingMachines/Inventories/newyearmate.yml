@@ -55,4 +55,4 @@
     icon: { entity: ClothingUnderwearSocksChristmasRedWhite }
     startingInventory:
       ClothingUnderwearSocksChristmasRedWhite: 2
-      ClothingUnderwearSocksChristmasStripped: 2
+      ClothingUnderwearSocksChristmasStriped: 2

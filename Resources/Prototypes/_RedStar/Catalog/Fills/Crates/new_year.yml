@@ -1,9 +1,8 @@
 - type: entity
-  id: CrateChristmasTree
   parent: CrateNewYear
-  name: crate of christmas tree
-  description: Contains a plastic Christmas tree and a bag of festive decorations to bring holiday cheer to the station.
-  suffix: New Year
+  id: CrateChristmasTree
+  name: Christmas tree crate
+  description: Contains a plastic Christmas tree and a duffel bag of festive decorations.
   components:
   - type: EntityTableContainerFill
     containers:
@@ -15,7 +14,7 @@
 - type: entity
   parent: ClothingBackpackDuffel
   id: ClothingBackpackDuffelChristmasToys
-  name: bag of christmas toys
+  name: bag of Christmas tree decorations
   description: A festive duffel bag packed with garlands, shiny baubles, tinsel, and tree toppers.
   suffix: New Year
   components:
@@ -38,11 +37,10 @@
         - id: TreeRedMishura
 
 - type: entity
-  id: CrateSnowball
   parent: CrateNewYear
+  id: CrateSnowball
   name: crate of snowballs
   description: A chilled crate packed with thirty ready-to-throw snowballs for winter fun.
-  suffix: New Year
   components:
   - type: EntityTableContainerFill
     containers:
@@ -52,11 +50,10 @@
           amount: 30
 
 - type: entity
-  id: CrateFireworkBox
   parent: CrateNewYear
-  name: crate of firework
+  id: CrateFireworkBox
+  name: crate of fireworks
   description: Contains a firework launcher for lighting up the holidays with a colorful sky show.
-  suffix: New Year
   components:
   - type: EntityTableContainerFill
     containers:
@@ -65,11 +62,10 @@
         - id: FireworkBox
 
 - type: entity
-  id: CrateFoodGingerbreadCookies
   parent: CrateNewYear
-  name: crate of gingerbread cookies
-  description: A festive crate stocked with assorted boxes of delicious holiday gingerbread cookies.
-  suffix: New Year
+  id: CrateNewYearSnackBoxes
+  name: New Year snack crate
+  description: Contains three boxes of assorted New Year snacks.
   components:
   - type: EntityTableContainerFill
     containers:

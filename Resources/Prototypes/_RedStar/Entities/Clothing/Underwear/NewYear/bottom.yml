@@ -2,7 +2,7 @@
   parent: ClothingUnderwearBottomBase
   id: ClothingUnderwearBottomPantiesChristmas
   name: christmas panties
-  description: A questionable christmas underwear...
+  description: Festive panties decorated for the holidays.
   suffix: New Year
   components:
   - type: Sprite

@@ -1,9 +1,9 @@
 # Cookies
 - type: entity
-  name: atmos cake
   parent: FoodSnackBase
   id: FoodSnackAtmosCake
-  description: atmos cake
+  name: atmos cake
+  description: A festive cake decorated in an atmospherics theme.
   suffix: New Year
   components:
   - type: FlavorProfile
@@ -22,182 +22,182 @@
         Quantity: 2
 
 - type: entity
-  name: botanic cake
   parent: FoodSnackAtmosCake
   id: FoodSnackBotanicCake
-  description: botanic cake
+  name: botanic cake
+  description: A festive cake decorated in a botany theme.
   components:
   - type: Sprite
     state: botanic
 
 - type: entity
-  name: candy stick
   parent: FoodSnackAtmosCake
   id: FoodSnackCandyStick
-  description: candy stick
+  name: candy stick
+  description: A striped candy stick.
   components:
   - type: Sprite
     state: stick
 
 - type: entity
-  name: cargo cake
   parent: FoodSnackAtmosCake
   id: FoodSnackCargoCake
-  description: cargo cake
+  name: cargo cake
+  description: A festive cake decorated in a cargo theme.
   components:
   - type: Sprite
     state: cargo
 
 - type: entity
-  name: cookie man
   parent: FoodSnackAtmosCake
   id: FoodSnackCookieMan
-  description: cookie man
+  name: gingerbread person
+  description: A gingerbread person decorated with sweet icing.
   components:
   - type: Sprite
     state: cookieman
 
 - type: entity
-  name: chef cake
   parent: FoodSnackAtmosCake
   id: FoodSnackChefCake
-  description: chef cake
+  name: chef cake
+  description: A festive cake decorated in a chef's theme.
   components:
   - type: Sprite
     state: chef
 
 - type: entity
-  name: doctor cake
   parent: FoodSnackAtmosCake
   id: FoodSnackDoctorCake
-  description: doctor cake
+  name: doctor cake
+  description: A festive cake decorated in a medical theme.
   components:
   - type: Sprite
     state: doctor
 
 - type: entity
-  name: gift cake
   parent: FoodSnackAtmosCake
   id: FoodSnackGiftCake
-  description: gift cake
+  name: gift cake
+  description: A small cake shaped like a wrapped gift.
   components:
   - type: Sprite
     state: gift
 
 - type: entity
-  name: glove cake
   parent: FoodSnackAtmosCake
   id: FoodSnackGloveCake
-  description: glove cake
+  name: glove cake
+  description: A cake shaped like a festive glove.
   components:
   - type: Sprite
     state: glove
 
 - type: entity
-  name: janitory cake
   parent: FoodSnackAtmosCake
   id: FoodSnackJanitoryCake
-  description: janitory cake
+  name: janitor cake
+  description: A festive cake decorated in a janitorial theme.
   components:
   - type: Sprite
     state: janitory
 
 - type: entity
-  name: mime cake
   parent: FoodSnackAtmosCake
   id: FoodSnackMimeCake
-  description: mime cake
+  name: mime cake
+  description: A festive cake decorated in a mime's theme.
   components:
   - type: Sprite
     state: mime
 
 - type: entity
-  name: nukie cake
   parent: FoodSnackAtmosCake
   id: FoodSnackNukieCake
-  description: nukie cake
+  name: nuclear operative cake
+  description: A festive cake decorated in a nuclear operative's theme.
   components:
   - type: Sprite
     state: nukie
 
 - type: entity
-  name: clown cake
   parent: FoodSnackAtmosCake
   id: FoodSnackClownCake
-  description: clown cake
+  name: clown cake
+  description: A festive cake decorated in a clown's theme.
   components:
   - type: Sprite
     state: clown
 
 - type: entity
-  name: greytide cake
   parent: FoodSnackAtmosCake
   id: FoodSnackGreytideCake
-  description: greytide cake
+  name: greytide cake
+  description: A festive cake decorated in a greytide theme.
   components:
   - type: Sprite
     state: greytide
 
 - type: entity
-  name: scientist cake
   parent: FoodSnackAtmosCake
   id: FoodSnackScientistCake
-  description: scientist cake
+  name: scientist cake
+  description: A festive cake decorated in a scientific theme.
   components:
   - type: Sprite
     state: scientist
 
 - type: entity
-  name: security cake
   parent: FoodSnackAtmosCake
   id: FoodSnackSecurityCake
-  description: security cake
+  name: security cake
+  description: A festive cake decorated in a security theme.
   components:
   - type: Sprite
     state: security
 
 - type: entity
-  name: snowflake cake
   parent: FoodSnackAtmosCake
   id: FoodSnackSnowflakeCake
-  description: snowflake cake
+  name: snowflake cake
+  description: A festive cake decorated with a snowflake.
   components:
   - type: Sprite
     state: snowflake
 
 - type: entity
-  name: snowman cake
   parent: FoodSnackAtmosCake
   id: FoodSnackSnowmanCake
-  description: snowman cake
+  name: snowman cake
+  description: A festive cake decorated with a snowman.
   components:
   - type: Sprite
     state: snowman
 
 - type: entity
-  name: socks cake
   parent: FoodSnackAtmosCake
   id: FoodSnackSocksCake
-  description: socks cake
+  name: socks cake
+  description: A festive cake decorated with a pair of socks.
   components:
   - type: Sprite
     state: socks
 
 - type: entity
-  name: tree cake
   parent: FoodSnackAtmosCake
   id: FoodSnackTreeCake
-  description: tree cake
+  name: Christmas tree cake
+  description: A festive cake shaped like a Christmas tree.
   components:
   - type: Sprite
     state: tree
 
 # Boxes
 - type: entity
-  id: BoxNewYearSnack1
   parent: BaseStorageItem
-  name: new year snackbox 1
-  description: new year snackbox 1
+  id: BoxNewYearSnack1
+  name: New Year snack box 1
+  description: A box filled with assorted New Year snacks.
   suffix: New Year
   components:
   - type: Sprite
@@ -235,14 +235,12 @@
           amount: 1
         - id: FoodSnackSecurityCake
           amount: 1
-        - id: FoodSnackYellowCandies
-          amount: 1
 
 - type: entity
-  name: new year snackbox 2
-  description: new year snackbox 2
   parent: BoxNewYearSnack1
   id: BoxNewYearSnack2
+  name: New Year snack box 2
+  description: A box filled with assorted New Year snacks.
   components:
   - type: Sprite
     state: box2
@@ -270,10 +268,10 @@
           amount: 1
 
 - type: entity
-  name: new year snackbox 3
-  description: new year snackbox 3
   parent: BoxNewYearSnack1
   id: BoxNewYearSnack3
+  name: New Year snack box 3
+  description: A box filled with assorted New Year snacks.
   components:
   - type: Sprite
     state: box3
@@ -289,7 +287,3 @@
           amount: 2
         - id: FoodSnackGreytideCake
           amount: 3
-        - id: FoodSnackCoinCandies
-          amount: 2
-        - id: FoodSnackBlackCandies
-          amount: 1

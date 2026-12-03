@@ -29,11 +29,11 @@
   group: market
 
 - type: cargoProduct
-  id: FoodGingerbreadCookies
+  id: FoodNewYearSnackBoxes
   icon:
     sprite: _RedStar/Objects/Consumable/Food/NewYear/newyearsnack.rsi
     state: box1
-  product: CrateFoodGingerbreadCookies
+  product: CrateNewYearSnackBoxes
   cost: 150
   category: cargoproduct-category-name-food
   group: market

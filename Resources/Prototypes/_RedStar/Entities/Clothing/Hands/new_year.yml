@@ -2,7 +2,7 @@
   parent: ClothingHandsBase
   id: ClothingHandsGlovesRed
   name: red gloves
-  description: A red warm gloves.
+  description: A pair of warm red gloves for the holidays.
   suffix: New Year
   components:
   - type: Sprite

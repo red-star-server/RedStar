@@ -27,6 +27,7 @@
   id: ClothingHeadHatReindeer
   name: reindeer headband
   description: Festive headwear to get you in the holiday spirit.
+  suffix: New Year
   components:
   - type: Sprite
     sprite: _RedStar/Clothing/Head/Hats/NewYear/reindeer.rsi
@@ -38,6 +39,7 @@
   id: ClothingHeadHatRedRibbon
   name: red ribbon
   description: A little red ribbon.
+  suffix: New Year
   components:
   - type: Sprite
     sprite: _RedStar/Clothing/Head/Hats/NewYear/red_ribbon.rsi
@@ -52,6 +54,7 @@
   id: ClothingHeadHatFestiveHatRed
   name: festive red hat
   description: Festive headwear to get you in the holiday spirit.
+  suffix: New Year
   components:
   - type: Sprite
     sprite: _RedStar/Clothing/Head/Hats/NewYear/festive_red.rsi
@@ -63,6 +66,7 @@
   id: ClothingHeadHatFestiveHatGreen
   name: festive green hat
   description: Festive headwear to get you in the holiday spirit.
+  suffix: New Year
   components:
   - type: Sprite
     sprite: _RedStar/Clothing/Head/Hats/NewYear/festive_green.rsi
@@ -74,6 +78,7 @@
   id: ClothingHeadHatCandyCane
   name: candy cane headband
   description: Festive headwear to get you in the holiday spirit.
+  suffix: New Year
   components:
   - type: Sprite
     sprite: _RedStar/Clothing/Head/Hats/NewYear/candycane.rsi
@@ -85,6 +90,7 @@
   id: ClothingHeadHatStar
   name: star topper headband
   description: Festive headwear to get you in the holiday spirit.
+  suffix: New Year
   components:
   - type: Sprite
     sprite: _RedStar/Clothing/Head/Hats/NewYear/star.rsi
@@ -96,6 +102,7 @@
   id: ClothingHeadHatFestiveLights
   name: festive lights
   description: Seems like you got tangled in these.
+  suffix: New Year
   components:
   - type: Sprite
     sprite: _RedStar/Clothing/Head/Hats/NewYear/festive_lights.rsi
@@ -111,6 +118,7 @@
   id: ClothingHeadHatElf
   name: elf hat
   description: Santa's little helper's hat.
+  suffix: New Year
   components:
   - type: Sprite
     sprite: _RedStar/Clothing/Head/Hats/NewYear/elf.rsi

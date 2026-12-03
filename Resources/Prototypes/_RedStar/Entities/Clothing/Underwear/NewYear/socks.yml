@@ -10,9 +10,9 @@
 
 - type: entity
   parent: ClothingUnderwearSocksBase
-  id: ClothingUnderwearSocksChristmasStripped
-  name: stripped socks
-  description: A holiday stripped socks.
+  id: ClothingUnderwearSocksChristmasStriped
+  name: striped socks
+  description: A festive pair of striped socks.
   suffix: New Year
   components:
   - type: Sprite

@@ -2,7 +2,7 @@
   parent: ClothingUnderwearTopBase
   id: ClothingUnderwearTopBraChristmas
   name: christmas bra
-  description: A questionable christmas underwear...
+  description: A festive bra decorated for the holidays.
   suffix: New Year
   components:
   - type: Sprite
