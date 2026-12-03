@@ -1,4 +1,4 @@
-﻿- type: soundCollection
+- type: soundCollection
   id: NewYearLobbyMusic
   files:
     - /Audio/_Corvax/Lobby/NewYear/carol-of-the-bells.ogg
