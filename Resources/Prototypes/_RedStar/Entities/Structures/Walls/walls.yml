@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: [BaseWall, StructureHealthWallWeak]
   id: WallSnow
   name: snow wall

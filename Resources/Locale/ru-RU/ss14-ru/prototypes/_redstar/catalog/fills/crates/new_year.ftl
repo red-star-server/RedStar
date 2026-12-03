@@ -6,7 +6,6 @@ ent-ClothingBackpackDuffelChristmasToys = сумка с ёлочными укр�
     .suffix = Новый год
 ent-CrateSnowball = ящик со снежками
     .desc = Охлаждённый ящик с тридцатью снежками. Можно сразу начинать бой.
-    .suffix = { ent-CrateNewYear.suffix }
 ent-CrateFireworkBox = ящик с фейерверками
     .desc = Внутри пусковая установка — осталось только выбрать место для запуска.
     .suffix = { ent-CrateNewYear.suffix }

@@ -37,7 +37,7 @@
         - id: TreeRedMishura
 
 - type: entity
-  parent: CrateNewYear
+  parent: CrateFreezer
   id: CrateSnowball
   name: crate of snowballs
   description: A chilled crate packed with thirty ready-to-throw snowballs for winter fun.

@@ -7,3 +7,5 @@ materials-titanium = титан
 materials-plastitanium = пластитан
 materials-titaniumglass = титановое стекло
 materials-plastitaniumglass = пластитановое стекло
+materials-marble = мрамор
+materials-snow = снег

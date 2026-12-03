@@ -26,5 +26,5 @@ ent-FireworkEffectRandomBig = { ent-MarkerBase }
 ent-FireworkEffectRandomSmall = { ent-MarkerBase }
     .desc = { ent-MarkerBase.desc }
 ent-FireworkEffectRandom = фейерверк
-    .desc = Мгновенный запуск разноцветного фейерверка.
+    .desc = { ent-MarkerBase.desc }
     .suffix = Мгновенный эффект

@@ -2,7 +2,7 @@
   parent: CrateGenericSteel
   id: CrateMaterialMarble
   name: marble crate
-  description: Contains 90 blocks of marble.
+  description: 90 blocks of marble.
   components:
   - type: EntityTableContainerFill
     containers:
@@ -15,7 +15,7 @@
   id: CrateMaterialSnow
   parent: CrateFreezer
   name: crate of snow blocks
-  description: Contains 90 blocks of snow.
+  description: 90 blocks of snow.
   components:
   - type: EntityTableContainerFill
     containers:

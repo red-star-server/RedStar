@@ -1,4 +1,4 @@
-﻿- type: construction
+- type: construction
   parent: BaseWeapon
   id: Snowball
   graph: Snowball
