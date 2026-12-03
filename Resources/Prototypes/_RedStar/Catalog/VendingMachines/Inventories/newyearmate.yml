@@ -20,11 +20,25 @@
       ClothingUniformJumpsuitSweaterHoliday: 2
       ClothingUniformShirtSnowflake: 2
       ClothingUniformShirtSnowman: 2
+      ClothingUniformElf: 2
+      ClothingUniformJumpskirtElf: 2
   - name: vending-machine-category-headwear
     icon: { entity: ClothingHeadHatChristmas }
     startingInventory:
       ClothingHeadHatChristmas: 2
       ClothingHeadChristmasFlower: 2
+      ClothingHeadHatReindeer: 2
+      ClothingHeadHatRedRibbon: 2
+      ClothingHeadHatFestiveHatRed: 2
+      ClothingHeadHatFestiveHatGreen: 2
+      ClothingHeadHatCandyCane: 2
+      ClothingHeadHatStar: 2
+      ClothingHeadHatFestiveLights: 2
+      ClothingHeadHatElf: 2
+  - name: vending-machine-category-footwear
+    icon: { entity: ClothingShoesElf }
+    startingInventory:
+      ClothingShoesElf: 2
   - name: vending-machine-category-gloves
     icon: { entity: ClothingHandsGlovesRed }
     startingInventory:
