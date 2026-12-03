@@ -12,7 +12,7 @@
   id: MaterialSnow
   icon:
     sprite: _RedStar/Objects/Materials/snow.rsi
-    state: snow3
+    state: snow_3
   product: CrateMaterialSnow
   cost: 1000
   category: cargoproduct-category-name-materials
