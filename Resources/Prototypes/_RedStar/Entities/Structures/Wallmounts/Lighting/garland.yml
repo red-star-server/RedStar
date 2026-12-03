@@ -1,0 +1,92 @@
+﻿- type: entity
+  id: GarlandEmpty
+  name: garland
+  description: A twinkling garland glowing with a soft light. Creates a cozy and festive atmosphere.
+  parent: PoweredlightEmpty
+  suffix: Empty
+  components:
+  - type: Sprite
+    sprite: _RedStar/Structures/Wallmounts/garland.rsi
+    state: empty
+  - type: PointLight
+    enabled: false
+  - type: RgbLightController
+    layers: [1]
+    cycleRate: 0.5
+  - type: PoweredLight
+    bulb: Bulb
+  - type: Construction
+    graph: Garland
+    node: garlandLight
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.3,0.2,0.3,0.3"
+        density: 100
+        mask:
+        - None
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 40
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: GlassBreak
+
+- type: entity
+  id: Garland
+  name: garland
+  description: A twinkling garland glowing with a soft light. Creates a cozy and festive atmosphere.
+  parent: GarlandEmpty
+  suffix: ""
+  components:
+  - type: Sprite
+    state: base
+  - type: PointLight
+    enabled: true
+  - type: RgbLightController
+    layers: [1]
+    cycleRate: 0.5
+  - type: PoweredLight
+    hasLampOnSpawn: LedLightBulb
+
+- type: entity
+  id: GarlandAlwaysPowered
+  name: garland
+  description: A twinkling garland glowing with a soft light. Creates a cozy and festive atmosphere.
+  parent: AlwaysPoweredWallLight
+  suffix: Always powered
+  components:
+  - type: Sprite
+    sprite: _RedStar/Structures/Wallmounts/garland.rsi
+    state: base
+  - type: PointLight
+    energy: 1.0
+    radius: 6
+    softness: 1.1
+    enabled: true
+  - type: RgbLightController
+    layers: [1]
+    cycleRate: 0.5
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.3,0.2,0.3,0.3"
+        density: 100
+        mask:
+        - None
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 40
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: GlassBreak

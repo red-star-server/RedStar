@@ -14,7 +14,7 @@
 # Wreath
 - type: entity
   parent: NewYearDecorationBase
-  id: ADTCristmasWreath
+  id: CristmasWreath
   name: christmas wreath
   description: A typical decoration in houses on Earth in the run-up to Christmas.
   components:
@@ -23,7 +23,7 @@
 
 - type: entity
   parent: NewYearDecorationBase
-  id: ADTCristmasWreath2
+  id: CristmasWreath2
   name: christmas wreath
   description: A typical decoration in houses on Earth in the run-up to Christmas.
   components:
@@ -32,7 +32,7 @@
 
 - type: entity
   parent: NewYearDecorationBase
-  id: ADTCristmasWreath3
+  id: CristmasWreath3
   name: christmas wreath
   description: A typical decoration in houses on Earth in the run-up to Christmas.
   components:
@@ -41,7 +41,7 @@
 
 - type: entity
   parent: NewYearDecorationBase
-  id: ADTCristmasMistletoe
+  id: CristmasMistletoe
   name: christmas wmistletoe
   description: A main decoration in houses in England on Earth in the run-up to Christmas.
   components:
@@ -50,7 +50,7 @@
 
 - type: entity
   parent: NewYearDecorationBase
-  id: ADTCristmasMistletoe2
+  id: CristmasMistletoe2
   name: christmas wmistletoe
   description: A main decoration in houses in England on Earth in the run-up to Christmas.
   components:
@@ -60,7 +60,7 @@
 # Tinsel
 - type: entity
   parent: NewYearDecorationBase
-  id: ADTTinselRed
+  id: TinselRed
   name: red tinsel
   description: Simple, yet effective decoration for holidays.
   components:
@@ -71,8 +71,8 @@
     snapCardinals: true
 
 - type: entity
-  parent: ADTTinselRed
-  id: ADTTinselGold
+  parent: TinselRed
+  id: TinselGold
   name: gold tinsel
   description: Simple, yet effective decoration for holidays. Painted in gold.
   components:
@@ -81,8 +81,8 @@
     state: goldtinsel
 
 - type: entity
-  parent: ADTTinselRed
-  id: ADTTinselSilver
+  parent: TinselRed
+  id: TinselSilver
   name: silver tinsel
   description: Simple, yet effective decoration for holidays. Painted in silver.
   components:

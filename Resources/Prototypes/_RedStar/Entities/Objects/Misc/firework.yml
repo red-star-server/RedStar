@@ -52,7 +52,6 @@
       state: firework_box
     - sprite: _RedStar/Objects/Misc/firework.rsi
       state: holo
-  - type: Timer
   - type: TimedSpawner
     prototypes:
     - FireworkEffectRandom
