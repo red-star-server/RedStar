@@ -8,7 +8,7 @@
   components:
   - type: FlavorProfile
     flavors:
-      - sweet
+    - sweet
   - type: Sprite
     sprite: _RedStar/Objects/Consumable/Food/NewYear/newyearsnack.rsi
     state: atmos
@@ -263,8 +263,6 @@
         - id: FoodSnackSocksCake
           amount: 1
         - id: FoodSnackTreeCake
-          amount: 1
-        - id: FoodSnackCoinCandies
           amount: 1
 
 - type: entity

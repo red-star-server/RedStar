@@ -46,7 +46,7 @@
   - type: VendingMachine
     pack: NewYearMateInventory
   - type: DatasetVocalizer
-    pack: NewYearMateAds
+    dataset: NewYearMateAds
   - type: SpeakOnUIClosed
     pack: NewYearMateGoodbyes
   - type: Speech

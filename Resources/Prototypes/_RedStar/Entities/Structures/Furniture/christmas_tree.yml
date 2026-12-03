@@ -16,7 +16,7 @@
         - Impassable
   - type: Sprite
     drawdepth: Overdoors
-    sprite: _RedStar/Structures/Furniture/Tree/christmas_tree.rsi
+    sprite: _RedStar/Structures/Furniture/christmas_tree.rsi
     state: christmas_tree
     noRot: true
     offset: "0.0,0.3"
@@ -138,7 +138,7 @@
         whitelist:
           tags:
           - TreeGoldenMishura
-    sprite: _RedStar/Structures/Furniture/Tree/christmas_tree.rsi
+    sprite: _RedStar/Structures/Furniture/christmas_tree.rsi
   - type: ContainerContainer
     containers:
       garland: !type:ContainerSlot

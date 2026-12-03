@@ -1,7 +1,7 @@
 - type: cargoProduct
   id: FunChristmasTree
   icon:
-    sprite: _RedStar/Structures/Furniture/Tree/christmas_tree.rsi
+    sprite: _RedStar/Structures/Furniture/christmas_tree.rsi
     state: christmas_tree
   product: CrateChristmasTree
   cost: 250
