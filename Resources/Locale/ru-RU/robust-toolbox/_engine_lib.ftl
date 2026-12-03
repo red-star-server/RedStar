@@ -84,6 +84,6 @@ zzzz-conjugate-basic = { GENDER($ent) ->
 
 # Used internally by the A() function.
 zzzz-a = { PROPER($ent) ->
-   *[false] { INDEFINITE($ent) } { $ent }
+    *[false] { INDEFINITE($ent) } { $ent }
     [true] { $ent }
-   }
+}
