@@ -1,6 +1,7 @@
 using Content.Shared.Body;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
+using Robust.Shared.Map;
 
 namespace Content.Shared._Trauma.Damage;
 
@@ -12,6 +13,9 @@ public sealed partial class PartDamageSystem : EntitySystem
     [SubscribeLocalEvent(after: new[] { typeof(InitialBodySystem) })]
     private void OnMapInit(Entity<DamageableComponent> ent, ref MapInitEvent args)
     {
+        if (Transform(ent).MapID == MapId.Nullspace)
+            return;
+
         // update e.g. unidentified corpse part damage when they spawn
         _damage.ApplyInitialBodyDamage(ent);
     }

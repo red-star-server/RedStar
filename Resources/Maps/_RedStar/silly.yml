@@ -37698,10 +37698,6 @@ entities:
       pos: 29.5,-9.5
     - type: AtmosPipeColor
       color: '#0000FFFF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVentScrubber
   entities:
   - uid: 114
@@ -38032,10 +38028,6 @@ entities:
       pos: 30.5,-9.5
     - type: AtmosPipeColor
       color: '#FF0000FF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVolumePump
   entities:
   - uid: 3608
