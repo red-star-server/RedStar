@@ -1,0 +1,9 @@
+- type: !PartialOnly latheRecipe
+  id: TeleporterChipBlank
+  materials:
+    BlueSpaceCrystal: 100
+
+- type: !PartialOnly latheRecipe
+  id: DeviceDesynchronizer
+  materials:
+    RedSpaceCrystal: 200

@@ -11,7 +11,7 @@
     <GuideEntityEmbed Entity="ToyFigurineChemist" Caption="Химик"/>
     <GuideEntityEmbed Entity="ToyFigurineChiefMedicalOfficer" Caption="Главный врач"/>
   </Box>
-  
+
 Работа медотдела делится на два основных направления:
 
 ## Лечение

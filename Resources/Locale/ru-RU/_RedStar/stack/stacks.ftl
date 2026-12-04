@@ -58,3 +58,13 @@ stack-screw = { $amount ->
     [few] винта
     *[other] винтов
 }
+stack-snow = { $amount ->
+    [1] снег
+    [few] снега
+    *[other] снега
+}
+stack-marble = { $amount ->
+    [1] мрамор
+    [few] мрамора
+    *[other] мрамора
+}

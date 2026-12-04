@@ -1,0 +1,234 @@
+- type: entity
+  parent: BaseStructureDynamic
+  id: FireworkBox
+  name: firework launcher
+  description: A firework launcher that can be activated to launch colorful fireworks into the sky. Ideal for holidays and special events.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Misc/firework.rsi
+    layers:
+    - state: firework_box
+    - state: holo
+      shader: unshaded
+  - type: TriggerOnActivate
+  - type: SpawnOnTrigger
+    proto: FireworkSpawner
+  - type: InteractionOutline
+  - type: Anchorable
+    delay: 5
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.3,-0.3,0.3,0.3"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+  - type: UseDelay
+    delay: 90
+
+- type: entity
+  parent: MarkerBase
+  id: FireworkSpawner
+  name: firework spawner
+  categories: [HideSpawnMenu]
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _RedStar/Objects/Misc/firework.rsi
+      state: firework_box
+    - sprite: _RedStar/Objects/Misc/firework.rsi
+      state: holo
+  - type: TimedSpawner
+    prototypes:
+    - FireworkEffectRandom
+    intervalSeconds: 1
+    minimumEntitiesSpawned: 3
+    maximumEntitiesSpawned: 5
+  - type: TimedDespawn
+    lifetime: 90
+
+- type: entity
+  abstract: true
+  id: BaseFireworkEffect
+  components:
+  - type: Tag
+    tags:
+    - HideContextMenu
+  - type: PointLight
+    enabled: true
+    radius: 5
+    energy: 14
+    netsync: false
+  - type: LightFade
+    duration: 2
+  - type: TimedDespawn
+    lifetime: 2
+  - type: EmitSoundOnSpawn
+    sound:
+      path: /Audio/Effects/explosionsmallfar.ogg
+
+- type: entity
+  parent: BaseFireworkEffect
+  id: FireworkEffectRed
+  categories: [HideSpawnMenu]
+  components:
+  - type: Sprite
+    sprite: _RedStar/Effects/sparks.rsi
+    drawdepth: Effects
+    noRot: false
+    layers:
+    - state: sparks
+      color: "#FF4040"
+  - type: PointLight
+    color: "#FF4040"
+
+- type: entity
+  parent: BaseFireworkEffect
+  id: FireworkEffectOrange
+  categories: [HideSpawnMenu]
+  components:
+  - type: Sprite
+    sprite: _RedStar/Effects/sparks.rsi
+    drawdepth: Effects
+    noRot: false
+    layers:
+    - state: sparks
+      color: "#FF8C00"
+  - type: PointLight
+    color: "#FF8C00"
+
+- type: entity
+  parent: BaseFireworkEffect
+  id: FireworkEffectPink
+  categories: [HideSpawnMenu]
+  components:
+  - type: Sprite
+    sprite: _RedStar/Effects/sparks.rsi
+    drawdepth: Effects
+    noRot: false
+    layers:
+    - state: sparks
+      color: "#FF69B4"
+  - type: PointLight
+    color: "#FF69B4"
+
+- type: entity
+  parent: BaseFireworkEffect
+  id: FireworkEffectGreen
+  categories: [HideSpawnMenu]
+  components:
+  - type: Sprite
+    sprite: _RedStar/Effects/sparks.rsi
+    drawdepth: Effects
+    noRot: false
+    layers:
+    - state: sparks
+      color: "#32CD32"
+  - type: PointLight
+    color: "#32CD32"
+    energy: 17
+
+- type: entity
+  parent: BaseFireworkEffect
+  id: FireworkEffectLightBlue
+  categories: [HideSpawnMenu]
+  components:
+  - type: Sprite
+    sprite: _RedStar/Effects/sparks.rsi
+    drawdepth: Effects
+    noRot: false
+    layers:
+    - state: sparks
+      color: "#00CED1"
+  - type: PointLight
+    color: "#00CED1"
+    energy: 16
+
+- type: entity
+  parent: BaseFireworkEffect
+  id: FireworkEffectBlue
+  categories: [HideSpawnMenu]
+  components:
+  - type: Sprite
+    sprite: _RedStar/Effects/sparks.rsi
+    drawdepth: Effects
+    noRot: false
+    layers:
+    - state: sparks
+      color: "#4682B4"
+  - type: PointLight
+    color: "#4682B4"
+
+- type: entity
+  parent: BaseFireworkEffect
+  id: FireworkEffectPurple
+  categories: [HideSpawnMenu]
+  components:
+  - type: Sprite
+    sprite: _RedStar/Effects/sparks.rsi
+    drawdepth: Effects
+    noRot: false
+    layers:
+    - state: sparks
+      color: "#9370DB"
+  - type: PointLight
+    color: "#9370DB"
+
+- type: entity
+  abstract: true
+  id: BaseFireworkEffectRandom
+  components:
+  - type: RandomSpawner
+    deleteSpawnerAfterSpawn: true
+    prototypes:
+    - FireworkEffectRed
+    - FireworkEffectOrange
+    - FireworkEffectGreen
+    - FireworkEffectBlue
+    - FireworkEffectPink
+    - FireworkEffectLightBlue
+    - FireworkEffectPurple
+
+- type: entity
+  parent: [MarkerBase, BaseFireworkEffectRandom]
+  id: FireworkEffectRandomBig
+  categories: [HideSpawnMenu]
+  components:
+  - type: RandomSpawner
+    offset: 7
+
+- type: entity
+  parent: [MarkerBase, BaseFireworkEffectRandom]
+  id: FireworkEffectRandomSmall
+  categories: [HideSpawnMenu]
+  components:
+  - type: RandomSpawner
+    offset: 3
+
+- type: entity
+  parent: MarkerBase
+  id: FireworkEffectRandom
+  name: firework
+  suffix: Instant effect
+  components:
+  - type: RandomSpawner
+    deleteSpawnerAfterSpawn: true
+    offset: 0
+    prototypes:
+    - FireworkEffectRandomBig
+    - FireworkEffectRandomSmall

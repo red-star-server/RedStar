@@ -1,4 +1,4 @@
-﻿paired-emote-category-gestures = Жесты
+paired-emote-category-gestures = Жесты
 
 paired-emote-high-five-name = Дать пять
 paired-emote-high-five-attempt-self = Вы предлагаете {$target} дать пять.

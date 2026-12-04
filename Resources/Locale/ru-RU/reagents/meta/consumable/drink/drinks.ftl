@@ -99,3 +99,15 @@ reagent-desc-mopwata = Грязная, застоявшаяся вода из-п
 
 reagent-name-orange-lime-soda = цитрусовый трёп
 reagent-desc-orange-lime-soda = Газировка должна быть апельсиновая! Нет, она должна быть лимон-лайм!
+
+reagent-name-shake-blue = голубой молочный коктейль
+reagent-desc-shakeblue = Молочный коктейль, только голубой.
+
+reagent-name-shake-meat = мясной коктейль
+reagent-desc-shakemeat = Молочный коктейль из перемолотых останков некогда живого существа.
+
+reagent-name-shake-robo = робококтейль
+reagent-desc-shakerobo = Робота перемололи в мелкий порошок и утопили в молоке, сахаре и сливках.
+
+reagent-name-shake-white = белый коктейль
+reagent-desc-shakewhite = Этот коктейль белый, а не ванильный.

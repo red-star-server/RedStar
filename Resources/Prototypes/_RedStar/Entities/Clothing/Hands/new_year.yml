@@ -1,0 +1,11 @@
+- type: entity
+  parent: ClothingHandsBase
+  id: ClothingHandsGlovesRed
+  name: red gloves
+  description: A pair of warm red gloves for the holidays.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Hands/Gloves/NewYear/gloves_red.rsi
+  - type: Clothing
+    sprite: _RedStar/Clothing/Hands/Gloves/NewYear/gloves_red.rsi

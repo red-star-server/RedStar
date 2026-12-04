@@ -370,8 +370,13 @@ public sealed partial class StationSpawningSystem : EntitySystem
             {
                 var detail = EnsureComp<DetailExaminableComponent>(entity.Value);
                 detail.Content = profile.FlavorText;
-                detail.ErpStatus = profile.ErpStatus;
                 Dirty(entity.Value, detail);
+            }
+            if (_configurationManager.GetCVar(CCVars.ErpStatus))
+            {
+                var erpStatus = EnsureComp<Content.Shared._Sirena.Humanoid.ErpStatusComponent>(entity.Value);
+                erpStatus.Status = profile.ErpStatus;
+                Dirty(entity.Value, erpStatus);
             }
             // RS14-end
         }

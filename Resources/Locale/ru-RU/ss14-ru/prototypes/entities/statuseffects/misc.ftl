@@ -42,3 +42,5 @@ ent-StatusEffectForcedItemArmblade = принудительная рука-кл�
     .desc = { ent-MobStatusEffectDebuff.desc }
 ent-StatusEffectHorrorFormArmblades = принудительные руки-клинки
     .desc = { ent-MobStatusEffectDebuff.desc }
+ent-StatusEffectGlowing = свечение
+    .desc = { ent-StatusEffectBase.desc }

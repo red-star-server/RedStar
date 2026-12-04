@@ -18,3 +18,5 @@ ent-ChangelingNightVisionDummy = { "" }
     .desc = { "" }
 ent-ChangelingFakeMindshieldDummy = { "" }
     .desc = { "" }
+ent-ChangelingHealthSenseDummy = { ent-ShowMedicalIcons }
+    .desc = { ent-ShowMedicalIcons.desc }

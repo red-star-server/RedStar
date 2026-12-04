@@ -1,4 +1,7 @@
+using System.Linq;
+using System.Text;
 using Content.Server._RedStar.Paperwork;
+using Content.Server._RedStar.StationGoal;
 using Content.Server.Cargo.Components;
 using Content.Server.Cargo.Systems;
 using Content.Server.Fax;
@@ -7,6 +10,7 @@ using Content.Shared._Corvax.CCCVars;
 using Content.Shared.Cargo.Components;
 using Content.Shared.Fax.Components;
 using Content.Shared.GameTicking;
+using Content.Shared.Roles;
 using Content.Shared.Station.Components;
 using Content.Shared.Station.Systems;
 using Robust.Server.Player;
@@ -17,7 +21,7 @@ using Robust.Shared.Random;
 namespace Content.Server._Corvax.StationGoal;
 
 /// <summary>
-/// Handles station goals and their associated paperwork and supplies.
+/// Handles department goals and their associated paperwork and supplies.
 /// </summary>
 public sealed partial class StationGoalSystem : EntitySystem
 {
@@ -37,54 +41,66 @@ public sealed partial class StationGoalSystem : EntitySystem
         if (!_cfg.GetCVar(CCCVars.StationGoal))
             return;
 
-        var playerCount = _playerManager.PlayerCount;
-
         var query = EntityQueryEnumerator<StationGoalComponent>();
         while (query.MoveNext(out var uid, out var station))
         {
-            var tempGoals = new List<ProtoId<StationGoalPrototype>>(station.Goals);
-            StationGoalPrototype? selectedGoal = null;
+            var issued = new List<StationGoalPrototype>();
 
-            while (tempGoals.Count > 0)
+            foreach (var department in station.Goals.Select(g => _proto.Index(g).Department).Distinct())
             {
-                var goalId = _random.Pick(tempGoals);
-                var goal = _proto.Index(goalId);
-
-                if (playerCount > goal.MaxPlayers ||
-                    playerCount < goal.MinPlayers)
-                {
-                    tempGoals.Remove(goalId);
+                if (!TryPickGoal((uid, station), department, out var goal))
                     continue;
-                }
 
-                selectedGoal = goal;
-                break;
+                if (!SendDepartmentGoal(uid, goal, replace: true, announce: false))
+                    continue;
+
+                issued.Add(goal);
+                Log.Info($"Goal {goal.ID} has been sent to department {department} of station {MetaData(uid).EntityName}");
             }
 
-            if (selectedGoal is null)
-                return;
-
-            if (SendStationGoal(uid, selectedGoal))
-                Log.Info($"Goal {selectedGoal.ID} has been sent to station {MetaData(uid).EntityName}");
+            if (issued.Count > 0)
+                PublishSummaryNews(uid, issued);
         }
     }
 
-    public bool SendStationGoal(EntityUid station, ProtoId<StationGoalPrototype> goal)
+    /// <summary>
+    /// Picks a random goal of the department from the station pool that fits the current player count.
+    /// </summary>
+    public bool TryPickGoal(Entity<StationGoalComponent> station,
+        ProtoId<DepartmentPrototype> department,
+        [System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
+        out StationGoalPrototype? goal)
     {
-        return SendStationGoal(station, _proto.Index(goal));
+        var playerCount = _playerManager.PlayerCount;
+
+        var candidates = station.Comp.Goals
+            .Select(g => _proto.Index(g))
+            .Where(g => g.Department == department &&
+                        playerCount <= (g.MaxPlayers ?? int.MaxValue) &&
+                        playerCount >= (g.MinPlayers ?? 0))
+            .ToList();
+
+        goal = candidates.Count > 0 ? _random.Pick(candidates) : null;
+        return goal != null;
     }
 
     /// <summary>
-    /// Sends a station goal to all faxes authorized to receive it.
+    /// Sends a department goal to the department faxes, the captain's fax, and Central Command.
     /// </summary>
+    /// <param name="goal"></param>
+    /// <param name="replace">Whether the goal replaces current goals of the department or is added to them.</param>
+    /// <param name="announce">Whether to publish a news article about the goal.</param>
+    /// <param name="station"></param>
     /// <returns>True if at least one station fax received the goal.</returns>
-    private bool SendStationGoal(EntityUid station, StationGoalPrototype goal)
+    public bool SendDepartmentGoal(EntityUid station, StationGoalPrototype goal, bool replace, bool announce)
     {
         var stationName = MetaData(station).EntityName;
+        var departmentName = GetDepartmentName(goal.Department);
 
         var goalText = Loc.GetString(
             goal.Text,
-            ("station", stationName));
+            ("station", stationName),
+            ("department", departmentName));
 
         var paperwork = _proto.Index(goal.Paperwork);
         var paperPrototype = _proto.Index(paperwork.PaperPrototype);
@@ -103,28 +119,56 @@ public sealed partial class StationGoalSystem : EntitySystem
         var query = EntityQueryEnumerator<FaxMachineComponent>();
         while (query.MoveNext(out var faxUid, out var fax))
         {
-            if (!fax.ReceiveAllStationGoals &&
-                !(fax.ReceiveStationGoal && _station.GetOwningStation(faxUid) == station))
+            var ownStation = _station.GetOwningStation(faxUid) == station;
+            var receivesAll = false;
+            var receivesDepartment = false;
+            var receivesAllStations = false;
+
+            if (TryComp<DepartmentGoalReceiverComponent>(faxUid, out var receiver))
+            {
+                receivesAll |= receiver.ReceiveAll;
+                receivesDepartment = receiver.Departments.Contains(goal.Department);
+                receivesAllStations = receiver.ReceiveAllStations;
+            }
+
+            if (!receivesAllStations && (!ownStation || !(receivesAll || receivesDepartment)))
                 continue;
 
             _fax.Receive(faxUid, printout, null, fax);
 
-            wasSent |= fax.ReceiveStationGoal;
+            wasSent = true;
         }
 
         if (!wasSent)
             return false;
 
-        PublishStationGoalNews(station, goalText);
-        TryDeliverStartingEquipment(station, goal);
+        if (TryComp<StationGoalComponent>(station, out var stationGoal))
+        {
+            if (replace || !stationGoal.ActiveGoals.TryGetValue(goal.Department, out var goals))
+                stationGoal.ActiveGoals[goal.Department] = goals = new List<ProtoId<StationGoalPrototype>>();
+
+            goals.Add(goal.ID);
+        }
+
+        if (announce)
+            PublishGoalNews(station, goal, replace);
+
+        TryDeliverStartingEquipment(station, goal, departmentName);
 
         return true;
     }
 
+    private string GetDepartmentName(ProtoId<DepartmentPrototype> department)
+    {
+        return _proto.TryIndex(department, out var proto)
+            ? Loc.GetString(proto.Name)
+            : department.Id;
+    }
+
     /// <summary>
-    /// Delivers equipment associated with the station goal through the cargo system.
+    /// Delivers equipment associated with the goal through the cargo system.
     /// </summary>
-    private void TryDeliverStartingEquipment(EntityUid station, StationGoalPrototype goal)
+    private void TryDeliverStartingEquipment(EntityUid station, StationGoalPrototype goal, string departmentName)
     {
         if (goal.StartingEquipment.Count == 0 ||
             !TryComp<StationCargoOrderDatabaseComponent>(station, out var cargoDb) ||
@@ -145,7 +189,7 @@ public sealed partial class StationGoalSystem : EntitySystem
                 amount,
                 Loc.GetString("station-goal-cargo-sender"),
                 Loc.GetString("station-goal-cargo-description"),
-                Loc.GetString("station-goal-cargo-destination"),
+                Loc.GetString("station-goal-cargo-destination", ("department", departmentName)),
                 cargoDb,
                 bank.PrimaryAccount,
                 (station, stationData));
@@ -153,19 +197,47 @@ public sealed partial class StationGoalSystem : EntitySystem
     }
 
     /// <summary>
-    /// Publishes a news article about the station goal.
+    /// Publishes a single news article listing the goals issued at round start.
     /// </summary>
-    private void PublishStationGoalNews(EntityUid station, string content)
+    private void PublishSummaryNews(EntityUid station, List<StationGoalPrototype> goals)
     {
         var stationName = MetaData(station).EntityName;
 
-        var title = Loc.GetString(
-            "station-goal-news-title",
-            ("station", stationName));
+        var content = new StringBuilder();
+        content.AppendLine(Loc.GetString("station-goal-news-summary-header", ("station", stationName)));
+        content.AppendLine();
+
+        foreach (var goal in goals)
+        {
+            content.AppendLine(Loc.GetString(
+                "station-goal-news-summary-entry",
+                ("department", GetDepartmentName(goal.Department)),
+                ("goal", Loc.GetString(goal.Name))));
+        }
 
         _news.TryAddNews(
             station,
-            title,
+            Loc.GetString("station-goal-news-title", ("station", stationName)),
+            content.ToString().TrimEnd(),
+            out _,
+            Loc.GetString("station-goal-news-author"));
+    }
+
+    /// <summary>
+    /// Publishes a short news article about a goal issued mid-round.
+    /// </summary>
+    private void PublishGoalNews(EntityUid station, StationGoalPrototype goal, bool replace)
+    {
+        var stationName = MetaData(station).EntityName;
+
+        var content = Loc.GetString(
+            replace ? "station-goal-news-replaced" : "station-goal-news-added",
+            ("department", GetDepartmentName(goal.Department)),
+            ("goal", Loc.GetString(goal.Name)));
+
+        _news.TryAddNews(
+            station,
+            Loc.GetString("station-goal-news-update-title", ("station", stationName)),
             content,
             out _,
             Loc.GetString("station-goal-news-author"));

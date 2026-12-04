@@ -1,0 +1,7 @@
+- type: !PartialOnly latheRecipe
+  id: StationTeleportersControlCircuitboard
+  materials:
+    Steel: 100
+    Glass: 500
+    Gold: 100
+    BlueSpaceCrystal: 200

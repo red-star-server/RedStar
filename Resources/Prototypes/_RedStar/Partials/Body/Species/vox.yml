@@ -1,0 +1,6 @@
+- type: entity
+  id: MobVox
+  components:
+  - type: Damageable
+    damageModifierSet: Vox
+  - !Remove type: DamageVisuals

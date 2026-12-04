@@ -1,0 +1,5 @@
+- type: !PartialOnly latheRecipe
+  id: PowerCellMicroreactor
+  materials:
+    Steel: !Remove
+    Titanium: 500

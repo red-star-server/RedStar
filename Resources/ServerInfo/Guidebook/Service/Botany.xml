@@ -5,6 +5,17 @@
 ## Начало смены
 Осмотритесь и найдите оборудование, с которым будете работать. Узнайте у повара, нужны ли ему определённые растения. Если особых заказов нет, выращивайте пшеницу, бананы и другие культуры на ваш выбор. Растения также могут понадобиться химикам медотдела и бармену; излишки можно продать через снабжение.
 
+# Plants
+<Box>
+<GuideEntityEmbed Entity="WheatSeeds"/>
+<GuideEntityEmbed Entity="VendingMachineSeeds"/>
+<GuideEntityEmbed Entity="CrateHydroponicsSeedsExotic"/>
+</Box>
+Basic plant seeds can be acquired from the department's vending machine, but if you want to grow more exotic seeds you may have to ask for help from the Cargo department.
+Some plants can only be acquired through mutating existing plants!
+
+See [textlink="the list of plants" link="Plants"].
+
 
 # Инструменты
 Различные инструменты помогают поддерживать здоровье растений. Большую часть времени ботаник проводит у гидропонных лотков.

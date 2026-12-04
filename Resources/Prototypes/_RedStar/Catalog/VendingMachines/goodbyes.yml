@@ -3,3 +3,9 @@
   values:
     prefix: thankyou-undies-
     count: 7
+
+- type: localizedDataset
+  id: NewYearMateGoodbyes
+  values:
+    prefix: thankyou-newyear-
+    count: 7

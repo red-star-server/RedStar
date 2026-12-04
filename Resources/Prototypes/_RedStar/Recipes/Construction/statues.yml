@@ -143,3 +143,10 @@
   id: StatueHadii
   graph: DecorativeStatueGraph
   targetNode: statueHadii
+
+- type: construction
+  parent: BaseStructureFullTile
+  id: Snowman
+  graph: Snowman
+  targetNode: snowman
+  canRotate: true

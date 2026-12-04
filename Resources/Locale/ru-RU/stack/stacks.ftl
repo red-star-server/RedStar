@@ -82,17 +82,31 @@ stack-cardboard = { $amount ->
     [few] листа
     *[other] листов
 } картона
+stack-cloth = { $amount ->
+    [1] рулон
+    [few] рулона
+    *[other] рулонов
+} ткани
+stack-silk = { $amount ->
+    [1] шёлк
+    *[other] шёлка
+}
+stack-cotton = { $amount ->
+    [1] шарик
+    [few] шарика
+    *[other] шариков
+} хлопка
+stack-durathread = { $amount ->
+    [1] рулон
+    [few] рулона
+    *[other] рулонов
+}  дюраткани
 
 stack-bones = { $amount ->
     [1] кость
     [few] кости
     *[other] костей
 }
-stack-cloth = { $amount ->
-    [1] рулон
-    [few] рулона
-    *[other] рулонов
-} ткани
 stack-lv-cable = НВ { $amount ->
     [1] кабель
     [few] кабеля
@@ -118,11 +132,6 @@ stack-wood-plank = { $amount ->
     [few] доски
     *[other] досок
 }
-stack-durathread = { $amount ->
-    [1] рулон
-    [few] рулона
-    *[other] рулонов
-}  дюраткани
 stack-rods = { $amount ->
     [1] стержень
     [few] стержня
@@ -148,15 +157,6 @@ stack-diamond = { $amount ->
     [few] алмаза
     *[other] алмазов
 }
-stack-silk = { $amount ->
-    [1] шёлк
-    *[other] шёлка
-}
-stack-cotton = { $amount ->
-    [1] шарик
-    [few] шарика
-    *[other] шариков
-} хлопка
 stack-artifact-fragment = { $amount ->
     [1] фрагмент
     [few] фрагмента

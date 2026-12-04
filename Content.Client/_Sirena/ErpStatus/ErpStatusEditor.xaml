@@ -1,0 +1,8 @@
+<Control Name="CErpStatusEditor" xmlns="https://spacestation14.io">
+    <BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="10">
+        <BoxContainer Orientation="Horizontal" Margin="0 0 0 10">
+            <Label Text="{Loc 'humanoid-profile-editor-erp-status-label'}" VerticalAlignment="Center" Margin="0 0 8 0" />
+            <OptionButton Name="CErpStatusOption" Access="Public" HorizontalExpand="True" />
+        </BoxContainer>
+    </BoxContainer>
+</Control>

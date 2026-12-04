@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: MobBaseAncestor
   id: MobStokkey
   name: stok
@@ -53,8 +53,8 @@
         spawnInContainer: true
         spawn:
           FoodMeatChickenFriedVox:
-            min: 3
-            max: 5
+            min: 1
+            max: 2
   - type: GhostTakeoverAvailable
   - type: SentienceTarget
     flavorKind: station-event-random-sentience-flavor-stokkey

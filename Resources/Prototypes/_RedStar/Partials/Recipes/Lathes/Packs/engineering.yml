@@ -1,0 +1,5 @@
+- type: !PartialOnly latheRecipePack
+  id: AdvancedTools
+  recipes:
+  - !Remove Fulton
+  - !Remove FultonBeacon

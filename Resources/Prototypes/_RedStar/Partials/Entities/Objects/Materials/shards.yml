@@ -1,0 +1,7 @@
+- type: entity
+  id: ShardBase
+  components:
+  - type: Tool
+    qualities:
+    - Slicing
+    speedModifier: 0.45

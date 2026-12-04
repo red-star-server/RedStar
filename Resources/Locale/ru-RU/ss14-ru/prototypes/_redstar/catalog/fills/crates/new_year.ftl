@@ -1,0 +1,14 @@
+ent-CrateChristmasTree = ящик с новогодней ёлкой
+    .desc = Внутри искусственная ёлка и сумка с праздничными украшениями.
+    .suffix = { ent-CrateNewYear.suffix }
+ent-ClothingBackpackDuffelChristmasToys = сумка с ёлочными украшениями
+    .desc = Внутри гирлянды, блестящие шары, мишура и звёзды для верхушки.
+    .suffix = Новый год
+ent-CrateSnowball = ящик со снежками
+    .desc = Охлаждённый ящик с тридцатью снежками. Можно сразу начинать бой.
+ent-CrateFireworkBox = ящик с фейерверками
+    .desc = Внутри пусковая установка — осталось только выбрать место для запуска.
+    .suffix = { ent-CrateNewYear.suffix }
+ent-CrateNewYearSnackBoxes = ящик с новогодними угощениями
+    .desc = Три коробки сладостей — хватит поделиться со всей сменой.
+    .suffix = { ent-CrateNewYear.suffix }

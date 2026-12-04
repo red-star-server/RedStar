@@ -1,0 +1,6 @@
+- type: !PartialOnly latheRecipe
+  id: BaseMarbleTileRecipe
+  materials:
+    Steel: !Remove
+    Glass: !Remove
+    Marble: 50

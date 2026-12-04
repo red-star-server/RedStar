@@ -1,0 +1,9 @@
+- type: entity
+  id: BaseLighter
+  components:
+  - type: Tool
+    qualities:
+    - Cauterizing
+    speedModifier: 0.45
+    useSound:
+      collection: lighterOnSounds

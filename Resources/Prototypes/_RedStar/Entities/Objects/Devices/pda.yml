@@ -19,7 +19,7 @@
   - type: Icon
     state: pda-internmed
   - type: GuideHelp
-    guides:  
+    guides:
     - MedicalDoctor #TODO make a guide for geneticist
 
 - type: entity

@@ -14,6 +14,7 @@
     - id: GiftsSecurityRiot
     - id: GiftsSpacingSupplies
     - id: GiftsVendingRestock
+    - id: GiftsNewYear # RS14: NewYear
 
 # Game Rules
 

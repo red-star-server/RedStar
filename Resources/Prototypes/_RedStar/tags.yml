@@ -1,8 +1,54 @@
-﻿- type: Tag
+- type: Tag
   id: Beeswax
 
 - type: Tag
-  id: Dish
+  id: PetriDish
+
+- type: Tag
+  id: GeneticVial
 
 - type: Tag
   id: Honeycomb
+
+- type: Tag
+  id: Sparkler
+
+# NewYear
+- type: Tag
+  id: GoldenStarGarland
+
+- type: Tag
+  id: SilverStarGarland
+
+- type: Tag
+  id: BaseStarGarland
+
+- type: Tag
+  id: ShinyGarland
+
+- type: Tag
+  id: TreeGoldenStar
+
+- type: Tag
+  id: TreeRedStar
+
+- type: Tag
+  id: TreeSilverStar
+
+- type: Tag
+  id: TreeRedBalls
+
+- type: Tag
+  id: TreeGoldenBalls
+
+- type: Tag
+  id: TreeSilverBalls
+
+- type: Tag
+  id: TreeRedMishura
+
+- type: Tag
+  id: TreeGoldenMishura
+
+- type: Tag
+  id: TreeSilverMishura

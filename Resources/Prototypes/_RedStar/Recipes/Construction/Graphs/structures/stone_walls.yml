@@ -12,6 +12,15 @@
       - material: Marble
         amount: 4
         doAfter: 2
+    - to: snowWall
+      completed:
+      - !type:SnapToGrid
+        southRotation: true
+      steps:
+      - material: Snow
+        amount: 4
+        doAfter: 2
+
   - node: marbleWall
     entity: WallMarble
     edges:
@@ -19,6 +28,18 @@
       completed:
       - !type:SpawnPrototype
         prototype: MaterialMarble1
+        amount: 4
+      - !type:DeleteEntity {}
+      steps:
+      - tool: Prying
+        doAfter: 10
+  - node: snowWall
+    entity: WallSnow
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: MaterialSnow1
         amount: 4
       - !type:DeleteEntity {}
       steps:

@@ -1,0 +1,9 @@
+- type: entity
+  parent: ClothingUnderwearTopBase
+  id: ClothingUnderwearTopBraChristmas
+  name: christmas bra
+  description: A festive bra decorated for the holidays.
+  suffix: New Year
+  components:
+  - type: Sprite
+    sprite: _RedStar/Clothing/Underwear/NewYear/women/bra.rsi

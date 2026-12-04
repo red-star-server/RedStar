@@ -1,0 +1,9 @@
+- type: !PartialOnly latheRecipePack
+  id: ClothingCommand
+  recipes:
+  - ClothingHeadCaptainHat
+
+- type: !PartialOnly latheRecipePack
+  id: ClothingSecurity
+  recipes:
+  - ClothingHeadHatCapHoS

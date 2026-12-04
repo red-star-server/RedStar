@@ -1,4 +1,4 @@
-﻿ghost-role-information-skrellkey-name = Нэара
+ghost-role-information-skrellkey-name = Нэара
 ghost-role-information-skrellkey-description = Будьте древним предком скреллов: обожайте воду, плещитесь в лужах и выпрашивайте вкусняшки!
 
 ghost-role-information-stokkey-name = Сток

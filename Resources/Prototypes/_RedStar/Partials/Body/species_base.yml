@@ -1,0 +1,47 @@
+- type: entity
+  id: BaseSpeciesAppearanceOrganless
+  components:
+  - type: Legs
+  - type: BodyEquipment
+  - type: InitialBody
+    relationships: !Remove
+
+- type: entity
+  id: BaseSpeciesMobNoCrawl
+  components:
+  - type: CPRTraining
+  - type: MobState
+    allowedStates: !Clear
+    - Alive
+    - SoftCrit
+    - Critical
+    - Dead
+  - type: MobThresholds
+    thresholds: !Clear
+      0: Alive
+      100: SoftCrit
+      150: Critical
+      200: Dead
+  - type: BodyStatus
+  - type: Targeting
+  - !Remove type: DamageVisuals
+
+- type: entity
+  id: BaseSpeciesMobOrganicNoCrawl
+  components:
+  - type: Destructible
+    thresholds: !Clear
+    - trigger: !type:DamageTypeTrigger
+        damageType: Heat
+        damage: 1500
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawnInContainer: true
+        spawn:
+          Ash:
+            min: 1
+            max: 1
+      - !type:BurnBodyBehavior ''
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MeatLaserImpact

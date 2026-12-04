@@ -1,4 +1,4 @@
-﻿# Concrete
+# Concrete
 - type: entity
   parent: FloorTileItemBase
   id: FloorTileItemIronsandConcrete

@@ -1,0 +1,35 @@
+- type: entity
+  parent: !Clear [ BaseSpeciesAppearanceOrganless ]
+  id: AppearanceSkeletonPerson
+
+- type: entity
+  id: MobSkeletonPerson
+  components:
+  - type: Damageable
+    damageModifierSet: Skeleton
+  - type: Injurable
+    damageContainer: BiologicalMetaphysical
+  - type: SurgeryTarget
+    sepsisImmune: true
+  - !Remove type: DamageVisuals
+  - type: MobThresholds
+    thresholds: !Clear
+      0: Alive
+      100: Dead
+  - !Remove type: Destructible
+
+- type: entity
+  id: OrganSkeletonPerson
+  components:
+  - type: Inorganic
+
+- type: entity
+  id: OrganSkeletonPersonExternal
+  components:
+  - type: Destructible
+    thresholds: !Clear
+    - trigger: !type:DamageTypeTrigger
+        damageType: Blunt
+        damage: 150
+      behaviors:
+      - !type:GibBehavior ''

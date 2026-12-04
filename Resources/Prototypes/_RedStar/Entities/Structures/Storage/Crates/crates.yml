@@ -1,0 +1,11 @@
+- type: entity
+  parent: CrateGenericSteel
+  id: CrateNewYear
+  name: New Year crate
+  description: A steel crate decorated with festive ribbons and bows.
+  suffix: New Year
+  components:
+  - type: Icon
+    sprite: _RedStar/Structures/Storage/Crates/newyear.rsi
+  - type: Sprite
+    sprite: _RedStar/Structures/Storage/Crates/newyear.rsi

@@ -1,0 +1,10 @@
+ent-BaseNewYearGarland = { "" }
+    .desc = { "" }
+ent-GarlandEmpty = гирлянда
+    .desc = Пока без лампы — добавьте её, и гирлянда засияет.
+    .suffix = Пустая
+ent-Garland = { ent-GarlandEmpty }
+    .desc = { ent-GarlandEmpty.desc }
+ent-GarlandAlwaysPowered = гирлянда
+    .desc = Для тех случаев, когда праздничным огням нельзя гаснуть.
+    .suffix = Всегда запитана
