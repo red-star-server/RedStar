@@ -1,5 +1,6 @@
 - type: !PartialOnly latheRecipe
   id: BaseMarbleTileRecipe
+  abstract: true
   materials:
     Steel: !Remove
     Glass: !Remove

@@ -45521,19 +45521,11 @@ entities:
       parent: 31
       rot: 3.141592653589793 rad
       pos: -25.5,-24.5
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
   - uid: 11574
     components:
     - type: Transform
       parent: 31
       pos: -23.5,-21.5
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVentScrubber
   entities:
   - uid: 95
@@ -46126,19 +46118,11 @@ entities:
       parent: 31
       rot: 3.141592653589793 rad
       pos: -26.5,-24.5
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
   - uid: 11573
     components:
     - type: Transform
       parent: 31
       pos: -22.5,-21.5
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVolumePump
   entities:
   - uid: 6600

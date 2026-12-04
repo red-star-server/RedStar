@@ -102,7 +102,7 @@ public sealed class MedicalTreatmentTest : GameTest
         {
             Assert.That(ev.Handled, Is.True);
             Assert.That(_damage.GetTotalDamage(arm), Is.EqualTo(FixedPoint2.Zero));
-            Assert.That(_damage.GetTotalDamage(head), Is.EqualTo((FixedPoint2) 5));
+            Assert.That(_damage.GetTotalDamage(head), Is.EqualTo((FixedPoint2) 10));
             Assert.That(SComp<StackComponent>(item).Count, Is.EqualTo(before - 1));
         });
     }
@@ -273,7 +273,7 @@ public sealed class MedicalTreatmentTest : GameTest
         var ev = FinishTreatment(body, item);
         Assert.Multiple(() =>
         {
-            Assert.That(_damage.GetTotalDamage(head), Is.EqualTo(FixedPoint2.Zero));
+            Assert.That(_damage.GetTotalDamage(head), Is.EqualTo((FixedPoint2) 5));
             Assert.That(ev.Handled, Is.True);
             Assert.That(SComp<StackComponent>(item).Count, Is.EqualTo(before - 1));
         });

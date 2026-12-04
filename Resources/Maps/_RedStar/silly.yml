@@ -25985,16 +25985,6 @@ entities:
       parent: 3
     - type: Physics
       canCollide: False
-    - type: ContainerContainer
-      containers:
-        solution@food: !type:ContainerSlot
-          ent: 14
-    - type: SolutionContainerManager
-      solutions:
-        food:
-          reagents: []
-      containers:
-      - food
     - type: InsideEntityStorage
 - proto: ClothingHeadHatBluesoft
   entities:
@@ -26038,16 +26028,6 @@ entities:
       parent: 3
     - type: Physics
       canCollide: False
-    - type: ContainerContainer
-      containers:
-        solution@food: !type:ContainerSlot
-          ent: 10
-    - type: SolutionContainerManager
-      solutions:
-        food:
-          reagents: []
-      containers:
-      - food
     - type: InsideEntityStorage
 - proto: ClothingHeadHatStrawHat
   entities:
@@ -26272,16 +26252,6 @@ entities:
       parent: 3
     - type: Physics
       canCollide: False
-    - type: ContainerContainer
-      containers:
-        solution@food: !type:ContainerSlot
-          ent: 12
-    - type: SolutionContainerManager
-      solutions:
-        food:
-          reagents: []
-      containers:
-      - food
     - type: InsideEntityStorage
 - proto: ClothingNeckSyndicakePin
   entities:
@@ -26443,21 +26413,11 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        solution@food: !type:ContainerSlot
-          ent: 5
-          showEnts: False
-          occludes: True
         actions: !type:Container
           ents: []
           showEnts: False
           occludes: True
     - type: ActionsContainer
-    - type: SolutionContainerManager
-      solutions:
-        food:
-          reagents: []
-      containers:
-      - food
     - type: InsideEntityStorage
 - proto: ClothingShoesBling
   entities:
@@ -26770,16 +26730,6 @@ entities:
       canCollide: False
     - type: SuitSensor
       mode: SensorBinary
-    - type: ContainerContainer
-      containers:
-        solution@food: !type:ContainerSlot
-          ent: 8
-    - type: SolutionContainerManager
-      solutions:
-        food:
-          reagents: []
-      containers:
-      - food
     - type: InsideEntityStorage
     - type: DeviceNetwork
       transmitFrequency:
@@ -37748,10 +37698,6 @@ entities:
       pos: 29.5,-9.5
     - type: AtmosPipeColor
       color: '#0000FFFF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVentScrubber
   entities:
   - uid: 114
@@ -38082,10 +38028,6 @@ entities:
       pos: 30.5,-9.5
     - type: AtmosPipeColor
       color: '#FF0000FF'
-    - type: LinkedDeviceNetwork
-      deviceLists: []
-      configurators:
-      - invalid
 - proto: GasVolumePump
   entities:
   - uid: 3608
