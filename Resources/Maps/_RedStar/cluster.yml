@@ -1,17 +1,20 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 295.0.2
+  engineVersion: 298.0.0
   forkId: ""
   forkVersion: ""
-  time: 11/13/2026 17:31:52
-  entityCount: 12939
+  time: 12/04/2026 07:57:33
+  entityCount: 12936
 maps:
 - 12281
 grids:
 - 1
 orphans: []
 nullspace:
+- 237
+- 3807
+- 9360
 - 12908
 - 12909
 - 12910
@@ -41,9 +44,6 @@ nullspace:
 - 12934
 - 12935
 - 12936
-- 12937
-- 12938
-- 12939
 tilemap:
   0: Space
   2: FloorArcadeBlue
@@ -102,6 +102,16 @@ entities:
     - type: Transform
       parent: 12281
       pos: -0.484375,-0.5
+    - type: Physics
+      linearDamping: 0.05
+      fixedRotation: False
+      bodyType: Dynamic
+      bodyStatus: InAir
+      angularDamping: 0.05
+    - type: GridPathfinding
+    - type: Shuttle
+      dampingModifier: 0.25
+    - type: Broadphase
     - type: MapGrid
       chunks:
         0,0:
@@ -284,21 +294,13 @@ entities:
           ind: 0,4
           tiles: eQAAAAAAAHkAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHkAAAAAAAB5AAAAAAAAeAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB5AAAAAAAAeQAAAAAAAAAAAAAAAAB4AAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeQAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAEAeAAAAAABAHgAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
           version: 7
-    - type: Broadphase
-    - type: Physics
-      linearDamping: 0.05
-      fixedRotation: False
-      bodyType: Dynamic
-      bodyStatus: InAir
-      angularDamping: 0.05
-    - type: Fixtures
-      fixtures: {}
+    - type: GridSplitNode
+    - type: SpreaderGrid
+    - type: NavMap
     - type: OccluderTree
-    - type: Shuttle
-      dampingModifier: 0.25
-    - type: Gravity
-      gravityShakeSound: !type:SoundPathSpecifier
-        path: /Audio/Effects/alert.ogg
+    - type: ImplicitRoof
+    - type: BecomesStation
+      id: Cluster
     - type: GridAtmosphere
       version: 2
       data:
@@ -1447,17 +1449,18 @@ entities:
           0,17:
             2: 124
         chunkSize: 4
-    - type: GasTileOverlay
     - type: RadiationGridResistance
-    - type: BecomesStation
-      id: Cluster
-    - type: SpreaderGrid
-    - type: GridPathfinding
-    - type: ImplicitRoof
-    - type: NavMap
+    - type: GasTileOverlay
+    - type: TileHistory
+      chunkHistory: {}
+    - type: Fixtures
+      fixtures: {}
     - type: ExplosionAirtightGrid
     - type: ChunkContainer
       chunkEntities:
+      - 237
+      - 3807
+      - 9360
       - 12908
       - 12909
       - 12910
@@ -1487,25 +1490,22 @@ entities:
       - 12934
       - 12935
       - 12936
-      - 12937
-      - 12938
-      - 12939
-    - type: TileHistory
-      chunkHistory: {}
-    - type: GridSplitNode
+    - type: Gravity
+      gravityShakeSound: !type:SoundPathSpecifier
+        path: /Audio/Effects/alert.ogg
   - uid: 12281
     components:
     - type: MetaData
     - type: Transform
-    - type: Map
-      mapPaused: True
-    - type: GridTree
     - type: Broadphase
     - type: OccluderTree
-    - type: ChunkContainer
-      chunkEntities: []
+    - type: Map
+      mapPaused: True
     - type: MapLight
       ambientLightColor: '#3A3DB4FF'
+    - type: ChunkContainer
+      chunkEntities: []
+    - type: GridTree
 - proto: AcousticGuitarInstrument
   entities:
   - uid: 5973
@@ -4944,34 +4944,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -0.5,65.5
-- proto: Autolathe
-  entities:
-  - uid: 1024
-    components:
-    - type: Transform
-      parent: 1
-      pos: 17.5,-3.5
-  - uid: 1878
-    components:
-    - type: Transform
-      parent: 1
-      pos: 13.5,-20.5
-  - uid: 3808
-    components:
-    - type: Transform
-      parent: 1
-      pos: -8.5,-0.5
-  - uid: 5073
-    components:
-    - type: Transform
-      parent: 1
-      pos: -2.5,-20.5
-    - type: TechnologyDatabase
-      supportedDisciplines:
-      - Industrial
-      - Arsenal
-      - Experimental
-      - CivilianServices
 - proto: BananaPhoneInstrument
   entities:
   - uid: 12404
@@ -24518,7 +24490,7 @@ entities:
       pos: -26.5,24.5
 - proto: ChunkEntity
   entities:
-  - uid: 12908
+  - uid: 237
     components:
     - type: ChunkEntity
       root: 1
@@ -24825,7 +24797,7 @@ entities:
             2614: 27,21
             2615: 27,20
             2616: 27,19
-  - uid: 12909
+  - uid: 3807
     components:
     - type: ChunkEntity
       root: 1
@@ -25228,7 +25200,7 @@ entities:
             2688: 22.750717,9.677307
             2689: 22.656967,9.521057
             2690: 27.000717,5.786682
-  - uid: 12910
+  - uid: 9360
     components:
     - type: ChunkEntity
       root: 1
@@ -25310,7 +25282,7 @@ entities:
             1183: 20.983843,34.62477
             1184: 19.968218,33.077896
             1185: 23.34307,34.234146
-  - uid: 12911
+  - uid: 12908
     components:
     - type: ChunkEntity
       root: 1
@@ -25423,7 +25395,7 @@ entities:
             color: '#F9801DFF'
           decals:
             1114: 45,33
-  - uid: 12912
+  - uid: 12909
     components:
     - type: ChunkEntity
       root: 1
@@ -25770,7 +25742,7 @@ entities:
             227: 3,11
             228: 3,9
             229: 3,10
-  - uid: 12913
+  - uid: 12910
     components:
     - type: ChunkEntity
       root: 1
@@ -25907,7 +25879,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             2: 20.604326,-27.64775
-  - uid: 12914
+  - uid: 12911
     components:
     - type: ChunkEntity
       root: 1
@@ -26121,7 +26093,7 @@ entities:
             962: 14,-28
             963: 12,-28
             1028: 10,-28
-  - uid: 12915
+  - uid: 12912
     components:
     - type: ChunkEntity
       root: 1
@@ -26401,7 +26373,7 @@ entities:
             1942: -11,19
             1943: -11.431358,19.09242
             1944: -11.618858,19.233046
-  - uid: 12916
+  - uid: 12913
     components:
     - type: ChunkEntity
       root: 1
@@ -26633,7 +26605,7 @@ entities:
             color: '#4B362BFF'
           decals:
             2613: 15,22
-  - uid: 12917
+  - uid: 12914
     components:
     - type: ChunkEntity
       root: 1
@@ -27028,7 +27000,7 @@ entities:
             1398: -17,-16
             1400: -18,-12
             1401: -17,-12
-  - uid: 12918
+  - uid: 12915
     components:
     - type: ChunkEntity
       root: 1
@@ -27245,7 +27217,7 @@ entities:
           decals:
             74: -7,49
             1089: -7,53
-  - uid: 12919
+  - uid: 12916
     components:
     - type: ChunkEntity
       root: 1
@@ -27348,7 +27320,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             128: -1,44
-  - uid: 12920
+  - uid: 12917
     components:
     - type: ChunkEntity
       root: 1
@@ -27567,7 +27539,7 @@ entities:
             1983: -17,21
             1984: -17,20
             1985: -17,19
-  - uid: 12921
+  - uid: 12918
     components:
     - type: ChunkEntity
       root: 1
@@ -27739,7 +27711,7 @@ entities:
             2351: 32,12
             2352: 32,13
             2353: 33,13
-  - uid: 12922
+  - uid: 12919
     components:
     - type: ChunkEntity
       root: 1
@@ -28067,7 +28039,7 @@ entities:
             cleanable: True
           decals:
             1978: -2.1235144,-2.16181
-  - uid: 12923
+  - uid: 12920
     components:
     - type: ChunkEntity
       root: 1
@@ -28350,7 +28322,7 @@ entities:
             1824: -27,8
             1825: -27,6
             1826: -26,5
-  - uid: 12924
+  - uid: 12921
     components:
     - type: ChunkEntity
       root: 1
@@ -28552,7 +28524,7 @@ entities:
             color: '#D381C9FF'
           decals:
             146: 1,51
-  - uid: 12925
+  - uid: 12922
     components:
     - type: ChunkEntity
       root: 1
@@ -28603,7 +28575,7 @@ entities:
           decals:
             1213: -12,-53
             1214: -12,-54
-  - uid: 12926
+  - uid: 12923
     components:
     - type: ChunkEntity
       root: 1
@@ -28664,7 +28636,7 @@ entities:
             0: -36,-17
             1: -36,-18
             2: -33,-18
-  - uid: 12927
+  - uid: 12924
     components:
     - type: ChunkEntity
       root: 1
@@ -28719,7 +28691,7 @@ entities:
             1471: -18,-28
             1472: -18,-28
             1473: -20,-25
-  - uid: 12928
+  - uid: 12925
     components:
     - type: ChunkEntity
       root: 1
@@ -28820,7 +28792,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             1062: -7,-27
-  - uid: 12929
+  - uid: 12926
     components:
     - type: ChunkEntity
       root: 1
@@ -29033,7 +29005,7 @@ entities:
           decals:
             850: 16,-4
             1263: 17,-1
-  - uid: 12930
+  - uid: 12927
     components:
     - type: ChunkEntity
       root: 1
@@ -29195,7 +29167,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             1094: 44,30
-  - uid: 12931
+  - uid: 12928
     components:
     - type: ChunkEntity
       root: 1
@@ -29503,7 +29475,7 @@ entities:
           decals:
             237: -1,10
             238: -1,11
-  - uid: 12932
+  - uid: 12929
     components:
     - type: ChunkEntity
       root: 1
@@ -29746,7 +29718,7 @@ entities:
           decals:
             1961: 1,-3
             1973: 1,-6
-  - uid: 12933
+  - uid: 12930
     components:
     - type: ChunkEntity
       root: 1
@@ -29822,7 +29794,7 @@ entities:
             color: '#EFB34196'
           decals:
             1162: -2,-35
-  - uid: 12934
+  - uid: 12931
     components:
     - type: ChunkEntity
       root: 1
@@ -29894,7 +29866,7 @@ entities:
             1054: -40,21
             1055: -40,22
             1810: -40,23
-  - uid: 12935
+  - uid: 12932
     components:
     - type: ChunkEntity
       root: 1
@@ -29959,7 +29931,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             4: -35,5
-  - uid: 12936
+  - uid: 12933
     components:
     - type: ChunkEntity
       root: 1
@@ -29981,7 +29953,7 @@ entities:
             cleanable: True
           decals:
             1476: 2,-34
-  - uid: 12937
+  - uid: 12934
     components:
     - type: ChunkEntity
       root: 1
@@ -30022,7 +29994,7 @@ entities:
             color: '#2BAF9D93'
           decals:
             1232: 33,-17
-  - uid: 12938
+  - uid: 12935
     components:
     - type: ChunkEntity
       root: 1
@@ -30054,7 +30026,7 @@ entities:
           decals:
             1240: 32,-12
             1241: 32,-11
-  - uid: 12939
+  - uid: 12936
     components:
     - type: ChunkEntity
       root: 1
@@ -30082,13 +30054,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -26.714455,3.6776001
-- proto: CircuitImprinter
-  entities:
-  - uid: 3807
-    components:
-    - type: Transform
-      parent: 1
-      pos: -9.5,-0.5
 - proto: CleanerDispenser
   entities:
   - uid: 12616
@@ -30439,14 +30404,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 11.5,-0.5
-    - type: EntityStorage
-      air:
-        temperature: 293.1496
-        volume: 200
-        moles:
-          Oxygen: 1.7459903
-          Nitrogen: 6.568249
-        immutable: False
     - type: ContainerContainer
       containers:
         entity_storage: !type:Container
@@ -30459,6 +30416,14 @@ entities:
           ent: null
           showEnts: False
           occludes: True
+    - type: EntityStorage
+      air:
+        temperature: 293.1496
+        volume: 200
+        moles:
+          Oxygen: 1.7459903
+          Nitrogen: 6.568249
+        immutable: False
 - proto: ClosetL3VirologyFilled
   entities:
   - uid: 5942
@@ -30612,14 +30577,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -23.5,-28.5
-    - type: EntityStorage
-      air:
-        temperature: 293.1496
-        volume: 200
-        moles:
-          Oxygen: 1.8856695
-          Nitrogen: 7.0937095
-        immutable: False
     - type: ContainerContainer
       containers:
         entity_storage: !type:Container
@@ -30631,6 +30588,14 @@ entities:
           ent: null
           showEnts: False
           occludes: True
+    - type: EntityStorage
+      air:
+        temperature: 293.1496
+        volume: 200
+        moles:
+          Oxygen: 1.8856695
+          Nitrogen: 7.0937095
+        immutable: False
 - proto: ClosetToolFilled
   entities:
   - uid: 662
@@ -30656,14 +30621,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 21.5,9.5
-    - type: EntityStorage
-      air:
-        temperature: 293.14673
-        volume: 200
-        moles:
-          Oxygen: 1.7459903
-          Nitrogen: 6.568249
-        immutable: False
     - type: ContainerContainer
       containers:
         entity_storage: !type:Container
@@ -30673,6 +30630,14 @@ entities:
           - 10606
           showEnts: False
           occludes: True
+    - type: EntityStorage
+      air:
+        temperature: 293.14673
+        volume: 200
+        moles:
+          Oxygen: 1.7459903
+          Nitrogen: 6.568249
+        immutable: False
 - proto: ClosetWallMixed
   entities:
   - uid: 12714
@@ -31817,14 +31782,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 29.5,-7.5
-    - type: EntityStorage
-      air:
-        temperature: 293.1496
-        volume: 200
-        moles:
-          Oxygen: 1.7459903
-          Nitrogen: 6.568249
-        immutable: False
     - type: ContainerContainer
       containers:
         entity_storage: !type:Container
@@ -31838,6 +31795,14 @@ entities:
           ent: null
           showEnts: False
           occludes: True
+    - type: EntityStorage
+      air:
+        temperature: 293.1496
+        volume: 200
+        moles:
+          Oxygen: 1.7459903
+          Nitrogen: 6.568249
+        immutable: False
 - proto: CrateEngineeringCableBulk
   entities:
   - uid: 1136
@@ -31910,6 +31875,8 @@ entities:
     - type: Transform
       parent: 1
       pos: 22.5,-26.5
+    - type: PlaceableSurface
+      isPlaceable: True
     - type: Fixtures
       fixtures:
         fix1:
@@ -31934,8 +31901,6 @@ entities:
     - type: EntityStorage
       removedMasks: 20
       open: True
-    - type: PlaceableSurface
-      isPlaceable: True
   - uid: 12733
     components:
     - type: Transform
@@ -37119,20 +37084,6 @@ entities:
       pos: 3.5,-17.5
 - proto: FaxMachineBase
   entities:
-  - uid: 237
-    components:
-    - type: Transform
-      parent: 1
-      pos: -22.5,11.5
-    - type: FaxMachine
-      name: Medical
-  - uid: 4111
-    components:
-    - type: Transform
-      parent: 1
-      pos: -8.5,31.5
-    - type: FaxMachine
-      name: Bridge
   - uid: 4968
     components:
     - type: Transform
@@ -37147,34 +37098,6 @@ entities:
       pos: -37.5,-4.5
     - type: FaxMachine
       name: Library
-  - uid: 5974
-    components:
-    - type: Transform
-      parent: 1
-      pos: 4.5,7.5
-    - type: FaxMachine
-      name: Bar
-  - uid: 6027
-    components:
-    - type: Transform
-      parent: 1
-      pos: -16.5,-3.5
-    - type: FaxMachine
-      name: Science
-  - uid: 6785
-    components:
-    - type: Transform
-      parent: 1
-      pos: 11.5,-12.5
-    - type: FaxMachine
-      name: Engineering
-  - uid: 7242
-    components:
-    - type: Transform
-      parent: 1
-      pos: 11.5,-17.5
-    - type: FaxMachine
-      name: Cargo
   - uid: 9129
     components:
     - type: Transform
@@ -37182,13 +37105,6 @@ entities:
       pos: 40.5,33.5
     - type: FaxMachine
       name: Courthouse
-  - uid: 9360
-    components:
-    - type: Transform
-      parent: 1
-      pos: 20.5,16.5
-    - type: FaxMachine
-      name: служба безопасности
   - uid: 10478
     components:
     - type: Transform
@@ -37203,6 +37119,55 @@ entities:
     - type: Transform
       parent: 1
       pos: 5.5,27.5
+- proto: FaxMachineCargo
+  entities:
+  - uid: 6785
+    components:
+    - type: Transform
+      parent: 1
+      pos: 11.5,-17.5
+- proto: FaxMachineCommand
+  entities:
+  - uid: 5073
+    components:
+    - type: Transform
+      parent: 1
+      pos: -8.5,31.5
+- proto: FaxMachineEngineering
+  entities:
+  - uid: 6027
+    components:
+    - type: Transform
+      parent: 1
+      pos: 11.5,-12.5
+- proto: FaxMachineMedical
+  entities:
+  - uid: 4111
+    components:
+    - type: Transform
+      parent: 1
+      pos: -22.5,11.5
+- proto: FaxMachineScience
+  entities:
+  - uid: 5974
+    components:
+    - type: Transform
+      parent: 1
+      pos: -16.5,-3.5
+- proto: FaxMachineSecurity
+  entities:
+  - uid: 7242
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,16.5
+- proto: FaxMachineService
+  entities:
+  - uid: 5090
+    components:
+    - type: Transform
+      parent: 1
+      pos: 4.5,7.5
 - proto: FilingCabinetDrawerRandom
   entities:
   - uid: 5500
@@ -39922,11 +39887,11 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: 35.5,-6.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
     - type: GasMixer
       inletTwoConcentration: 0.22000003
       inletOneConcentration: 0.78
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
   - uid: 6943
     components:
     - type: MetaData
@@ -50658,11 +50623,11 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -4.5,56.5
       anchored: False
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
     - type: Physics
       canCollide: True
       bodyType: Dynamic
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
   - uid: 12254
     components:
     - type: Transform
@@ -58085,6 +58050,7 @@ entities:
     - type: Transform
       parent: 1
       pos: -26.5,-9.5
+    - type: ActiveGrowingVat
 - proto: GunSafeDisabler
   entities:
   - uid: 6151
@@ -59248,14 +59214,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 3.5,27.5
-    - type: EntityStorage
-      air:
-        temperature: 293.1497
-        volume: 200
-        moles:
-          Oxygen: 1.7459903
-          Nitrogen: 6.568249
-        immutable: False
     - type: ContainerContainer
       containers:
         entity_storage: !type:Container
@@ -59267,6 +59225,14 @@ entities:
           ent: null
           showEnts: False
           occludes: True
+    - type: EntityStorage
+      air:
+        temperature: 293.1497
+        volume: 200
+        moles:
+          Oxygen: 1.7459903
+          Nitrogen: 6.568249
+        immutable: False
 - proto: LockerChemistryFilled
   entities:
   - uid: 5613
@@ -59288,12 +59254,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -20.5,16.5
-    - type: EntityStorage
-      air:
-        temperature: 98.0039
-        volume: 200
-        moles: {}
-        immutable: False
     - type: ContainerContainer
       containers:
         entity_storage: !type:Container
@@ -59305,6 +59265,12 @@ entities:
           ent: null
           showEnts: False
           occludes: True
+    - type: EntityStorage
+      air:
+        temperature: 98.0039
+        volume: 200
+        moles: {}
+        immutable: False
 - proto: LockerClownFilled
   entities:
   - uid: 8374
@@ -59413,14 +59379,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -4.5,21.5
-    - type: EntityStorage
-      air:
-        temperature: 293.1497
-        volume: 200
-        moles:
-          Oxygen: 1.7459903
-          Nitrogen: 6.568249
-        immutable: False
     - type: ContainerContainer
       containers:
         entity_storage: !type:Container
@@ -59433,6 +59391,14 @@ entities:
           ent: null
           showEnts: False
           occludes: True
+    - type: EntityStorage
+      air:
+        temperature: 293.1497
+        volume: 200
+        moles:
+          Oxygen: 1.7459903
+          Nitrogen: 6.568249
+        immutable: False
 - proto: LockerHeadOfSecurityFilledHardsuit
   entities:
   - uid: 5399
@@ -59728,6 +59694,13 @@ entities:
     - type: Transform
       parent: 1
       pos: 20.5,-31.5
+- proto: MachineMaterialSilo
+  entities:
+  - uid: 1024
+    components:
+    - type: Transform
+      parent: 1
+      pos: 13.5,-20.5
 - proto: MachineThermobath
   entities:
   - uid: 5871
@@ -64127,19 +64100,6 @@ entities:
       - Experimental
       - CivilianServices
       currentTechnologyCards: []
-- proto: Protolathe
-  entities:
-  - uid: 5090
-    components:
-    - type: Transform
-      parent: 1
-      pos: -1.5,-20.5
-    - type: TechnologyDatabase
-      supportedDisciplines:
-      - Industrial
-      - Arsenal
-      - Experimental
-      - CivilianServices
 - proto: PuddleBlood
   entities:
   - uid: 1853
@@ -68122,12 +68082,12 @@ entities:
     components:
     - type: Transform
       parent: 12733
-    - type: Stack
-      count: 20
     - type: Physics
       canCollide: False
     - type: InsideEntityStorage
       storage: 12733
+    - type: Stack
+      count: 20
 - proto: SheetPaper
   entities:
   - uid: 8904
@@ -68182,12 +68142,12 @@ entities:
     components:
     - type: Transform
       parent: 12733
-    - type: Stack
-      count: 15
     - type: Physics
       canCollide: False
     - type: InsideEntityStorage
       storage: 12733
+    - type: Stack
+      count: 15
 - proto: SheetPlasteel
   entities:
   - uid: 1134
@@ -70409,6 +70369,13 @@ entities:
     - type: Transform
       parent: 1
       pos: 3.5,-3.5
+- proto: SpawnPointBrigmedic
+  entities:
+  - uid: 1878
+    components:
+    - type: Transform
+      parent: 1
+      pos: 23.5,18.5
 - proto: SpawnPointCaptain
   entities:
   - uid: 6046
@@ -70477,6 +70444,13 @@ entities:
     - type: Transform
       parent: 1
       pos: 29.5,16.5
+- proto: SpawnPointGeneticist
+  entities:
+  - uid: 3808
+    components:
+    - type: Transform
+      parent: 1
+      pos: -19.5,19.5
 - proto: SpawnPointHeadOfPersonnel
   entities:
   - uid: 6045
@@ -83596,22 +83570,22 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 1.5,10.5
-    - type: WarpPoint
-      location: bar
     - type: NavMapBeacon
       text: Service
       color: '#9DED58FF'
+    - type: WarpPoint
+      location: bar
   - uid: 12046
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: -1.5,29.5
-    - type: WarpPoint
-      location: bridge
     - type: NavMapBeacon
       text: Command
       color: '#FFFF00FF'
+    - type: WarpPoint
+      location: bridge
   - uid: 12047
     components:
     - type: Transform
@@ -83626,33 +83600,33 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: -17.5,10.5
-    - type: WarpPoint
-      location: med
     - type: NavMapBeacon
       text: Medical
       color: '#52B4E9FF'
+    - type: WarpPoint
+      location: med
   - uid: 12049
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: -16.5,-3.5
-    - type: WarpPoint
-      location: sci
     - type: NavMapBeacon
       text: Science
       color: '#D381C9FF'
+    - type: WarpPoint
+      location: sci
   - uid: 12050
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 20.5,-6.5
-    - type: WarpPoint
-      location: engi
     - type: NavMapBeacon
       text: Engineering
       color: '#ED8B41FF'
+    - type: WarpPoint
+      location: engi
   - uid: 12051
     components:
     - type: Transform
