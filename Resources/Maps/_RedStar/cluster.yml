@@ -36245,15 +36245,13 @@ entities:
     - type: Transform
       parent: 1
       pos: 5.53118,46.361736
-    - type: SolutionContainerManager
-      solutions:
-        drink:
-          maxVol: 30
-          reagents:
-          - ReagentId: LongIslandIcedTea
-            data: null
-            Quantity: 30
-      containers: []
+    - type: Solution
+      solution:
+        maxVol: 60
+        reagents:
+        - ReagentId: LongIslandIcedTea
+          data: []
+          Quantity: 60
 - proto: Dropper
   entities:
   - uid: 6088
