@@ -43,6 +43,7 @@ public sealed partial class BloodstreamSystem : EntitySystem
     [Dependency] private DamageableSystem _damageableSystem = default!;
     [Dependency] private MetabolizerSystem _metabolizer = default!;
     [Dependency] private Content.Shared._Trauma.Body.BodyPartSystem _bodyPartSystem = default!; // RS14
+    [Dependency] private HealthSeveritySystem _severity = default!;
 
     public override void Update(float frameTime)
     {
@@ -550,7 +551,9 @@ public sealed partial class BloodstreamSystem : EntitySystem
             _alertsSystem.ClearAlert(ent.Owner, ent.Comp.BleedingAlert);
         else
         {
-            var severity = (short)Math.Clamp(Math.Round(ent.Comp.BleedAmount, MidpointRounding.ToZero), 0, 10);
+            var severity = (short)(_severity.GetBleedSeverity(ent.Owner,
+                _alertsSystem.GetSeverityRange(ent.Comp.BleedingAlert))
+                + _alertsSystem.GetMinSeverity(ent.Comp.BleedingAlert));
             _alertsSystem.ShowAlert(ent.Owner, ent.Comp.BleedingAlert, severity);
         }
 
