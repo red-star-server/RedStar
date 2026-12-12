@@ -20,9 +20,6 @@
       params:
         volume: 1.0
         variation: 0.125
-  - type: Stack
-    stackType: Ointment
-    count: 15
 
 - type: entity
   id: RegenerativeMesh
@@ -46,9 +43,6 @@
       params:
         volume: 1.0
         variation: 0.125
-  - type: Stack
-    stackType: RegenerativeMesh
-    count: 15
 
 - type: entity
   id: Brutepack
@@ -72,9 +66,6 @@
       params:
         volume: 1.0
         variation: 0.125
-  - type: Stack
-    stackType: Brutepack
-    count: 15
 
 - type: entity
   id: MedicatedSuture
@@ -99,9 +90,6 @@
       params:
         volume: 1.0
         variation: 0.125
-  - type: Stack
-    stackType: MedicatedSuture
-    count: 15
   - type: Tool
     qualities:
     - Suturing
@@ -128,9 +116,6 @@
       params:
         volume: 1.0
         variation: 0.125
-  - type: Stack
-    stackType: Bloodpack
-    count: 15
 
 - type: entity
   id: Tourniquet
@@ -177,16 +162,6 @@
       params:
         volume: 1.0
         variation: 0.125
-  - type: Stack
-    stackType: Gauze
-    count: 15
-
-- type: entity
-  id: AloeCream
-  components:
-  - type: Stack
-    stackType: AloeCream
-    count: 15
 
 - type: entity
   id: HealingToolbox
