@@ -30,9 +30,9 @@
     state: icon
   - type: Item
     size: Small
-  - type: SpawnItemsOnUse
-    items:
-    - id: BeeQueen
+  - type: SpawnTableOnUse
+    table:
+      id: BeeQueen
     # The same tear as opening a bag of sugar or salt.
     sound:
       collection: packetOpenSounds

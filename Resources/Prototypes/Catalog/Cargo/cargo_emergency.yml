@@ -34,7 +34,7 @@
     sprite: Structures/Wallmounts/signs.rsi
     state: radiation
   product: CrateEmergencyRadiation
-  cost: 1000
+  cost: 1300 # RS14
   category: cargoproduct-category-name-emergency
   group: market
 
@@ -58,6 +58,6 @@
     sprite: Clothing/Head/Hoods/Bio/general.rsi
     state: icon
   product: CrateGenericBiosuit
-  cost: 800
+  cost: 1400 # RS14
   category: cargoproduct-category-name-emergency
   group: market

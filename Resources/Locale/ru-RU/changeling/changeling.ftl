@@ -71,8 +71,12 @@ changeling-fleshtomb-not-dead = Мы можем поместить в плотя
 changeling-rapid-recovery-dead = Мы недостаточно сильны.
 changeling-rapid-recovery-in-horror-form = В этой форме мы и так быстро восстанавливаемся.
 
+# adaptive camouflage
+changeling-adaptive-camouflage-in-horror-form = Нам незачем прятаться!
+
 # other
 changeling-action-fail-generic = Мы не можем сделать это прямо сейчас.
+changeling-action-fail-on-fire = Мы не можем сделать это, пока горим!
 changeling-paused-map-name = Карта хранения личностей генокрада
 changeling-cocoon-success = Мы запечатываем { $target } в плотяную гробницу.
 changeling-cocoon-doafter = [color=red]{ CAPITALIZE(SUBJECT($user)) } покрывает { $target } плотяной массой![/color]

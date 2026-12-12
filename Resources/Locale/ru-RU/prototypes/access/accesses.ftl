@@ -1,3 +1,15 @@
+id-card-access-group-command = Командование
+id-card-access-group-cargo = Снабжение
+id-card-access-group-engineering = Инженерия
+id-card-access-group-medical = Медицина
+id-card-access-group-research = Наука
+id-card-access-group-security = Служба безопасности
+id-card-access-group-armory = Оружейная
+id-card-access-group-service = Сервис
+id-card-access-group-silicon = Синтетики
+id-card-access-group-all-access = Полный доступ
+id-card-access-group-general = Общие
+
 id-card-access-level-command = Командование
 id-card-access-level-captain = Капитан
 id-card-access-level-head-of-personnel = Начальник отдела кадров

@@ -4,7 +4,7 @@
     sprite: Clothing/OuterClothing/Armor/bulletproof.rsi
     state: icon
   product: CrateSecurityArmor
-  cost: 1750
+  cost: 2750 # RS14
   category: cargoproduct-category-name-security
   group: market
 
@@ -34,7 +34,7 @@
     sprite: Clothing/Head/Hoods/Bio/security.rsi
     state: icon
   product: CrateSecurityBiosuit
-  cost: 1600
+  cost: 2450 # RS14
   category: cargoproduct-category-name-security
   group: market
 

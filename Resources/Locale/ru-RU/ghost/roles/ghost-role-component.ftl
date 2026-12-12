@@ -160,6 +160,9 @@ ghost-role-information-skeleton-biker-description = Колесите на сво
 ghost-role-information-closet-skeleton-name = Скелет из шкафа
 ghost-role-information-closet-skeleton-description = Вы, похоже, один из старейших сотрудников станции! Верните себе прежнюю должность или устройте хаос! Мир в ваших руках.
 
+ghost-role-information-greytider-name = Серый приливщик
+ghost-role-information-greytider-description = Серый прилив захлестнул станцию! Покажите этим зазнавшимся «работягам», кто тут на самом деле главный.
+
 ghost-role-information-remilia-name = Ремилия, фамильяр священника
 ghost-role-information-remilia-description = Слушайтесь и повинуйтесь священнику. Ешьте фрукты. Громко кричите людям в уши и списывайте это на эхолокацию.
 

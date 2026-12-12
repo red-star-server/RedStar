@@ -80,7 +80,7 @@
     lifetime: 2
   - type: EmitSoundOnSpawn
     sound:
-      path: /Audio/Effects/explosionsmallfar.ogg
+      collection: ExplosionSmall
 
 - type: entity
   parent: BaseFireworkEffect
