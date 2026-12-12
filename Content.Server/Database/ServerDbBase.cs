@@ -29,6 +29,8 @@ namespace Content.Server.Database
         public event Action<DatabaseNotification>? OnNotificationReceived;
         private readonly ISerializationManager _serialization;
 
+        private static readonly int AllLogTypesCount = Enum.GetValues<LogType>().Length;
+
         /// <param name="opsLog">Sawmill to trace log database operations to.</param>
         public ServerDbBase(ISawmill opsLog, ISerializationManager serialization)
         {
@@ -999,7 +1001,8 @@ namespace Content.Server.Database
                 query = query.Where(log => log.RoundId == filter.Round);
             }
 
-            if (filter.Types != null)
+            // The log window selects every type by default so just ignore the filter if it requests all.
+            if (filter.Types?.Count > 0 && filter.Types.Count != AllLogTypesCount)
             {
                 query = query.Where(log => filter.Types.Contains(log.Type));
             }
@@ -1025,19 +1028,19 @@ namespace Content.Server.Database
                 {
                     query = query.Where(log =>
                         log.Players.Any(p => filter.AnyPlayers.Contains(p.PlayerUserId)) ||
-                        log.Players.Count == 0 && filter.IncludeNonPlayers);
+                        !log.Players.Any() && filter.IncludeNonPlayers);
                 }
 
                 if (filter.AllPlayers != null)
                 {
                     query = query.Where(log =>
                         log.Players.All(p => filter.AllPlayers.Contains(p.PlayerUserId)) ||
-                        log.Players.Count == 0 && filter.IncludeNonPlayers);
+                        !log.Players.Any() && filter.IncludeNonPlayers);
                 }
             }
             else
             {
-                query = query.Where(log => log.Players.Count == 0);
+                query = query.Where(log => !log.Players.Any());
             }
 
             if (filter.LastLogId != null)
@@ -1089,10 +1092,11 @@ namespace Content.Server.Database
 
         public async IAsyncEnumerable<string> GetAdminLogMessages(LogFilter? filter = null)
         {
-            await using var db = await GetDb();
+            var cancel = filter?.CancellationToken ?? default;
+            await using var db = await GetDb(cancel);
             var query = GetAdminLogsQuery(db.DbContext, filter);
 
-            await foreach (var log in query.Select(log => log.Message).AsAsyncEnumerable())
+            await foreach (var log in query.Select(log => log.Message).AsAsyncEnumerable().WithCancellation(cancel))
             {
                 yield return log;
             }
@@ -1100,7 +1104,8 @@ namespace Content.Server.Database
 
         public async IAsyncEnumerable<SharedAdminLog> GetAdminLogs(LogFilter? filter = null)
         {
-            await using var db = await GetDb();
+            var cancel = filter?.CancellationToken ?? default;
+            await using var db = await GetDb(cancel);
             // Drop json as the window doesn't care.
             var query = GetAdminLogsQuery(db.DbContext, filter)
                         .AsNoTracking()
@@ -1115,7 +1120,7 @@ namespace Content.Server.Database
                             )
                         );
 
-            await foreach (var log in query.AsAsyncEnumerable())
+            await foreach (var log in query.AsAsyncEnumerable().WithCancellation(cancel))
             {
                 yield return log;
             }
@@ -1123,10 +1128,11 @@ namespace Content.Server.Database
 
         public async IAsyncEnumerable<JsonDocument> GetAdminLogsJson(LogFilter? filter = null)
         {
-            await using var db = await GetDb();
+            var cancel = filter?.CancellationToken ?? default;
+            await using var db = await GetDb(cancel);
             var query = GetAdminLogsQuery(db.DbContext, filter);
 
-            await foreach (var json in query.Select(log => log.Json).AsAsyncEnumerable())
+            await foreach (var json in query.Select(log => log.Json).AsAsyncEnumerable().WithCancellation(cancel))
             {
                 yield return json;
             }
@@ -1230,14 +1236,9 @@ namespace Content.Server.Database
 
             var date = DateTime.UtcNow.Subtract(TimeSpan.FromDays(days));
 
-            await foreach (var log in db.DbContext.UploadedResourceLog
-                               .Where(l => date > l.Date)
-                               .AsAsyncEnumerable())
-            {
-                db.DbContext.UploadedResourceLog.Remove(log);
-            }
-
-            await db.DbContext.SaveChangesAsync();
+            await db.DbContext.UploadedResourceLog
+                .Where(x => date > x.Date)
+                .ExecuteDeleteAsync();
         }
 
         #endregion
@@ -1730,43 +1731,22 @@ namespace Content.Server.Database
 
         public async Task<bool> UpsertIPIntelCache(DateTime time, IPAddress ip, float score)
         {
-            while (true)
-            {
-                try
-                {
-                    await using var db = await GetDb();
+            await using var db = await GetDb();
 
-                    var existing = await db.DbContext.IPIntelCache
-                        .Where(w => ip.Equals(w.Address))
-                        .SingleOrDefaultAsync();
+            await UpsertIPIntelCacheCore(
+                db.DbContext,
+                time,
+                ip,
+                score);
 
-                    if (existing == null)
-                    {
-                        var newCache = new IPIntelCache
-                        {
-                            Time = time,
-                            Address = ip,
-                            Score = score,
-                        };
-                        db.DbContext.IPIntelCache.Add(newCache);
-                    }
-                    else
-                    {
-                        existing.Time = time;
-                        existing.Score = score;
-                    }
-
-                    await Task.Delay(5000);
-
-                    await db.DbContext.SaveChangesAsync();
-                    return true;
-                }
-                catch (DbUpdateException)
-                {
-                    _opsLog.Warning("IPIntel UPSERT failed with a db exception... retrying.");
-                }
-            }
+            return true;
         }
+
+        protected abstract Task UpsertIPIntelCacheCore(
+            ServerDbContext db,
+            DateTime time,
+            IPAddress ip,
+            float score);
 
         public async Task<IPIntelCache?> GetIPIntelCache(IPAddress ip)
         {

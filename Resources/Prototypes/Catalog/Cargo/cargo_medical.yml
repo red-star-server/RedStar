@@ -94,7 +94,7 @@
     sprite: Clothing/Head/Hoods/Bio/bio.rsi
     state: icon
   product: CrateVirologyBiosuit
-  cost: 800
+  cost: 1500 # RS14
   category: cargoproduct-category-name-medical
   group: market
 

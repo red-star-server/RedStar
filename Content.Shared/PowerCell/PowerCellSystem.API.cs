@@ -137,6 +137,9 @@ public sealed partial class PowerCellSystem
     [PublicAPI]
     public bool HasCharge(Entity<PowerCellSlotComponent?> ent, float charge, EntityUid? user = null, bool predicted = false)
     {
+        if (!float.IsFinite(charge) || charge < 0f)
+            return false;
+
         if (!TryGetBatteryFromSlot(ent, out var battery))
         {
             if (user == null)
@@ -170,6 +173,9 @@ public sealed partial class PowerCellSystem
     [PublicAPI]
     public bool TryUseCharge(Entity<PowerCellSlotComponent?> ent, float charge, EntityUid? user = null, bool predicted = false)
     {
+        if (!float.IsFinite(charge) || charge < 0f)
+            return false;
+
         if (!TryGetBatteryFromSlot(ent, out var battery))
         {
             if (user == null)

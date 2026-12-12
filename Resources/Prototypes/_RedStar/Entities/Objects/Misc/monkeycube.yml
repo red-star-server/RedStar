@@ -4,9 +4,9 @@
   name: neara cube
   description: Unwrap this to get a neara cube.
   components:
-  - type: SpawnItemsOnUse
-    items:
-    - id: SkrellkeyCube
+  - type: SpawnTableOnUse
+    table:
+      id: SkrellkeyCube
   - type: Sprite
     state: wrapper
 
@@ -16,9 +16,9 @@
   name: stok cube
   description: Unwrap this to get a stok cube.
   components:
-  - type: SpawnItemsOnUse
-    items:
-    - id: StokkeyCube
+  - type: SpawnTableOnUse
+    table:
+      id: StokkeyCube
   - type: Sprite
     state: wrapper
 
@@ -28,9 +28,9 @@
   name: farwa cube
   description: Unwrap this to get a farwa cube.
   components:
-  - type: SpawnItemsOnUse
-    items:
-    - id: TajkeyCube
+  - type: SpawnTableOnUse
+    table:
+      id: TajkeyCube
   - type: Sprite
     state: wrapper
 
@@ -40,9 +40,9 @@
   name: wolpin cube
   description: Unwrap this to get a wolpin cube.
   components:
-  - type: SpawnItemsOnUse
-    items:
-    - id: WolflingCube
+  - type: SpawnTableOnUse
+    table:
+      id: WolflingCube
   - type: Sprite
     state: wrapper
 

@@ -106,3 +106,9 @@ entity-condition-guidebook-bloodlevel =
     }
 
 entity-condition-guidebook-is-sleeping-condition = цель спит
+
+entity-condition-guidebook-on-fire-condition =
+    существо { $inverted ->
+                    [true] не горит
+                    *[false] горит
+                   }

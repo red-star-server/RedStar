@@ -4,7 +4,7 @@
     sprite: _RedStar/Structures/Furniture/christmas_tree.rsi
     state: christmas_tree
   product: CrateChristmasTree
-  cost: 250
+  cost: 300
   category: cargoproduct-category-name-fun
   group: market
 
@@ -34,6 +34,6 @@
     sprite: _RedStar/Objects/Consumable/Food/NewYear/newyearsnack.rsi
     state: box1
   product: CrateNewYearSnackBoxes
-  cost: 150
+  cost: 200
   category: cargoproduct-category-name-food
   group: market

@@ -338,8 +338,17 @@ public record struct DamageDealtEvent(DamageSpecifier Damage, EntityUid? Origin,
         : this(damage, origin, interruptsDoAfters, false, damage)
     {
     }
-}
 // RS14-end
+    /// <summary>
+    /// A cached version of <see cref="DamageSpecifier.AnyPositive"/> for <see cref="Damage"/>.
+    /// </summary>
+    public readonly bool AnyPositive = Damage.AnyPositive();
+
+    /// <summary>
+    /// A cached value of <see cref="DamageSpecifier.GetTotal"/> for <see cref="Damage"/>.
+    /// </summary>
+    public readonly FixedPoint2 Total = Damage.GetTotal();
+}
 
 [Obsolete("Will be replaced with damage-model specific events; general 'took damage' can be served by DamageDealtEvent")]
 public sealed class DamageChangedEvent : EntityEventArgs

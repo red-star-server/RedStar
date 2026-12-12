@@ -172,7 +172,7 @@ public sealed partial class StationGoalSystem : EntitySystem
     {
         if (goal.StartingEquipment.Count == 0 ||
             !TryComp<StationCargoOrderDatabaseComponent>(station, out var cargoDb) ||
-            !TryComp<StationDataComponent>(station, out var stationData) ||
+            !TryComp<StationDataComponent>(station, out _) ||
             !TryComp<StationBankAccountComponent>(station, out var bank))
             return;
 
@@ -191,9 +191,10 @@ public sealed partial class StationGoalSystem : EntitySystem
                 Loc.GetString("station-goal-cargo-description"),
                 Loc.GetString("station-goal-cargo-destination", ("department", departmentName)),
                 cargoDb,
-                bank.PrimaryAccount,
-                (station, stationData));
+                bank.PrimaryAccount);
         }
+
+        _cargo.TryDeliverAllUndeliveredOrders((station, cargoDb));
     }
 
     /// <summary>
