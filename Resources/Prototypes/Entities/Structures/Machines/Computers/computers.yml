@@ -45,6 +45,7 @@
   - type: ComputerVisuals
     stateScreen: tank
     stateKeys: atmos_key
+    stateKeyboard: atmos_key_off # RS14
   - type: AtmosMonitoringConsole
     navMapTileColor: "#1a1a1a"
     navMapWallColor: "#404040"
@@ -69,10 +70,11 @@
   description: Handles authorization to early launch the shuttle.
   components:
   - type: ComputerVisuals
-    stateScreen: emergencyshuttle
-    stateKeyboard: emergencyshuttle_key
-    stateKeys: null
-    statePanel: emergencyshuttle_panel
+    #stateScreen: emergencyshuttle
+    #stateKeyboard: emergencyshuttle_key
+    #stateKeys: null
+    #statePanel: emergencyshuttle_panel
+    stateScreen: generic # RS14
   - type: AccessReader
     access:
     - [ Command ]
@@ -151,6 +153,8 @@
   - type: ComputerVisuals
     stateScreen: syndishuttle
     stateKeys: syndie_key
+    stateFrame: syndicate_computer # RS14
+    stateKeyboard: syndie_key_off # RS14
   - type: Tag
     tags:
       - Syndicate
@@ -213,6 +217,13 @@
   suffix: Syndicate
   description: Allows you to control the IFF and stealth characteristics of this vessel.
   components:
+  # RS14-start
+  - type: ComputerVisuals
+    stateFrame: syndicate_computer
+    stateKeyboard: syndie_key_off
+    stateScreen: helm
+    stateKeys: syndie_generic_keys
+  # RS14-end
   - type: IFFConsole
     allowedFlags:
       - Hide
@@ -238,6 +249,7 @@
   - type: ComputerVisuals
     stateScreen: power_monitor
     stateKeys: power_key
+    stateKeyboard: power_key_off # RS14
   - type: PointLight
     radius: 1.5
     energy: 4.0
@@ -272,6 +284,7 @@
   - type: ComputerVisuals
     stateScreen: medcomp
     stateKeys: med_key
+    stateKeyboard: med_key_off # RS14
   - type: PointLight
     radius: 1.5
     energy: 4.0
@@ -309,6 +322,7 @@
   - type: ComputerVisuals
     stateScreen: explosive
     stateKeys: security_key
+    stateKeyboard: security_key_off # RS14
   - type: PointLight
     radius: 1.5
     energy: 4.0
@@ -355,6 +369,7 @@
   - type: ComputerVisuals
     stateScreen: crew
     stateKeys: med_key
+    stateKeyboard: med_key_off # RS14
   - type: PointLight
     radius: 1.5
     energy: 4.0
@@ -471,6 +486,7 @@
   - type: ComputerVisuals
     stateScreen: rdcomp
     stateKeys: rd_key
+    stateKeyboard: rd_key_off # RS14
   - type: ResearchClient
   - type: ResearchConsole
   - type: ActiveRadio
@@ -513,6 +529,7 @@
   - type: ComputerVisuals
     stateScreen: artifact
     stateKeys: tech_key
+    stateKeyboard: tech_key_off # RS14
   - type: ResearchClient
   - type: AnalysisConsole
   - type: DeviceList
@@ -592,6 +609,7 @@
   - type: ComputerVisuals
     stateScreen: id
     stateKeys: id_key
+    stateKeyboard: id_key_off # RS14
   - type: Computer
     board: IDComputerCircuitboard
   - type: PointLight
@@ -658,6 +676,8 @@
   - type: ComputerVisuals
     stateScreen: comm_syndie
     stateKeys: syndie_key
+    stateFrame: syndicate_computer # RS14
+    stateKeyboard: syndie_key_off # RS14
   - type: AccessReader
     access: [[ "NuclearOperative" ]]
   - type: CommunicationsConsole
@@ -756,7 +776,9 @@
   description: A computer for detecting nearby bodies, displaying them by position and mass.
   components:
   - type: ComputerVisuals
-    stateScreen: solar_screen
+    stateScreen: eris_control # RS14
+    stateKeys: power_key # RS14
+    stateKeyboard: power_key_off # RS14
   - type: RadarConsole
   - type: ActivatableUI
     key: enum.RadarConsoleUiKey.Key
@@ -948,6 +970,7 @@
   - type: ComputerVisuals
     stateScreen: bounty
     stateKeys: tech_key
+    stateKeyboard: tech_key_off # RS14
   - type: CargoBountyConsole
   - type: ActivatableUI
     key: enum.CargoConsoleUiKey.Bounty
@@ -1070,6 +1093,7 @@
   - type: ComputerVisuals
     stateScreen: mining
     stateKeys: tech_key
+    stateKeyboard: tech_key_off # RS14
   - type: Appearance
   - type: SalvageExpeditionConsole
   - type: ActivatableUI
@@ -1102,6 +1126,7 @@
   - type: ComputerVisuals
     stateScreen: cameras
     stateKeys: tech_key
+    stateKeyboard: tech_key_off # RS14
   - type: Computer
     board: SurveillanceCameraMonitorCircuitboard
   - type: DeviceNetwork
@@ -1132,7 +1157,8 @@
   components:
   - type: ComputerVisuals
     stateScreen: cameras
-    stateKeys: tech_key
+    stateKeys: telesci_key # RS14
+    stateKeyboard: telesci_key_off # RS14
   - type: Computer
     board: SurveillanceWirelessCameraMonitorCircuitboard
   - type: DeviceNetwork
@@ -1171,6 +1197,10 @@
     transmitFrequencyId: Mothership
   - type: WirelessNetwork
     range: 2000
+  # RS14-start
+  - type: ComputerVisuals
+    stateFrame: computer_xeno
+  # RS14-end
 
 - type: entity
   id: ComputerPalletConsole
@@ -1209,7 +1239,7 @@
   description: Write your message to the world!
   components:
   - type: ComputerVisuals
-    stateScreen: service
+    stateScreen: entertainment # RS14
     stateKeys: service_keys
   - type: Computer
     board: ComputerMassMediaCircuitboard
@@ -1242,6 +1272,7 @@
   - type: ComputerVisuals
     stateScreen: sensors
     stateKeys: atmos_key
+    stateKeyboard: atmos_key_off # RS14
   - type: PointLight
     radius: 1.5
     energy: 4.0
@@ -1277,6 +1308,7 @@
   - type: ComputerVisuals
     stateScreen: robot
     stateKeys: rd_key
+    stateKeyboard: rd_key_off # RS14
   - type: RoboticsConsole
     allowBorgControl: false
   - type: ActiveRadio
@@ -1315,7 +1347,9 @@
   components:
   - type: ComputerVisuals
     stateScreen: xenorobot
-    stateKeys: rd_key
+    stateKeys: telesci_key # RS14
+    stateFrame: computer_xeno # RS14
+    stateKeyboard: telesci_key_off # RS14
   - type: ActivatableUI
     key: enum.RoboticsConsoleUiKey.Key
   - type: UserInterface
@@ -1392,6 +1426,7 @@
   - type: ComputerVisuals
     stateScreen: ai-fixer-empty
     stateKeys: rd_key
+    stateKeyboard: rd_key_off # RS14
   - type: Appearance
   - type: GenericVisualizer
     visuals:
@@ -1458,6 +1493,8 @@
   - type: ComputerVisuals
     stateScreen: request-syndie
     stateKeys: syndie_generic_keys
+    stateFrame: syndicate_computer # RS14
+    stateKeyboard: syndie_key_off # RS14
   # - type: Computer
   #   board: SyndicateCommsComputerCircuitboard
   - type: Anchorable

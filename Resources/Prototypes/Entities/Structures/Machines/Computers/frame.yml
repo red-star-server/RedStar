@@ -51,7 +51,7 @@
   description: A computer under construction.
   components:
   - type: Sprite
-    sprite: Structures/Machines/parts.rsi
+    sprite: _RedStar/Structures/Machines/computers.rsi # RS14
     layers:
     - state: 0
       map: [ "enum.ConstructionVisuals.Layer" ]
@@ -76,7 +76,7 @@
     graph: Computer
     node: monitorBroken
   - type: Sprite
-    sprite: Structures/Machines/computers.rsi
+    sprite: _RedStar/Structures/Machines/computers.rsi # RS14
     drawdepth: Objects
     state: broken
   - type: Damageable

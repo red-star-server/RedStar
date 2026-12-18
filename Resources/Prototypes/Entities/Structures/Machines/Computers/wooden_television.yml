@@ -5,7 +5,7 @@
   description: Finally, some decent reception around here...
   components:
   - type: Sprite
-    noRot: true
+    noRot: false # RS14
     drawdepth: SmallObjects
   - type: ComputerVisuals
     stateFrame: television
