@@ -21,7 +21,7 @@
 
 - type: entity
   abstract: true
-  parent: [ OrganHumanExternal, OrganBioSynth ]
+  parent: [ OrganBioSynth, OrganHumanExternal ]
   id: OrganBioSynthExternal
   description: This synthetic part can be transplanted onto any living organism and it will adapt to its recipient.
 
@@ -34,45 +34,45 @@
 ## Parts
 
 - type: entity
-  parent: [ OrganBioSynthExternal, OrganBaseHead, OrganBaseHeadSexed ]
+  parent: [ OrganBaseHeadSexed, OrganBaseHead, OrganBioSynthExternal ]
   id: OrganBioSynthHead
 
 - type: entity
-  parent: [ OrganBioSynthExternal, OrganBaseArmLeft ]
+  parent: [ OrganBaseArmLeft, OrganBioSynthExternal ]
   id: OrganBioSynthArmLeft
 
 - type: entity
-  parent: [ OrganBioSynthExternal, OrganBaseArmRight ]
+  parent: [ OrganBaseArmRight, OrganBioSynthExternal ]
   id: OrganBioSynthArmRight
 
 - type: entity
-  parent: [ OrganBioSynthExternal, OrganBaseHandLeft ]
+  parent: [ OrganBaseHandLeft, OrganBioSynthExternal ]
   id: OrganBioSynthHandLeft
 
 - type: entity
-  parent: [ OrganBioSynthExternal, OrganBaseHandRight ]
+  parent: [ OrganBaseHandRight, OrganBioSynthExternal ]
   id: OrganBioSynthHandRight
 
 - type: entity
-  parent: [ OrganBioSynthExternal, OrganBaseLegLeft ]
+  parent: [ OrganBaseLegLeft, OrganBioSynthExternal ]
   id: OrganBioSynthLegLeft
 
 - type: entity
-  parent: [ OrganBioSynthExternal, OrganBaseLegRight ]
+  parent: [ OrganBaseLegRight, OrganBioSynthExternal ]
   id: OrganBioSynthLegRight
 
 - type: entity
-  parent: [ OrganBioSynthExternal, OrganBaseFootLeft ]
+  parent: [ OrganBaseFootLeft, OrganBioSynthExternal ]
   id: OrganBioSynthFootLeft
 
 - type: entity
-  parent: [ OrganBioSynthExternal, OrganBaseFootRight ]
+  parent: [ OrganBaseFootRight, OrganBioSynthExternal ]
   id: OrganBioSynthFootRight
 
 ## Organs
 
 - type: entity
-  parent: [ OrganBioSynthInternal, OrganBaseEyes ]
+  parent: [ OrganBaseEyes, OrganBioSynthInternal ]
   id: OrganBioSynthEyes
   components:
   - type: VisualOrgan
@@ -83,29 +83,29 @@
       group: None
 
 - type: entity
-  parent: [ OrganBioSynthInternal, OrganBaseTongue ]
+  parent: [ OrganBaseTongue, OrganBioSynthInternal ]
   id: OrganBioSynthTongue
 
 - type: entity
-  parent: [ OrganBioSynthInternal, OrganBaseEars ]
+  parent: [ OrganBaseEars, OrganBioSynthInternal ]
   id: OrganBioSynthEars
 
 - type: entity
-  parent: [ OrganHumanMetabolizer, OrganBioSynthInternal, OrganBaseLungs ]
+  parent: [ OrganBaseLungs, OrganBioSynthInternal, OrganHumanMetabolizer ]
   id: OrganBioSynthLungs
 
 - type: entity
-  parent: [ OrganHumanMetabolizer, OrganBioSynthInternal, OrganBaseHeart ]
+  parent: [ OrganBaseHeart, OrganBioSynthInternal, OrganHumanMetabolizer ]
   id: OrganBioSynthHeart
 
 - type: entity
-  parent: [ OrganHumanMetabolizer, OrganBioSynthInternal, OrganBaseStomach ]
+  parent: [ OrganBaseStomach, OrganBioSynthInternal, OrganHumanMetabolizer ]
   id: OrganBioSynthStomach
 
 - type: entity
-  parent: [ OrganHumanMetabolizer, OrganBioSynthInternal, OrganBaseLiver ]
+  parent: [ OrganBaseLiver, OrganBioSynthInternal, OrganHumanMetabolizer ]
   id: OrganBioSynthLiver
 
 - type: entity
-  parent: [ OrganHumanMetabolizer, OrganBioSynthInternal, OrganBaseKidneys ]
+  parent: [ OrganBaseKidneys, OrganBioSynthInternal, OrganHumanMetabolizer ]
   id: OrganBioSynthKidneys
