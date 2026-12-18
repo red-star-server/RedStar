@@ -42,7 +42,7 @@
     damage:
       types: !Clear
         Ballistic: 14
-        armorPenetration: -0.39
+      armorPenetration: -0.39
 
 - type: entity
   id: BulletHeavyRifle
@@ -83,7 +83,7 @@
     damage:
       types: !Clear
         Ballistic: 11
-        armorPenetration: 0.5
+      armorPenetration: 0.5
 
 - type: entity
   id: BulletMagnum
@@ -108,7 +108,7 @@
     damage:
       types: !Clear
         Ballistic: 20
-        armorPenetration: 0.75
+      armorPenetration: 0.75
 
 - type: entity
   id: BulletMagnumUranium
@@ -117,7 +117,7 @@
     damage:
       types: !Clear
         Ballistic: 17
-        armorPenetration: 0.5
+      armorPenetration: 0.5
 
 - type: entity
   id: BulletPistol
@@ -142,7 +142,7 @@
     damage:
       types: !Clear
         Ballistic: 9
-        armorPenetration: 0.5
+      armorPenetration: 0.5
 
 - type: entity
   id: BulletRifle
@@ -165,7 +165,7 @@
   components:
   - type: Projectile
     damage:
-      armorPenetration: 0.5
+    armorPenetration: 0.5
       types: !Clear
         Ballistic: 10
 
@@ -211,7 +211,7 @@
     damage:
       types: !Clear
         Ballistic: 4
-        armorPenetration: 0.5
+      armorPenetration: 0.5
 
 - type: entity
   id: PelletGrapeshot
