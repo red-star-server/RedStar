@@ -399,6 +399,16 @@
   name: station teleporters control console
   description: Used to monitor station teleport system operations.
   components:
+  # RS14-start
+  - type: Sprite
+    layers:
+    - map: ["enum.ComputerVisualLayers.Frame"]
+    - map: ["enum.ComputerVisualLayers.Keyboard"]
+    - map: ["enum.ComputerVisualLayers.Screen"]
+      sprite: Structures/Machines/computers.rsi
+    - map: ["enum.ComputerVisualLayers.Keys"]
+    - map: ["enum.WiresVisualLayers.MaintenancePanel"]
+  # RS14-end
   - type: ComputerVisuals
     stateScreen: teleporters_station
     stateKeys: telesci_key

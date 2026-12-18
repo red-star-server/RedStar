@@ -31,7 +31,7 @@
         - LowImpassable
 
 - type: entity
-  parent: [ComputerMedicalRecords, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerMedicalRecords]
   id: ComputerTabletopMedicalRecords
   components:
   - type: ComputerVisuals
@@ -39,7 +39,7 @@
     stateKeys: med_key
 
 - type: entity
-  parent: [ComputerCriminalRecords, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerCriminalRecords]
   id: ComputerTabletopCriminalRecords
   components:
   - type: ComputerVisuals
@@ -47,7 +47,7 @@
     stateKeys: security_key
 
 - type: entity
-  parent: [ComputerStationRecords, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerStationRecords]
   id: ComputerTabletopStationRecords
   components:
   - type: ComputerVisuals
@@ -55,7 +55,7 @@
     stateKeys: generic_keys
 
 - type: entity
-  parent: [ComputerCrewMonitoring, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerCrewMonitoring]
   id: ComputerTabletopCrewMonitoring
   components:
   - type: ComputerVisuals
@@ -63,7 +63,7 @@
     stateKeys: med_key
 
 - type: entity
-  parent: [ComputerId, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerId]
   id: ComputerTabletopId
   components:
   - type: ComputerVisuals
@@ -71,7 +71,7 @@
     stateKeys: id_key
 
 - type: entity
-  parent: [ComputerSurveillanceCameraMonitor, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerSurveillanceCameraMonitor]
   id: ComputerTabletopSurveillanceCameraMonitor
   components:
   - type: ComputerVisuals
@@ -79,7 +79,7 @@
     stateKeys: tech_key
 
 - type: entity
-  parent: [ComputerSurveillanceWirelessCameraMonitor, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerSurveillanceWirelessCameraMonitor]
   id: ComputerTabletopSurveillanceWirelessCameraMonitor
   components:
   - type: ComputerVisuals
@@ -87,7 +87,7 @@
     stateKeys: tech_key
 
 - type: entity
-  parent: [ComputerComms, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerComms]
   id: ComputerTabletopComms
   components:
   - type: ComputerVisuals
@@ -95,7 +95,7 @@
     stateKeys: generic_keys
 
 - type: entity
-  parent: [ComputerAlert, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerAlert]
   id: ComputerTabletopAlert
   components:
   - type: ComputerVisuals
@@ -103,7 +103,7 @@
     stateKeys: atmos_key
 
 - type: entity
-  parent: [ComputerPowerMonitoring, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerPowerMonitoring]
   id: ComputerTabletopPowerMonitoring
   components:
   - type: ComputerVisuals
@@ -111,7 +111,7 @@
     stateKeys: power_key
 
 - type: entity
-  parent: [ComputerResearchAndDevelopment, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerResearchAndDevelopment]
   id: ComputerTabletopResearchAndDevelopment
   components:
   - type: ComputerVisuals
@@ -119,7 +119,7 @@
     stateKeys: rd_key
 
 - type: entity
-  parent: [ComputerAnalysisConsole, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerAnalysisConsole]
   id: ComputerTabletopAnalysisConsole
   components:
   - type: ComputerVisuals
@@ -127,7 +127,7 @@
     stateKeys: tech_key
 
 - type: entity
-  parent: [ComputerBodyScanner, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerBodyScanner]
   id: ComputerTabletopBodyScanner
   components:
   - type: ComputerVisuals
@@ -135,7 +135,7 @@
     stateKeys: generic_keys
 
 - type: entity
-  parent: [SyndicateComputerComms, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, SyndicateComputerComms]
   id: SyndicateComputerTabletopComms
   components:
   - type: ComputerVisuals
@@ -143,7 +143,7 @@
     stateKeys: syndie_key
 
 - type: entity
-  parent: [ComputerSolarControl, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerSolarControl]
   id: ComputerTabletopSolarControl
   components:
   - type: ComputerVisuals
@@ -151,7 +151,7 @@
     stateKeys: generic_keys
 
 - type: entity
-  parent: [ComputerRadar, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerRadar]
   id: ComputerTabletopRadar
   components:
   - type: ComputerVisuals
@@ -159,7 +159,7 @@
     stateKeys: generic_keys
 
 - type: entity
-  parent: [ComputerShuttleCargo, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerShuttleCargo]
   id: ComputerTabletopShuttleCargo
   components:
   - type: ComputerVisuals
@@ -167,7 +167,7 @@
     stateKeys: tech_key
 
 - type: entity
-  parent: [ComputerCargoOrders, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerCargoOrders]
   id: ComputerTabletopCargoOrders
   components:
   - type: ComputerVisuals
@@ -175,7 +175,7 @@
     stateKeys: tech_key
 
 - type: entity
-  parent: [ComputerCargoBounty, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerCargoBounty]
   id: ComputerTabletopCargoBounty
   components:
   - type: ComputerVisuals
@@ -183,7 +183,7 @@
     stateKeys: tech_key
 
 - type: entity
-  parent: [ComputerCloningConsole, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerCloningConsole]
   id: ComputerTabletopCloningConsole
   components:
   - type: ComputerVisuals
@@ -191,7 +191,7 @@
     stateKeys: generic_keys
 
 - type: entity
-  parent: [ComputerSalvageExpedition, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerSalvageExpedition]
   id: ComputerTabletopSalvageExpedition
   components:
   - type: ComputerVisuals
@@ -199,7 +199,7 @@
     stateKeys: tech_key
 
 - type: entity
-  parent: [ComputerMassMedia, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerMassMedia]
   id: ComputerTabletopMassMedia
   components:
   - type: ComputerVisuals
@@ -207,7 +207,7 @@
     stateKeys: service_keys
 
 - type: entity
-  parent: [ComputerEmergencyShuttle, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerEmergencyShuttle]
   id: ComputerTabletopEmergencyShuttle
   components:
   - type: ComputerVisuals
@@ -215,7 +215,7 @@
     stateKeys: generic_keys
 
 - type: entity
-  parent: [ComputerShuttle, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerShuttle]
   id: ComputerTabletopShuttle
   components:
   - type: ComputerVisuals
@@ -223,7 +223,7 @@
     stateKeys: generic_keys
 
 - type: entity
-  parent: [ComputerShuttleSyndie, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerShuttleSyndie]
   id: ComputerTabletopShuttleSyndie
   components:
   - type: ComputerVisuals
@@ -231,7 +231,7 @@
     stateKeys: syndie_key
 
 - type: entity
-  parent: [ComputerIFF, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerIFF]
   id: ComputerTabletopIFF
   components:
   - type: ComputerVisuals
@@ -239,7 +239,7 @@
     stateKeys: generic_keys
 
 - type: entity
-  parent: [ComputerIFFSyndicate, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerIFFSyndicate]
   id: ComputerTabletopIFFSyndicate
   components:
   - type: ComputerVisuals
@@ -247,7 +247,7 @@
     stateKeys: generic_keys
 
 - type: entity
-  parent: [ComputerSensorMonitoring, BaseComputerTabletop]
+  parent: [BaseComputerTabletop, ComputerSensorMonitoring]
   id: ComputerTabletopSensorMonitoring
   components:
   - type: ComputerVisuals
