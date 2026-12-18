@@ -1,16 +1,4 @@
 - type: reagent
-  id: Cryptobiolin
-  metabolisms: !Clear
-    Bloodstream:
-      effects:
-      - !type:ModifyStatusEffect
-        effectProto: StatusEffectScrambled
-        type: Update
-      - !type:ModifyStatusEffect
-        effectProto: StatusEffectWoozy
-        time: 20.0
-
-- type: reagent
   id: Dylovene
   metabolisms: !Clear
     Bloodstream:
@@ -54,40 +42,6 @@
         - !type:ReagentCondition
           reagent: Dylovene
           min: 15
-
-- type: reagent
-  id: Diphenhydramine
-  metabolisms: !Clear
-    Bloodstream:
-      effects:
-      - !type:AdjustReagent
-        reagent: Histamine
-        amount: -3.0
-      - !type:GenericStatusEffect
-        key: Jitter
-        time: 3.0
-        type: Remove
-      - !type:ModifyStatusEffect
-        effectProto: StatusEffectDrowsiness
-        time: 1.5
-      - !type:HealthChange
-        damage:
-          types:
-            Poison: -3
-
-- type: reagent
-  id: Ethylredoxrazine
-  metabolisms: !Clear
-    Bloodstream:
-      effects:
-      - !type:ModifyStatusEffect
-        effectProto: StatusEffectDrunk
-        time: 6.0
-        type: Remove
-      - !type:HealthChange
-        damage:
-          types:
-            Poison: -0.5
 
 - type: reagent
   id: Arithrazine
