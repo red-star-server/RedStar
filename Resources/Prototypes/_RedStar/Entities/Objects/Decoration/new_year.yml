@@ -70,10 +70,12 @@
   description: A simple but effective decoration for the holidays.
   components:
   - type: Sprite
-    drawdepth: WallTops
+    drawdepth: WallMountedItems
     sprite: _RedStar/Objects/Decoration/tinsel.rsi
     state: redtinsel
     snapCardinals: true
+  - type: Rotatable
+    rotateWhileAnchored: true
 
 - type: entity
   parent: TinselRed
