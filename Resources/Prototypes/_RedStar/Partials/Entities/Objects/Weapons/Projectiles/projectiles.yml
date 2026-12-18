@@ -165,7 +165,7 @@
   components:
   - type: Projectile
     damage:
-    armorPenetration: 0.5
+      armorPenetration: 0.5
       types: !Clear
         Ballistic: 10
 
