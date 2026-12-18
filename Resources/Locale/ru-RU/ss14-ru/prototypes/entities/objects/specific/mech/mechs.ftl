@@ -1,5 +1,5 @@
-ent-BaseMech = { ent-StructureHealthMachineMassive }
-    .desc = { ent-StructureHealthMachineMassive.desc }
+ent-BaseMech = { ent-BaseStructureHealth }
+    .desc = { ent-BaseStructureHealth.desc }
 ent-MechRipley = Рипли АВП
     .desc = Универсальный и легкобронированный, Рипли пригодится практически для любого сценария тяжёлой работы. АВП означает АВтономный Погрузчик.
 ent-MechRipleyBattery = { ent-MechRipley }

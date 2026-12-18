@@ -16,6 +16,7 @@ implanter-set-draw-type = Тип импланта:
 
 implanter-draw-text = Извлечение
 implanter-inject-text = Установка
+injector-invalid-injector-toggle-mode = Недопустимый режим
 
 implanter-empty-text = Пусто
 

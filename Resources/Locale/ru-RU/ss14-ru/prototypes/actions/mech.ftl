@@ -1,5 +1,7 @@
 ent-BaseMechAction = { ent-BaseAction }
     .desc = { ent-BaseAction.desc }
+ent-ActionMechToggleLight = Переключить освещение меха
+    .desc = Включает и выключает освещение меха.
 ent-ActionMechCycleEquipment = Переключить снаряжение
     .desc = Переключает выбранное снаряжение.
 ent-ActionMechOpenUI = Панель управления

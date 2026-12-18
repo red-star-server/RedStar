@@ -8,9 +8,9 @@
   - type: EatingNeedsOrgan
 
 - type: entity
-  parent: [ OrganBaseTongue, OrganSpriteHumanInternal, OrganDionaInternal ]
+  parent: [ OrganDionaInternal, OrganSpriteHumanInternal, OrganBaseTongue ]
   id: OrganDionaTongue
 
 - type: entity
-  parent: [ OrganBaseTongue, OrganSpriteHumanInternal, OrganSlimePersonInternal ]
+  parent: [ OrganSlimePersonInternal, OrganSpriteHumanInternal, OrganBaseTongue ]
   id: OrganSlimePersonTongue
