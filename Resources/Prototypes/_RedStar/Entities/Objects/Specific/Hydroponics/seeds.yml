@@ -7,3 +7,15 @@
     sprite: _RedStar/Objects/Specific/Hydroponics/sakura.rsi
   - type: Seed
     plantId: SakuraPlants
+
+# New Year Content
+
+- type: entity
+  parent: SeedBase
+  id: GiftSeeds
+  name: packet of gift tree seeds
+  components:
+  - type: Sprite
+    sprite: _RedStar/Objects/Specific/Hydroponics/Gift.rsi
+  - type: Seed
+    plantId: GiftPlants

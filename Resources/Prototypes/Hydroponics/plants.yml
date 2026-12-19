@@ -393,7 +393,7 @@
     name: seeds-orange-name
     packetPrototype: OrangeSeeds
     productPrototypes: [ FoodOrange ]
-    mutationPrototypes: [ ExtradimensionalOrangePlants, LemonPlants, LimePlants ]
+    mutationPrototypes: [ ExtradimensionalOrangePlants, LemonPlants, LimePlants, GiftPlants ]
   - type: Plant
     lifespan: 55
     maturation: 6
