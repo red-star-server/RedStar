@@ -140,7 +140,7 @@ public sealed class MedicalTreatmentTest : GameTest
         ProtoId<ReagentPrototype> ichor = "Ichor";
         var effects = _prototypes.Index(ichor).Metabolisms!.Metabolisms["Bloodstream"].Effects;
         _effects.TryApplyEffects(body, effects);
-        Assert.That(SComp<BoneComponent>(arm).BoneIntegrity, Is.EqualTo(before + (FixedPoint2) 1.5f));
+        Assert.That(SComp<BoneComponent>(arm).BoneIntegrity, Is.EqualTo(before + 1.5f));
     }
 
     [Test]
