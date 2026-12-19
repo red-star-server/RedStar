@@ -70,10 +70,6 @@
   description: Handles authorization to early launch the shuttle.
   components:
   - type: ComputerVisuals
-    #stateScreen: emergencyshuttle
-    #stateKeyboard: emergencyshuttle_key
-    #stateKeys: null
-    #statePanel: emergencyshuttle_panel
     stateScreen: generic # RS14
   - type: AccessReader
     access:
