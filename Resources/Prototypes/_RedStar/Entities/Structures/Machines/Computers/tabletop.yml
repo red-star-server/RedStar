@@ -1,0 +1,255 @@
+- type: entity
+  id: BaseComputerTabletop
+  suffix: Tabletop
+  abstract: true
+  components:
+  - type: Sprite
+    drawdepth: SmallObjects
+    layers:
+    - map: ["enum.ComputerVisualLayers.Frame"]
+      offset: "0.043, 0.055"
+    - map: ["enum.ComputerVisualLayers.Keyboard"]
+      offset: "0.043, 0.055"
+    - map: ["enum.ComputerVisualLayers.Screen"]
+      offset: "0.043, 0.055"
+    - map: ["enum.ComputerVisualLayers.Keys"]
+      offset: "0.043, 0.055"
+  - type: ComputerVisuals
+    stateFrame: computer_tabletop
+    stateKeyboard: generic_keyboard_tabletop
+    stateScreen: generic
+    stateKeys: generic_keys
+    statePanel: null
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        density: 60
+        mask:
+        - Impassable
+        - LowImpassable
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerMedicalRecords]
+  id: ComputerTabletopMedicalRecords
+  components:
+  - type: ComputerVisuals
+    stateScreen: medcomp
+    stateKeys: med_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerCriminalRecords]
+  id: ComputerTabletopCriminalRecords
+  components:
+  - type: ComputerVisuals
+    stateScreen: explosive
+    stateKeys: security_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerStationRecords]
+  id: ComputerTabletopStationRecords
+  components:
+  - type: ComputerVisuals
+    stateScreen: generic
+    stateKeys: generic_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerCrewMonitoring]
+  id: ComputerTabletopCrewMonitoring
+  components:
+  - type: ComputerVisuals
+    stateScreen: crew
+    stateKeys: med_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerId]
+  id: ComputerTabletopId
+  components:
+  - type: ComputerVisuals
+    stateScreen: id
+    stateKeys: id_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerSurveillanceCameraMonitor]
+  id: ComputerTabletopSurveillanceCameraMonitor
+  components:
+  - type: ComputerVisuals
+    stateScreen: cameras
+    stateKeys: tech_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerSurveillanceWirelessCameraMonitor]
+  id: ComputerTabletopSurveillanceWirelessCameraMonitor
+  components:
+  - type: ComputerVisuals
+    stateScreen: cameras
+    stateKeys: tech_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerComms]
+  id: ComputerTabletopComms
+  components:
+  - type: ComputerVisuals
+    stateScreen: comm
+    stateKeys: generic_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerAlert]
+  id: ComputerTabletopAlert
+  components:
+  - type: ComputerVisuals
+    stateScreen: alert-2
+    stateKeys: atmos_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerPowerMonitoring]
+  id: ComputerTabletopPowerMonitoring
+  components:
+  - type: ComputerVisuals
+    stateScreen: power_monitor
+    stateKeys: power_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerResearchAndDevelopment]
+  id: ComputerTabletopResearchAndDevelopment
+  components:
+  - type: ComputerVisuals
+    stateScreen: rdcomp
+    stateKeys: rd_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerAnalysisConsole]
+  id: ComputerTabletopAnalysisConsole
+  components:
+  - type: ComputerVisuals
+    stateScreen: artifact
+    stateKeys: tech_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerBodyScanner]
+  id: ComputerTabletopBodyScanner
+  components:
+  - type: ComputerVisuals
+    stateScreen: generic
+    stateKeys: generic_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, SyndicateComputerComms]
+  id: SyndicateComputerTabletopComms
+  components:
+  - type: ComputerVisuals
+    stateScreen: comm_syndie
+    stateKeys: syndie_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerSolarControl]
+  id: ComputerTabletopSolarControl
+  components:
+  - type: ComputerVisuals
+    stateScreen: solar_screen
+    stateKeys: generic_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerRadar]
+  id: ComputerTabletopRadar
+  components:
+  - type: ComputerVisuals
+    stateScreen: solar_screen
+    stateKeys: generic_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerShuttleCargo]
+  id: ComputerTabletopShuttleCargo
+  components:
+  - type: ComputerVisuals
+    stateScreen: supply
+    stateKeys: tech_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerCargoOrders]
+  id: ComputerTabletopCargoOrders
+  components:
+  - type: ComputerVisuals
+    stateScreen: request
+    stateKeys: tech_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerCargoBounty]
+  id: ComputerTabletopCargoBounty
+  components:
+  - type: ComputerVisuals
+    stateScreen: bounty
+    stateKeys: tech_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerCloningConsole]
+  id: ComputerTabletopCloningConsole
+  components:
+  - type: ComputerVisuals
+    stateScreen: dna
+    stateKeys: generic_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerSalvageExpedition]
+  id: ComputerTabletopSalvageExpedition
+  components:
+  - type: ComputerVisuals
+    stateScreen: mining
+    stateKeys: tech_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerMassMedia]
+  id: ComputerTabletopMassMedia
+  components:
+  - type: ComputerVisuals
+    stateScreen: service
+    stateKeys: service_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerEmergencyShuttle]
+  id: ComputerTabletopEmergencyShuttle
+  components:
+  - type: ComputerVisuals
+    stateScreen: generic
+    stateKeys: generic_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerShuttle]
+  id: ComputerTabletopShuttle
+  components:
+  - type: ComputerVisuals
+    stateScreen: shuttle
+    stateKeys: generic_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerShuttleSyndie]
+  id: ComputerTabletopShuttleSyndie
+  components:
+  - type: ComputerVisuals
+    stateScreen: syndishuttle
+    stateKeys: syndie_key
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerIFF]
+  id: ComputerTabletopIFF
+  components:
+  - type: ComputerVisuals
+    stateScreen: helm
+    stateKeys: generic_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerIFFSyndicate]
+  id: ComputerTabletopIFFSyndicate
+  components:
+  - type: ComputerVisuals
+    stateScreen: helm
+    stateKeys: generic_keys
+
+- type: entity
+  parent: [BaseComputerTabletop, ComputerSensorMonitoring]
+  id: ComputerTabletopSensorMonitoring
+  components:
+  - type: ComputerVisuals
+    stateScreen: sensors
+    stateKeys: atmos_key

@@ -5,14 +5,19 @@
   description: Finally, some decent reception around here...
   components:
   - type: Sprite
-    noRot: true
+    noRot: false # RS14
     drawdepth: SmallObjects
+    # RS14-start
+    layers:
+    - map: ["enum.ComputerVisualLayers.Frame"]
+    - map: ["enum.ComputerVisualLayers.Screen"]
+    # RS14-end
   - type: ComputerVisuals
     stateFrame: television
     stateKeyboard: null
     stateScreen: detective_television
     stateKeys: null
-    statePanel: television_panel
+    statePanel: null
   - type: Computer
     board: ComputerTelevisionCircuitboard
   - type: PointLight

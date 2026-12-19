@@ -25,7 +25,7 @@
   - type: ExtensionCableReceiver
   - type: ActivatableUIRequiresPower
   - type: Sprite
-    sprite: Structures/Machines/computers.rsi
+    sprite: _RedStar/Structures/Machines/computers.rsi # RS14
     layers:
     - map: ["enum.ComputerVisualLayers.Frame"]
     - map: ["enum.ComputerVisualLayers.Keyboard"]
