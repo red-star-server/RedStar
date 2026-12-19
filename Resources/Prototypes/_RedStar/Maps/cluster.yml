@@ -1,7 +1,7 @@
 - type: gameMap
   id: Cluster
   mapName: 'Cluster Station'
-  mapPath: /Maps/_RedStar/cluster.yml
+  mapPath: /Maps/_RedStar/NewYear/cluster.yml
   minPlayers: 10
   maxPlayers: 35
   stations:

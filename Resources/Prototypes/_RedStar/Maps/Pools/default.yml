@@ -2,8 +2,8 @@
   id: RedStarMapPool
   maps:
   #- Awesome
-  #- Cluster
-  #- Omega
+  - Cluster
+  - Omega
   #- Silly
   - Packed
   #- Saltern
