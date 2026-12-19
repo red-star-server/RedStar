@@ -393,7 +393,9 @@
     name: seeds-orange-name
     packetPrototype: OrangeSeeds
     productPrototypes: [ FoodOrange ]
+#RS14-Start
     mutationPrototypes: [ ExtradimensionalOrangePlants, LemonPlants, LimePlants, GiftPlants ]
+#RS14-End
   - type: Plant
     lifespan: 55
     maturation: 6
