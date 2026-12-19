@@ -1,10 +1,10 @@
 - type: gameMapPool
   id: RedStarMapPool
   maps:
-  - Awesome
-  - Cluster
-  - Omega
-  - Silly
+  #- Awesome
+  #- Cluster
+  #- Omega
+  #- Silly
   - Packed
   #- Saltern
   #- Bagel
