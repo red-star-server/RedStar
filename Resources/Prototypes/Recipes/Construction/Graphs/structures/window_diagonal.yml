@@ -42,9 +42,9 @@
 
         - to: shuttleWindowDiagonal
           steps:
-            - material: Plasteel
+            - material: Plastitanium # RS14
               amount: 2
-            - material: ReinforcedGlass
+            - material: TitaniumGlass # RS14
               amount: 2
               doAfter: 4
 
@@ -190,10 +190,10 @@
         - to: start
           completed:
             - !type:GivePrototype
-              prototype: SheetRGlass1
+              prototype: SheetTitaniumGlass1 # RS14
               amount: 2
             - !type:GivePrototype
-              prototype: SheetPlasteel1
+              prototype: SheetPlastitanium1 # RS14
               amount: 2
             - !type:DeleteEntity {}
           steps:

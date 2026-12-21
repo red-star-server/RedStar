@@ -541,10 +541,10 @@
           completed:
             - !type:SpawnPrototype
               prototype: SheetPlastitanium1 # RS14
-              amount: 1
+              amount: 2 # RS14
             - !type:SpawnPrototype # RS14
               prototype: SheetTitanium1 # RS14
-              amount: 1 # RS14
+              amount: 4 # RS14
           steps:
           #To-Do: Add deconstruct visuals
             - tool: Welding
