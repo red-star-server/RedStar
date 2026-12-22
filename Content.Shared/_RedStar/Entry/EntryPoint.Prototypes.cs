@@ -4,7 +4,7 @@ namespace Content.Shared.Entry;
 
 public sealed partial class EntryPoint
 {
-    private void InitializeTraumaPrototypes()
+    private void InitializePartialPrototypes()
     {
         _prototypeManager.PartialDirectory(new ResPath("/Prototypes/_RedStar/Partials"), 1);
     }

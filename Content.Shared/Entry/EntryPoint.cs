@@ -31,7 +31,7 @@ namespace Content.Shared.Entry
         public override void Init()
         {
             IgnorePrototypes();
-            InitializeTraumaPrototypes(); // RS14
+            InitializePartialPrototypes(); // RS14
         }
 
         public override void PostInit()
