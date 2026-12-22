@@ -1,9 +1,6 @@
 using Content.Shared._Trauma.Common.Body;
 using Content.Shared._Trauma.Surgery.Graph;
 using Content.Shared.Body;
-using Content.Shared.Hands;
-using Content.Shared.Hands.Components;
-using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Popups;
 using Content.Shared.Tools.Components;
 using Content.Shared.Verbs;
@@ -13,33 +10,13 @@ namespace Content.Shared._Trauma.Surgery;
 
 public sealed partial class SurgerySystem : EntitySystem
 {
-    [Dependency] private SharedHandsSystem _hands = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private SurgeryGraphSystem _graph = default!;
     [Dependency] private SharedUserInterfaceSystem _ui = default!;
     [Dependency] private BodySystem _body = default!;
     [Dependency] private EntityQuery<SurgeryTargetComponent> _targetQuery;
 
-    #region Sanitization Relay
-
-    [SubscribeLocalEvent]
-    private void RelaySurgerySanitizationEvent(Entity<HandsComponent> ent, ref SurgerySanitizationEvent args)
-    {
-        var ev = new HeldRelayedEvent<SurgerySanitizationEvent>(args);
-        foreach (var held in _hands.EnumerateHeld(ent.AsNullable()))
-        {
-            RaiseLocalEvent(held, ref ev);
-        }
-
-        args = ev.Args;
-    }
-
-    [SubscribeLocalEvent]
-    private void OnHeldSanitization(Entity<SanitizedComponent> ent, ref HeldRelayedEvent<SurgerySanitizationEvent> args)
-    {
-        if (ent.Comp.WorksInHands)
-            args.Args.Handled = true;
-    }
+    #region Sanitization
 
     [SubscribeLocalEvent]
     private void OnSanitization(Entity<SanitizedComponent> ent, ref SurgerySanitizationEvent args)

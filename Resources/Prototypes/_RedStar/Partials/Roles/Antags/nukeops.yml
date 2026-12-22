@@ -1,5 +1,0 @@
-- type: antagSpecifier
-  id: NukeopsMedic
-  components:
-  - type: SurgerySpeedModifier
-    speedModifier: 2

@@ -4,6 +4,3 @@
   - BorgModuleSurgery
   addComponents:
   - type: Sanitized
-  - type: SurgeryIgnoreClothing
-  - type: SurgerySpeedModifier
-    speedModifier: 1.5
