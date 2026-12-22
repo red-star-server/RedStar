@@ -137,9 +137,6 @@
   components:
   - type: Sprite
     state: station
-  - type: OrganComponents
-    onAdd:
-    - type: AugmentStationRecharge
   - type: Construction
     graph: AugmentRecharger
     node: station
