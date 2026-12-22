@@ -40,7 +40,6 @@ public sealed partial class SurgeryGraphSystem : EntitySystem
     [Dependency] private DamageableSystem _damage = default!;
     [Dependency] private EntityQuery<SurgeryTargetComponent> _targetQuery;
     [Dependency] private EntityQuery<StackComponent> _stackQuery;
-    [Dependency] private EntityQuery<SurgeryIgnoreClothingComponent> _ignoreClothingQuery;
 
     private static readonly ProtoId<DamageTypePrototype> Poison = "Poison";
     private static readonly FixedPoint2 SepsisDamageLimit = FixedPoint2.New(90);
@@ -282,7 +281,7 @@ public sealed partial class SurgeryGraphSystem : EntitySystem
             return false;
 
         var held = _hands.GetActiveItemOrSelf(user);
-        if (IsCovered(part, body, user, held))
+        if (IsCovered(part, body))
         {
             popup = Loc.GetString("surgery-ui-window-steps-error-armor");
             return false;
@@ -391,7 +390,7 @@ public sealed partial class SurgeryGraphSystem : EntitySystem
 
         if (_body.GetBody(ent) is not { } body ||
             !IsLyingDown(body) ||
-            IsCovered(ent, body, surgeon, used ?? _hands.GetActiveItemOrSelf(surgeon)) ||
+            IsCovered(ent, body) ||
             step.RequireHeldItem && item == surgeon ||
             !MatchTool(step, item, args.Organ))
         {
@@ -504,18 +503,12 @@ public sealed partial class SurgeryGraphSystem : EntitySystem
             TryComp<OperatingTableComponent>(buckle.BuckledTo, out var table))
             speed *= table.SpeedModifier;
 
-        if (TryComp<SurgerySpeedModifierComponent>(surgeon, out var surgeonSpeed))
-            speed *= surgeonSpeed.SpeedModifier;
-
         return step.Duration / MathF.Max(speed, 0.01f);
     }
 
-    private bool IsCovered(EntityUid part, EntityUid body, EntityUid user, EntityUid held)
+    private bool IsCovered(EntityUid part, EntityUid body)
     {
         if (!TryComp<BodyPartComponent>(part, out var partComp))
-            return false;
-
-        if (_ignoreClothingQuery.HasComp(user) || _ignoreClothingQuery.HasComp(held))
             return false;
 
         var slots = BodyEquipmentSystem.GetCoveringSlots(partComp.PartType);
@@ -524,7 +517,7 @@ public sealed partial class SurgeryGraphSystem : EntitySystem
 
         while (enumerator.MoveNext(out var slot))
         {
-            if (slot.ContainedEntity is { } item && !_ignoreClothingQuery.HasComp(item))
+            if (slot.ContainedEntity is not null)
                 return true;
         }
 

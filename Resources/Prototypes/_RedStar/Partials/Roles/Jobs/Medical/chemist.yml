@@ -1,7 +1,0 @@
-- type: job
-  id: Chemist
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: SurgerySpeedModifier
-      speedModifier: 1.25
