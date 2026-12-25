@@ -8,6 +8,7 @@ gun-set-fire-mode-examine = Установлен в [color=yellow]{ $mode }[/col
 gun-set-fire-mode-popup = Изменён на { $mode }
 gun-magazine-whitelist-fail = Это не помещается в оружие!
 gun-magazine-fired-empty = Нет патронов!
+gun-magazine-no-magazine = Магазин не установлен!
 
 # SelectiveFire
 gun-SemiAuto = полуавто

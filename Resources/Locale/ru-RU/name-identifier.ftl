@@ -7,4 +7,5 @@ name-identifier-format-silicon = Синт-{ $number }
 name-identifier-format-xenoborg = Кси-{ $number }
 name-identifier-format-station-ai = ИИ-{ $number }
 name-identifier-format-telepad = ТЕЛЕ-{ $number }
+name-identifier-format-fulton-beacon = (FLTN-{ $number })
 name-identifier-format-parens = ({ $number })

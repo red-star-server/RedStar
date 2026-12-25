@@ -5,6 +5,7 @@ materials-plasma-glass = плазменное стекло
 materials-reinforced-plasma-glass = плазменное бронестекло
 materials-uranium-glass = урановое стекло
 materials-reinforced-uranium-glass = урановое бронестекло
+materials-clockwork-glass = латунное стекло
 
 # Metals
 materials-steel = сталь
@@ -31,6 +32,7 @@ materials-diamond = алмазы
 materials-gunpowder = чёрный порох
 materials-cotton = хлопок
 materials-xenoborg-crystal = кристалл ксеноборгов
+materials-brass = латунь
 
 # Ores
 materials-raw-iron = руда железа
