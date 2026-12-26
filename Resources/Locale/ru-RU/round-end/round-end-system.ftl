@@ -6,6 +6,8 @@ round-end-system-shuttle-auto-called-announcement = Процедура смен�
 round-end-system-shuttle-recalled-announcement = Эвакуационный шаттл был отозван.
 round-end-system-shuttle-sender-announcement = Станция
 round-end-system-round-restart-eta-announcement = Раунд перезапустится через { $time } { $units }...
+round-end-system-mass-casualty-announcement = Получен автоматический сигнал о происшествии с массовыми жертвами. Аварийный шаттл уже направлен на станцию. Ожидаемое время прибытия: { $time } { $units }. Отозвать его невозможно.
+round-end-system-mass-casualty-sender-announcement = Центком
 
 eta-units-minutes = {$amount ->
     [one] минуту
