@@ -115,6 +115,7 @@
     - Paper
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
+    scale: "0.6, 0.8"
     layers:
     - state: scrap
 
