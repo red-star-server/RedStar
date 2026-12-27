@@ -2,7 +2,7 @@
   id: Packed
   mapName: 'Packed Station'
   mapPath: /Maps/_RedStar/NewYear/packed.yml
-  minPlayers: 6
+  minPlayers: 0
   maxPlayers: 35
   stations:
     Packed:
