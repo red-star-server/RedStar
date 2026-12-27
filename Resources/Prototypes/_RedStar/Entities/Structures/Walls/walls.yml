@@ -35,3 +35,14 @@
     - !type:CornerSpriteSmoothing
       mask: [walls-snow]
       base: snow
+
+- type: entity
+  parent: WallBrick
+  id: WallBrickDark
+  name: brick wall
+  components:
+  - type: Sprite
+    sprite: _RedStar/Structures/Walls/dark-brick.rsi
+  - type: Icon
+    sprite: _RedStar/Structures/Walls/dark-brick.rsi
+    state: full
