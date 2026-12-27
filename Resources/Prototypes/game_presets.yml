@@ -11,6 +11,7 @@
     - RampingStationEventScheduler
     - SpaceTrafficControlEventScheduler
     - BasicRoundstartVariation
+    - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: KesslerSyndrome
@@ -26,6 +27,7 @@
     - RampingStationEventScheduler
     - SpaceTrafficControlEventScheduler
     - BasicRoundstartVariation
+    - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: AllAtOnce
@@ -46,6 +48,7 @@
     - RampingStationEventScheduler
     - SpaceTrafficControlEventScheduler
     - BasicRoundstartVariation
+    - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: AllerAtOnce
@@ -72,6 +75,7 @@
     - RampingStationEventScheduler
     - SpaceTrafficControlEventScheduler
     - BasicRoundstartVariation
+    - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Extended
@@ -86,6 +90,7 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
+  - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Greenshift
@@ -97,6 +102,7 @@
   description: greenshift-description
   rules:
   - BasicRoundstartVariation
+  - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Dynamic
@@ -114,6 +120,7 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
+  - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Secret
@@ -125,6 +132,7 @@
   description: secret-description
   rules:
     - Secret
+    - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Sandbox
@@ -153,6 +161,7 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
+  - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Deathmatch
@@ -166,6 +175,7 @@
   supportedMaps: DeathMatchMapPool
   rules:
     - DeathMatch31
+    - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Nukeops
@@ -182,6 +192,7 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
+  - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Revolutionary
@@ -200,6 +211,7 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
+  - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Wizard
@@ -216,6 +228,7 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
+  - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Xenoborgs
@@ -232,6 +245,7 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
+  - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Zombie
@@ -250,6 +264,7 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
+  - InactivityTimeRestart # RS14
 
 - type: gamePreset
   id: Zombieteors
@@ -266,3 +281,4 @@
   - KesslerSyndromeScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
+  - InactivityTimeRestart # RS14
